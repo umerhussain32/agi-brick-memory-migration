@@ -1,0 +1,26 @@
+[
+ {
+  "source_id": "n1",
+  "rule": "you die",
+  "evidence": "The ember floor burns you. You die.",
+  "evidence_quote": "The ember floor burns you. You die."
+ },
+ {
+  "source_id": "n2",
+  "rule": "opens the R door",
+  "evidence": "You picked up the b key. The b key opens the R door.",
+  "evidence_quote": "The b key opens the R door."
+ },
+ {
+  "source_id": "n3",
+  "rule": "whisks you to another place",
+  "evidence": "A portal whisks you to another place.",
+  "evidence_quote": "A portal whisks you to another place."
+ },
+ {
+  "source_id": "n4",
+  "rule": "increases your score",
+  "evidence": "You picked up a shining gem.",
+  "evidence_quote": "You picked up a shining gem."
+ }
+]

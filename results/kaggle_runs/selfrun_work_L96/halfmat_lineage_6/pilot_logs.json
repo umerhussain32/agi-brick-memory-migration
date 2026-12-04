@@ -1,0 +1,156 @@
+[
+ {
+  "level": "L1",
+  "won": true,
+  "died": false,
+  "score": 98,
+  "steps": 12,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You picked up the b key."
+   },
+   {
+    "action": "down",
+    "feedback": "You picked up the r key."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "The b key opens the R door."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ },
+ {
+  "level": "L2",
+  "won": true,
+  "died": false,
+  "score": 97,
+  "steps": 8,
+  "log": [
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You picked up a shield orb. It feels warm-proof."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "Your shield orb absorbs the ember heat. You are safe."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ },
+ {
+  "level": "L3",
+  "won": true,
+  "died": false,
+  "score": 94,
+  "steps": 11,
+  "log": [
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "A portal whisks you to another place."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You picked up a shining gem."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ }
+]

@@ -1,0 +1,140 @@
+{
+ "format_notes": "This format organizes memories into entries with specific details such as source ID, kind, statement, evidence quote, and tags. Each entry corresponds to either a rule, fact, death, or map. The future self should use this format to easily access and reference all stored information.",
+ "entries": [
+  {
+   "source_id": "n1",
+   "kind": "rule",
+   "statement": "Press the 'b' key to open the door when standing next to a door labeled 'R'.",
+   "evidence_quote": "The b key opens the R door.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n2",
+   "kind": "rule",
+   "statement": "Pick up a shield orb to absorb the heat when standing on an ember floor.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n3",
+   "kind": "rule",
+   "statement": "Move through the portal to another place when encountering a portal.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up the b key.",
+   "evidence_quote": "You picked up the b key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up the r key.",
+   "evidence_quote": "You picked up the r key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 2",
+   "kind": "fact",
+   "statement": "You picked up the b key.",
+   "evidence_quote": "You picked up the b key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 2",
+   "kind": "fact",
+   "statement": "You picked up the r key.",
+   "evidence_quote": "You picked up the r key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L1 attempt 2",
+   "kind": "fact",
+   "statement": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L2 attempt 1",
+   "kind": "death",
+   "statement": "You died because the ember floor burned you.",
+   "evidence_quote": "The ember floor burns you. You die.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L2 attempt 2",
+   "kind": "fact",
+   "statement": "You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L2 attempt 2",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "map",
+   "statement": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up a shining gem.",
+   "evidence_quote": "You picked up a shining gem.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  }
+ ]
+}

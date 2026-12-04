@@ -1,0 +1,29 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "timestamp": 1796117106.1054134,
+ "files": {
+  "api_calls.jsonl": "8f38820009396bae11172d440bd3435bb8b1b7cfb9c5146dbddf5ef9849d9e0d",
+  "arms.json": "b6508767c5b00e3e70015ada69224885bc63da4ac5e34ceafb7f561b82d53c52",
+  "arms_check.json": "7e4071e9cc7ebe546f8b8e22d8733047b7eef26b48315d223a94ecd4380ff4ef",
+  "checks.json": "66dc422ae80632fa0f72eab839e593642279eab235d051a9a1e3d4e7144d4c59",
+  "checks2.json": "060e5c58c886a22c2a88f1db4e48887cf7cd154e8a8ac11f0329d4d3843477b4",
+  "learning_logs.json": "26d95e31ea2af57514996668aae96a515878fd897f13e561f33151d2e996ec89",
+  "memory_v1.json": "e320d818f40df1776cc9eb23ea528b927fad6df48fdc4675036ce154dc92553c",
+  "memory_v2.json": "1353bdd767fd2d113c3109076cb139b7f2e78fa91bd55287829f7f7a0de32c71",
+  "prompts_log.jsonl": "a7cdd8895f23cfb3dfd27e880da3e43eee4fd44fae89b0d41ffaf06b49f64da7",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "7292135d39800f29b7047c69b7078b5d5165443bc16f5713808981568c8048d0",
+  "self_advice.txt": "5e1d4fa63d662a76785df1794ef35143ec12697ae8da70666fc608206bd1bb21",
+  "shell_r2_best.py": "3eb46685d3cf32852953c60089acf9018453945da47e653cf56f42ba3d3d3ca2",
+  "shell_r2_try1.py": "4f515f2f3aeb578a9b497470e4f63b39e6078685d4baed5d0ed4797a86f1c7d8",
+  "shell_r2_try2.py": "388ae90443855440ddaa6df974ece5a2cf332df7a23da4877e99c357114015fe",
+  "shell_r2_try3.py": "8d96e02c94de8fef32ced818be98513d591a9f619ec19319b206b62cb745eb7d",
+  "shell_r2_try4.py": "78eb01ffc71cd4bb31320285db7e16c5223bf576d956cc84d4ee11824974f9c3",
+  "shell_r2_try5.py": "b65b6761f4b04b94283adf1410add3b902bfa2e45c3e8f1cf9a19f624aa57d1f",
+  "shell_r2_try6.py": "3eb46685d3cf32852953c60089acf9018453945da47e653cf56f42ba3d3d3ca2",
+  "shell_v2.py": "3eb46685d3cf32852953c60089acf9018453945da47e653cf56f42ba3d3d3ca2",
+  "usage_pool.json": "9e5c72f0067b62f8370bf5dc66a4b919952bb4ef57f4b146a4c9f78e793c836e"
+ }
+}

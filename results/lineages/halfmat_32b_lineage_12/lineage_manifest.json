@@ -1,0 +1,66 @@
+{
+ "project": "AGI Brick",
+ "experiment": "half-maturing lineage",
+ "lineage_id": 12,
+ "timestamp_utc": "2026-11-11T21:02:13Z",
+ "model_id": "unsloth/Qwen2.5-Coder-32B-Instruct-bnb-4bit",
+ "weights_frozen": true,
+ "artifacts": {
+  "arm_a_logs.json": {
+   "sha256": "a86b84f6204dce860dcf0f9bd592da0bb60582c2f7e6326b878d5f7ff8989329",
+   "bytes": 10849
+  },
+  "arms_bcd.json": {
+   "sha256": "a985e022f44ec0d7ff4e85e3d0d81c511262845f9ba241d7595b8f07301c7317",
+   "bytes": 464
+  },
+  "learning_prompts.json": {
+   "sha256": "56941ac330d517d763e57ea9e0df42a3b0397c0dfcd6a7837048493c731cbf6e",
+   "bytes": 6820
+  },
+  "memory_raw.txt": {
+   "sha256": "f3d81d54f40b6dddfd3aac269cbad289f4b5ffb3b308bef49f23ae5ac60ce9fa",
+   "bytes": 1917
+  },
+  "memory_store.json": {
+   "sha256": "0a44e3391551eed5a3e2a3caf1e7be632ebb38ec57a354407390e3e2c908800c",
+   "bytes": 2424
+  },
+  "memory_v1.json": {
+   "sha256": "5143e0258dc37c89e321a9f7818db05a147216faf4e6e6f5838ee99c3cf2f3ed",
+   "bytes": 2007
+  },
+  "memory_v1_package.json": {
+   "sha256": "07c25b0459c79c6f3f526f6bbe70f71dd4723113324b3fda489f1f50effe32f6",
+   "bytes": 4408
+  },
+  "memory_v2.json": {
+   "sha256": "4b29ed3119fd3e775311f71d9e6525ddfb03df36b39e1bd606e64041403043fb",
+   "bytes": 4025
+  },
+  "memory_v2_raw.txt": {
+   "sha256": "455d815a1aaf1274bf9f12c0f8ca99ca0ff430780e65f7cd3b3afdf6ba16fd04",
+   "bytes": 4122
+  },
+  "pilot_logs.json": {
+   "sha256": "389953dc44ec5e61c5202f52a9cb71e7938b0a2511a6282f5afe0c2a5612644d",
+   "bytes": 51405
+  },
+  "run_summary.json": {
+   "sha256": "02fada80e9eb38a59c250dce67b307e2f14a8ea336d8cb442200135a0d0a7f08",
+   "bytes": 4556
+  },
+  "self_advice.txt": {
+   "sha256": "c72ee70ed27e6981e1c4c54c123274e82cc8d0c41a567b0733177fc0bfba6b29",
+   "bytes": 873
+  },
+  "shell_v2.py": {
+   "sha256": "3fe622ef0371cc93912b9baa7918a391a1ad72099fdc4b9bc4b6a12dfe2d1b75",
+   "bytes": 3546
+  },
+  "shell_v2_raw.txt": {
+   "sha256": "be9c65961c5c1f83285d07b6d4e7b07af33200aa6e881f63e9b8dae1264b6a5f",
+   "bytes": 3559
+  }
+ }
+}

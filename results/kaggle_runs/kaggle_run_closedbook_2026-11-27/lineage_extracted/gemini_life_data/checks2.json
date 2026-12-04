@@ -1,0 +1,49 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "smoke",
+    "note": "runtime smoke: ValueError: not enough values to unpack (expected 3, got 2) | Crash location: File \"agi_brick_groq.py\", line 459, in shell_smoke: agent2.act(obs) <- File \"shell_r2_try4.py\", line 28, in act: last_pos, last_act, _ = self.episode_record[-1]"
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": true,
+    "score": 71,
+    "note": ""
+   }
+  ],
+  "best_score": 71,
+  "best_source": "round 2 try 5",
+  "start_tokens": 144000,
+  "decision": "probe won on try 5"
+ },
+ "probe2_final": {
+  "won": true,
+  "score": 41,
+  "steps": 69,
+  "shell": "ladder generation 2"
+ }
+}

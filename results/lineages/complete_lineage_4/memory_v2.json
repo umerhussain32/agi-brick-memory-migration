@@ -1,0 +1,26 @@
+[
+ {
+  "source_id": "n1",
+  "rule": "use the key that matches the door color",
+  "evidence": "The b key opens the R door.",
+  "evidence_quote": "right -> The b key opens the R door."
+ },
+ {
+  "source_id": "n2",
+  "rule": "do not stand there",
+  "evidence": "The ember floor burns you. You die.",
+  "evidence_quote": "down -> The ember floor burns you. You die."
+ },
+ {
+  "source_id": "n3",
+  "rule": "walk through it to teleport to another location",
+  "evidence": "A portal whisks you to another place.",
+  "evidence_quote": "right -> A portal whisks you to another place."
+ },
+ {
+  "source_id": "n4",
+  "rule": "pick it up to gain an advantage",
+  "evidence": "You picked up a shining gem.",
+  "evidence_quote": "down -> You picked up a shining gem."
+ }
+]

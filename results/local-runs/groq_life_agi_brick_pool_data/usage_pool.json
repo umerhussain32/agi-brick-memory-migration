@@ -1,0 +1,66 @@
+{
+ "2026-11-14": {
+  "groq-1": {
+   "calls": 144,
+   "tokens": 190646,
+   "neurons": 0.0
+  },
+  "groq-2": {
+   "calls": 134,
+   "tokens": 190793,
+   "neurons": 0.0
+  },
+  "groq-3": {
+   "calls": 100,
+   "tokens": 190802,
+   "neurons": 0.0
+  },
+  "groq-4": {
+   "calls": 102,
+   "tokens": 190464,
+   "neurons": 0.0
+  },
+  "groq-5": {
+   "calls": 97,
+   "tokens": 189924,
+   "neurons": 0.0
+  },
+  "groq-6": {
+   "calls": 118,
+   "tokens": 190252,
+   "neurons": 0.0
+  }
+ },
+ "2026-11-15": {
+  "groq-1": {
+   "calls": 132,
+   "tokens": 190000,
+   "neurons": 0.0
+  },
+  "groq-2": {
+   "calls": 100,
+   "tokens": 190000,
+   "neurons": 0.0
+  },
+  "groq-3": {
+   "calls": 102,
+   "tokens": 190000,
+   "neurons": 0.0
+  },
+  "groq-4": {
+   "calls": 27,
+   "tokens": 47506,
+   "neurons": 0.0
+  },
+  "groq-5": {
+   "calls": 0,
+   "tokens": 0,
+   "neurons": 0.0
+  },
+  "groq-6": {
+   "calls": 0,
+   "tokens": 0,
+   "neurons": 0.0
+  }
+ }
+}

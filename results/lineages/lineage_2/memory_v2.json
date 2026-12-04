@@ -1,0 +1,55 @@
+[
+ {
+  "source_id": "n1",
+  "type": "movement",
+  "value": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "description": "The player can only move in four directions: up, down, left, right."
+ },
+ {
+  "source_id": "n2",
+  "type": "items",
+  "value": [],
+  "description": "Certain keys can be picked up and used later."
+ },
+ {
+  "source_id": "n3",
+  "type": "doors",
+  "value": [],
+  "description": "Keys can open specific doors."
+ },
+ {
+  "source_id": "n4",
+  "type": "walls",
+  "value": [],
+  "description": "Walls block movement in any direction."
+ },
+ {
+  "source_id": "n5",
+  "type": "exit",
+  "value": "",
+  "description": "Reach the designated exit to win the level."
+ },
+ {
+  "source_id": "n6",
+  "type": "hazards",
+  "value": [],
+  "description": "Death occurs when encountering certain hazards."
+ },
+ {
+  "source_id": "n7",
+  "type": "portals",
+  "value": [],
+  "description": "Portals transport the player to another location."
+ },
+ {
+  "source_id": "n8",
+  "type": "gems",
+  "value": [],
+  "description": "Gems can be collected for points."
+ }
+]

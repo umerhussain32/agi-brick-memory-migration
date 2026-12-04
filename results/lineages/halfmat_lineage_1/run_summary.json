@@ -1,0 +1,186 @@
+{
+ "lineage": 1,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    78
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    2,
+    true,
+    false,
+    53
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    82
+   ]
+  ],
+  "memory_store": {
+   "facts": 10,
+   "death_tiles": {
+    "L2": 1
+   }
+  },
+  "memory_notes": 5,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    38
+   ],
+   [
+    "L2",
+    true,
+    false,
+    93
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "memory_v2_entries": 15,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     0
+    ],
+    [
+     "L2",
+     false,
+     false,
+     0
+    ],
+    [
+     "L3",
+     false,
+     false,
+     0
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     false,
+     false,
+     0
+    ],
+    [
+     "L2",
+     false,
+     false,
+     0
+    ],
+    [
+     "L3",
+     false,
+     false,
+     0
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     0
+    ],
+    [
+     "L2",
+     false,
+     false,
+     0
+    ],
+    [
+     "L3",
+     false,
+     false,
+     0
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": false,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "store_facts_carried": "0/10"
+   },
+   "complaint": "store fact not carried as a fact entry: You picked up the b key.; store fact not carried as a fact entry: You picked up the r key.; store fact not carried as a fact entry: The b key opens the R door.; store fact not carried as a fact entry: You reached the exit. Level complete!; store fact not carried as a fact entry: The ember floor burns you. You die.; store fact not carried as a fact entry: You picked up a shield orb. It feels warm-proof."
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": ""
+  },
+  "smoke": {
+   "ran": false,
+   "error": "TypeError: <lambda>() got an unexpected keyword argument 'max_new_tokens'"
+  },
+  "ablation": {
+   "ran": false
+  }
+ },
+ "simple_score": {
+  "memory_crossed_and_checked": false,
+  "ablation_valid": false,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   2,
+   56
+  ],
+  "B_wins_score": [
+   0,
+   0
+  ],
+  "C_wins_score": [
+   0,
+   0
+  ],
+  "D_wins_score": [
+   0,
+   0
+  ]
+ },
+ "protocol": "half-maturing pilot: V2-with-mind, shell-only redesign, weights frozen"
+}

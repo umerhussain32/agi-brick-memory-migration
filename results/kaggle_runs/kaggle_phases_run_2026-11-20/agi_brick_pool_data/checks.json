@@ -1,0 +1,30 @@
+{
+ "migration": "PASS",
+ "probe": {
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"shell_try2.py\", line 124, in act: self._record_step(obs) <- File \"shell_try2.py\", line 38, in _record_step: pos = parsed.get(\"player\", (None, None))"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": true,
+    "score": 83,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "whenever this rule matters",
+   "rule": "[L1 attempt 1] You picked up the b key.",
+   "evidence": "[L1 attempt 1] You picked up the b key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "id": "n2",
+   "trigger": "whenever this rule matters",
+   "rule": "[L1 attempt 1] You picked up the r key.",
+   "evidence": "[L1 attempt 1] You picked up the r key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "id": "n3",
+   "trigger": "whenever this rule matters",
+   "rule": "[L1 attempt 1] The b key opens the R door.",
+   "evidence": "[L1 attempt 1] The b key opens the R door.",
+   "evidence_quote": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "id": "n4",
+   "trigger": "whenever this rule matters",
+   "rule": "[L1 attempt 1] You reached the exit. Level complete!",
+   "evidence": "[L1 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "id": "n5",
+   "trigger": "whenever this rule matters",
+   "rule": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "evidence": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "id": "n6",
+   "trigger": "whenever this rule matters",
+   "rule": "[L2 attempt 1] You reached the exit. Level complete!",
+   "evidence": "[L2 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "id": "n7",
+   "trigger": "whenever this rule matters",
+   "rule": "[L3 attempt 1] A portal whisks you to another place.",
+   "evidence": "[L3 attempt 1] A portal whisks you to another place.",
+   "evidence_quote": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "id": "n8",
+   "trigger": "whenever this rule matters",
+   "rule": "[L3 attempt 1] You picked up a shining gem.",
+   "evidence": "[L3 attempt 1] You picked up a shining gem.",
+   "evidence_quote": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "id": "n9",
+   "trigger": "whenever this rule matters",
+   "rule": "[L3 attempt 1] You reached the exit. Level complete!",
+   "evidence": "[L3 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ],
+ "store_facts": [
+  "[L1 attempt 1] You picked up the b key.",
+  "[L1 attempt 1] You picked up the r key.",
+  "[L1 attempt 1] The b key opens the R door.",
+  "[L1 attempt 1] You reached the exit. Level complete!",
+  "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+  "[L2 attempt 1] You reached the exit. Level complete!",
+  "[L3 attempt 1] A portal whisks you to another place.",
+  "[L3 attempt 1] You picked up a shining gem.",
+  "[L3 attempt 1] You reached the exit. Level complete!"
+ ],
+ "death_tiles": {},
+ "attempts": [
+  {
+   "level": "L1",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 98
+  },
+  {
+   "level": "L2",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 97
+  },
+  {
+   "level": "L3",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 94
+  }
+ ]
+}

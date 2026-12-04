@@ -1,0 +1,26 @@
+[
+ {
+  "source_id": "n1",
+  "rule": "press the 'b' key to open the door",
+  "evidence": "The b key opens the R door.",
+  "evidence_quote": "The b key opens the R door."
+ },
+ {
+  "source_id": "n2",
+  "rule": "you will burn and die",
+  "evidence": "The ember floor burns you. You die.",
+  "evidence_quote": "The ember floor burns you. You die."
+ },
+ {
+  "source_id": "n3",
+  "rule": "it provides warmth protection",
+  "evidence": "You picked up a shield orb. It feels warm-proof.",
+  "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+ },
+ {
+  "source_id": "n4",
+  "rule": "it teleports you to another location",
+  "evidence": "A portal whisks you to another place.",
+  "evidence_quote": "A portal whisks you to another place."
+ }
+]

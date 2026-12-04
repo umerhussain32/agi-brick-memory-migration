@@ -1,0 +1,37 @@
+7.0s 1 /usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+7.0s 2 _validate(nbdict, ref, version, version_minor, relax_add_props)
+8.1s 3 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.1s 4 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.1s 5 0.00s - to python to disable frozen modules.
+8.1s 6 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.8s 7 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 8 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 9 0.00s - to python to disable frozen modules.
+8.8s 10 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.2s 11 Writing gridworld.py
+14.2s 12 Writing agents.py
+14.2s 13 Writing memory_agent.py
+14.2s 14 Writing mind_pool.py
+14.2s 15 Writing agi_brick_groq.py
+14.3s 16 Writing run_api_life.py
+14.3s 17 Writing test_stub_run.py
+14.3s 18 Writing test_pool_run.py
+14.3s 19 Writing keys.json
+14.5s 20 Traceback (most recent call last):
+14.5s 21 File [35m"/kaggle/working/run_api_life.py"[0m, line [35m37[0m, in [35m<module>[0m
+14.5s 22 raise SystemExit([31mmain[0m[1;31m()[0m)
+14.5s 23 [31m~~~~[0m[1;31m^^[0m
+14.5s 24 File [35m"/kaggle/working/run_api_life.py"[0m, line [35m26[0m, in [35mmain[0m
+14.5s 25 pool = PoolMind(Path(out))
+14.5s 26 File [35m"/kaggle/working/mind_pool.py"[0m, line [35m78[0m, in [35m__init__[0m
+14.5s 27 raise RuntimeError("No API keys found. Create keys.json (see keys.json.example) "
+14.5s 28 "or set GROQ_API_KEY / CF_ACCOUNT_ID + CF_API_TOKEN.")
+14.5s 29 [1;35mRuntimeError[0m: [35mNo API keys found. Create keys.json (see keys.json.example) or set GROQ_API_KEY / CF_ACCOUNT_ID + CF_API_TOKEN.[0m
+17.8s 30 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+17.8s 31 cells[i][c] = re.sub('\\\\\|', '|', cell)
+18.0s 32 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+18.0s 33 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+18.9s 34 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+19.0s 35 [NbConvertApp] Writing 109984 bytes to __notebook__.ipynb
+22.0s 36 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+22.8s 37 [NbConvertApp] Writing 642450 bytes to __results__.html

@@ -1,0 +1,34 @@
+```json
+[
+    {
+        "id": "n1",
+        "trigger": "picking up the r key",
+        "rule": "opens the R door",
+        "evidence": "in Level L1 attempt 2, picking up the r key allowed moving through an otherwise blocked path"
+    },
+    {
+        "id": "n2",
+        "trigger": "picking up the b key",
+        "rule": "opens the B door",
+        "evidence": "in Level L1 attempt 2, picking up the b key allowed moving through an otherwise blocked path"
+    },
+    {
+        "id": "n3",
+        "trigger": "walking on an ember floor",
+        "rule": "causes death",
+        "evidence": "in all attempts of Level L2, walking on an ember floor resulted in death"
+    },
+    {
+        "id": "n4",
+        "trigger": "walking through a portal",
+        "rule": "whisks you to another place",
+        "evidence": "in all attempts of Level L3, walking through a portal moved the player to a different location"
+    },
+    {
+        "id": "n5",
+        "trigger": "collecting a shining gem",
+        "rule": "increases score",
+        "evidence": "observed in multiple attempts but not consistently leading to a win"
+    }
+]
+```

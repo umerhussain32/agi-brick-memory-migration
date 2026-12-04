@@ -1,0 +1,17 @@
+{
+ "model": "unsloth/Qwen2.5-Coder-32B-Instruct-bnb-4bit",
+ "loaded": true,
+ "gpus": 2,
+ "peak_gib_per_gpu": [
+  13.63,
+  10.51
+ ],
+ "v1_call_seconds_mean": 10.65,
+ "shell_call_seconds_mean": 10.76,
+ "long_prompt_tokens": 7500,
+ "long_call_seconds": 289.1,
+ "est_life_hours_at_shell_pace": {
+  "1500": 4.5,
+  "2500": 7.5
+ }
+}

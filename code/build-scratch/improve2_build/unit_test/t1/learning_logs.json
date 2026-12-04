@@ -1,0 +1,466 @@
+[
+ {
+  "level": "L1",
+  "won": true,
+  "died": false,
+  "score": 90,
+  "steps": 20,
+  "pickups": 2,
+  "crash": null,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You picked up the r key."
+   },
+   {
+    "action": "up",
+    "feedback": "You picked up the b key."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "wait",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "The b key opens the R door."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "wait",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ },
+ {
+  "level": "L2",
+  "won": false,
+  "died": true,
+  "score": -52,
+  "steps": 2,
+  "pickups": 0,
+  "crash": null,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "The ember floor burns you. You die."
+   }
+  ],
+  "attempt": 1
+ },
+ {
+  "level": "L2",
+  "won": true,
+  "died": false,
+  "score": 89,
+  "steps": 16,
+  "pickups": 1,
+  "crash": null,
+  "log": [
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You picked up a shield orb. It feels warm-proof."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "Your shield orb absorbs the ember heat. You are safe."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 2
+ },
+ {
+  "level": "L3",
+  "won": true,
+  "died": false,
+  "score": 78,
+  "steps": 27,
+  "pickups": 1,
+  "crash": null,
+  "log": [
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "A portal whisks you to another place."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You picked up a shining gem."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ },
+ {
+  "level": "L5",
+  "won": true,
+  "died": false,
+  "score": 74,
+  "steps": 36,
+  "pickups": 2,
+  "crash": null,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "wait",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You picked up the g key."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "wait",
+    "feedback": "You move."
+   },
+   {
+    "action": "wait",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "The g key opens the G door."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "The exit is sealed by a gem-shaped lock."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You picked up a shining gem."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You reached the exit. Level complete!"
+   }
+  ],
+  "attempt": 1
+ }
+]

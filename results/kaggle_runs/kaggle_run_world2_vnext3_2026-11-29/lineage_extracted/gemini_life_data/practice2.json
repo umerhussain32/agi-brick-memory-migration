@@ -1,0 +1,148 @@
+{
+ "bar": {
+  "total": 70,
+  "levels": [
+   {
+    "level": "Q1",
+    "won": true,
+    "died": false,
+    "score": 92,
+    "steps": 13,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q2",
+    "won": true,
+    "died": false,
+    "score": 97,
+    "steps": 8,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q3",
+    "won": false,
+    "died": false,
+    "score": -40,
+    "steps": 40,
+    "pickups": 0,
+    "crash": null,
+    "loops": 9
+   },
+   {
+    "level": "Q4",
+    "won": false,
+    "died": true,
+    "score": -79,
+    "steps": 34,
+    "pickups": 1,
+    "crash": null,
+    "loops": 8
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "gen": 1,
+   "total": 110,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": true,
+     "died": false,
+     "score": 90,
+     "steps": 15,
+     "pickups": 1,
+     "crash": null,
+     "loops": 6
+    },
+    {
+     "level": "Q2",
+     "won": true,
+     "died": false,
+     "score": 95,
+     "steps": 10,
+     "pickups": 1,
+     "crash": null,
+     "loops": 2
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 28
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 30
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "total": 94,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": true,
+     "died": false,
+     "score": 81,
+     "steps": 24,
+     "pickups": 1,
+     "crash": null,
+     "loops": 15
+    },
+    {
+     "level": "Q2",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 12,
+     "pickups": 1,
+     "crash": null,
+     "loops": 4
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 28
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 27
+    }
+   ]
+  }
+ ],
+ "tries": 10,
+ "best_gen": 1,
+ "best_total": 110,
+ "done": true,
+ "decision": "design tries used up",
+ "start_tokens": 455000,
+ "passed_bar": true
+}

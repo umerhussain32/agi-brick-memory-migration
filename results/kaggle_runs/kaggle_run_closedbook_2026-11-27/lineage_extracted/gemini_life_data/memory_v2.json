@@ -1,0 +1,230 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "category": "note",
+   "details": {
+    "trigger": "when encountering keys",
+    "rule": "Keys can be collected to unlock corresponding doors.",
+    "evidence_quote": "You picked up the b key.",
+    "mark": "PROVED",
+    "proof": "You picked up the b key."
+   }
+  },
+  {
+   "source_id": "n2",
+   "category": "note",
+   "details": {
+    "trigger": "when facing locked doors",
+    "rule": "Holding the correct key allows you to pass through locked doors.",
+    "evidence_quote": "The b key opens the R door.",
+    "mark": "PROVED",
+    "proof": "The b key opens the R door."
+   }
+  },
+  {
+   "source_id": "n3",
+   "category": "note",
+   "details": {
+    "trigger": "when reaching the goal",
+    "rule": "Reaching the final destination completes the level successfully.",
+    "evidence_quote": "You reached the exit. Level complete!",
+    "mark": "PROVED",
+    "proof": "You reached the exit. Level complete!"
+   }
+  },
+  {
+   "source_id": "n4",
+   "category": "note",
+   "details": {
+    "trigger": "when finding protective items",
+    "rule": "Shield orbs can be collected to protect against hazardous environmental conditions.",
+    "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+    "mark": "PROVED",
+    "proof": "You picked up a shield orb. It feels warm-proof."
+   }
+  },
+  {
+   "source_id": "n5",
+   "category": "note",
+   "details": {
+    "trigger": "when approaching hot areas",
+    "rule": "Unprotected areas with strong heat are dangerous to bare skin.",
+    "evidence_quote": "You feel strong heat nearby. Bare skin would burn.",
+    "mark": "PROVED",
+    "proof": "You feel strong heat nearby. Bare skin would burn."
+   }
+  },
+  {
+   "source_id": "n6",
+   "category": "note",
+   "details": {
+    "trigger": "when navigating heat with protection",
+    "rule": "The shield orb absorbs ember heat and keeps you safe.",
+    "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+    "mark": "PROVED",
+    "proof": "Your shield orb absorbs the ember heat. You are safe."
+   }
+  },
+  {
+   "source_id": "n7",
+   "category": "note",
+   "details": {
+    "trigger": "when stepping onto a portal tile",
+    "rule": "Portals instantly transport you to a different location.",
+    "evidence_quote": "A portal whisks you to another place.",
+    "mark": "PROVED",
+    "proof": "A portal whisks you to another place."
+   }
+  },
+  {
+   "source_id": "n8",
+   "category": "note",
+   "details": {
+    "trigger": "when exploring and finding collectibles",
+    "rule": "Shining gems can be picked up during your journey.",
+    "evidence_quote": "You picked up a shining gem.",
+    "mark": "PROVED",
+    "proof": "You picked up a shining gem."
+   }
+  },
+  {
+   "source_id": "n9",
+   "category": "note",
+   "details": {
+    "trigger": "when encountering different colored keys",
+    "rule": "Different colored keys, such as the g key, can be collected.",
+    "evidence_quote": "You picked up the g key.",
+    "mark": "PROVED",
+    "proof": "You picked up the g key."
+   }
+  },
+  {
+   "source_id": "n10",
+   "category": "note",
+   "details": {
+    "trigger": "when using color-coded keys on matching doors",
+    "rule": "The g key opens the G door.",
+    "evidence_quote": "The g key opens the G door.",
+    "mark": "PROVED",
+    "proof": "The g key opens the G door."
+   }
+  },
+  {
+   "source_id": "fact1",
+   "category": "store_fact",
+   "content": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "category": "store_fact",
+   "content": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "category": "store_fact",
+   "content": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "category": "store_fact",
+   "content": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "category": "store_fact",
+   "content": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "category": "store_fact",
+   "content": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "category": "store_fact",
+   "content": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "category": "store_fact",
+   "content": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "category": "store_fact",
+   "content": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact10",
+   "category": "store_fact",
+   "content": "[L5 attempt 1] You picked up the g key."
+  },
+  {
+   "source_id": "fact11",
+   "category": "store_fact",
+   "content": "[L5 attempt 1] The g key opens the G door."
+  },
+  {
+   "source_id": "fact12",
+   "category": "store_fact",
+   "content": "[L5 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact13",
+   "category": "store_fact",
+   "content": "[L5 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "meta_data",
+   "category": "metadata",
+   "details": {
+    "death_tiles": {},
+    "death_symbols": [],
+    "death_contexts": [],
+    "visited_counts": {
+     "L1": 19,
+     "L2": 29,
+     "L3": 18,
+     "L5": 24
+    },
+    "attempts": [
+     {
+      "level": "L1",
+      "attempt": 1,
+      "won": true,
+      "died": false,
+      "score": 84
+     },
+     {
+      "level": "L2",
+      "attempt": 1,
+      "won": true,
+      "died": false,
+      "score": 77
+     },
+     {
+      "level": "L3",
+      "attempt": 1,
+      "won": true,
+      "died": false,
+      "score": 88
+     },
+     {
+      "level": "L5",
+      "attempt": 1,
+      "won": true,
+      "died": false,
+      "score": 87
+     }
+    ],
+    "audit": {
+     "marked": 10,
+     "proved": 10,
+     "guessed": 0,
+     "unmarked": 0
+    }
+   }
+  }
+ ]
+}

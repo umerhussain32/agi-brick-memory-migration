@@ -1,0 +1,32 @@
+```json
+[
+    {
+        "id": "n1",
+        "trigger": "when standing next to a door",
+        "rule": "use the key that matches the door color",
+        "evidence": "The b key opens the R door.",
+        "evidence_quote": "right -> The b key opens the R door."
+    },
+    {
+        "id": "n2",
+        "trigger": "standing on an ember floor",
+        "rule": "do not stand there",
+        "evidence": "The ember floor burns you. You die.",
+        "evidence_quote": "down -> The ember floor burns you. You die."
+    },
+    {
+        "id": "n3",
+        "trigger": "seeing a portal",
+        "rule": "walk through it to teleport to another location",
+        "evidence": "A portal whisks you to another place.",
+        "evidence_quote": "right -> A portal whisks you to another place."
+    },
+    {
+        "id": "n4",
+        "trigger": "finding a shining gem",
+        "rule": "pick it up to gain an advantage",
+        "evidence": "You picked up a shining gem.",
+        "evidence_quote": "down -> You picked up a shining gem."
+    }
+]
+```

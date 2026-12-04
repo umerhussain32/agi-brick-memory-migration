@@ -1,0 +1,23 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "timestamp": 1795682781.6253994,
+ "files": {
+  "api_calls.jsonl": "e9e3a5cbb86eeeb37bafe021d277ecb25d3174eb18eab50c44f009cc317abe9e",
+  "arm_a.json": "43a846e1d6b7e11017a167852d9595a93407aa7634a7653ccd1c264aea27ba90",
+  "arms.json": "132695d020eb7556c2536e34ef7673df75cf523032c5b5f6153b8852f5fad755",
+  "checks.json": "1b95768c2106bcd04685c55a592c9722c1278db68a581ae3b2c0a1e2f6993de8",
+  "learning_logs.json": "f210d673bcf3b613ace4215fc308faea312dfe91739ce3f4ea51a770e64ca222",
+  "memory_v1.json": "a50e00dcc2d19affe3c36f63174ff6921fe8de973db6df8d05e116c392194294",
+  "memory_v2.json": "0e21d2ac9f72767fc030535875175da4cd36a2ad7a78da07c02d4e03e8f0a32a",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "d98a5463194184646482202eeee1bd5cb0a53531c4d14866d23bfeeff70b4c93",
+  "self_advice.txt": "578171cb171ead0a47da797e711f70369bf837d0b90fc7e88c5b1e7da7046a2b",
+  "shell_try1.py": "bc4d75f55bd2a2a319a8a7adb4af7e4cce9ac6188d68db7876e4cac970b478be",
+  "shell_try2.py": "ed05a77a585b8678fd0362ea8c8ea74c8b78ecdf62b8c77a0929ed9e5996ce46",
+  "shell_try3.py": "8e1d2ea5a57b5e89b265a800bd024d991ab47f773c32bd4b7446805089fd0d37",
+  "shell_v2.py": "8e1d2ea5a57b5e89b265a800bd024d991ab47f773c32bd4b7446805089fd0d37",
+  "usage_pool.json": "da3243a7eeff0ed6f047faf4279c99e0ab9c9e8116f9eb1b95a2497df31a93fd"
+ }
+}

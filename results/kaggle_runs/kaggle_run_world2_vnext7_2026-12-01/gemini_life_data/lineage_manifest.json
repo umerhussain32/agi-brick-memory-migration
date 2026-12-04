@@ -1,0 +1,29 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "timestamp": 1796141919.9987884,
+ "files": {
+  "api_calls.jsonl": "60d9b8c349eb6536c36975a8f211160ccdaddb923608378cb655a814e95f6a66",
+  "arm_a.json": "da29afcf74c53fed55aeb67d8f9cb7f65bfabb1b8390e196a010205c0b8d85f7",
+  "arms.json": "ba0054570ec99834941620e101b3bf44ec4a6d8bfbbc11645a03a076016a66d0",
+  "arms_check.json": "98b2527be6630edca8cdd02477ed65a4000f96db059b46dc1234848acb2e54bf",
+  "checks.json": "66dc422ae80632fa0f72eab839e593642279eab235d051a9a1e3d4e7144d4c59",
+  "checks2.json": "5c7cdc35d783c56610a818ff3527fa4f4f357a77f229073e107be5287a3bcfb4",
+  "learning_logs.json": "59bb68a7ef237044aa9357bc3c3a15d9816257b84d51bdfad4cdaa29c15235e6",
+  "memory_v1.json": "176004550ae13d21bb73322e2103ed39b0d139128caa7e9bc3576bf405b90878",
+  "memory_v2.json": "1ab88fb30ea37336121470fd2e03e5f8425e7296f309476078038e91604b0b73",
+  "practice2.json": "253bde1c05e2729a5630de1f1079009ae51ca9c0cdc5d18431452e3a4329d380",
+  "prompts_log.jsonl": "db0b6b2ba5560eefc90a0ed3e307e981c8e90b4fc7b82b8560b0921e72178b5c",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "30c6bf5bcb5ca3c3cec249e4af9499abf38b87f48f671f982aa6ab7beb1f4986",
+  "self_advice.txt": "2c96a6504f97cf906e3facbd365a201ce58662964178d478c3fbba32b0fdc99b",
+  "shell_lgen1.py": "f143913ab460fe9f6256d65919f2528c6b1e228c868c14a85431d557f4005474",
+  "shell_r2_best.py": "f143913ab460fe9f6256d65919f2528c6b1e228c868c14a85431d557f4005474",
+  "shell_r2_try1.py": "a0ef690ddcecc505ae2caf73565bae418d9f2c36bb41774cf134972a67d5b79f",
+  "shell_r2_try2.py": "6dd0b1bc07a8a53f716642a9641fcd420f12de9c8af77010d7859b96b5a54d75",
+  "shell_r2_try3.py": "f143913ab460fe9f6256d65919f2528c6b1e228c868c14a85431d557f4005474",
+  "shell_v2.py": "f143913ab460fe9f6256d65919f2528c6b1e228c868c14a85431d557f4005474",
+  "usage_pool.json": "a670d405d5191d09cc589380333a886476fe5f542079a406f5bb68e9647244dc"
+ }
+}

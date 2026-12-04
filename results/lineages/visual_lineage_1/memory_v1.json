@@ -1,0 +1,26 @@
+[
+ {
+  "id": "n1",
+  "trigger": "When moving through a portal",
+  "rule": "Teleports to another location in the world.",
+  "evidence": "In Level L3, moving right three times led to a portal."
+ },
+ {
+  "id": "n2",
+  "trigger": "Picking up the 'b' key",
+  "rule": "Opens the 'R' door.",
+  "evidence": "In Level L1, picking up the 'b' key allowed movement through an otherwise blocked path."
+ },
+ {
+  "id": "n3",
+  "trigger": "Encountering the 'ember floor'",
+  "rule": "Causes death if stepped on.",
+  "evidence": "In all attempts of Level L2, stepping on the ember floor resulted in death."
+ },
+ {
+  "id": "n4",
+  "trigger": "Picking up a 'shining gem'",
+  "rule": "Increases score but does not affect gameplay mechanics.",
+  "evidence": "In Level L3, picking up a shining gem did not change the ability to navigate the maze."
+ }
+]

@@ -1,0 +1,148 @@
+{
+ "lineage": 1,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    2,
+    true,
+    false,
+    75
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    2,
+    true,
+    false,
+    75
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    54
+   ]
+  ],
+  "memory_store": {
+   "facts": 13,
+   "death_tiles": {
+    "L2": 1
+   }
+  },
+  "memory_notes": 3,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    94
+   ],
+   [
+    "L2",
+    false,
+    false,
+    -80
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "memory_v2_entries": 15,
+  "arms_BCD": {
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -70
+    ],
+    [
+     "L2",
+     false,
+     true,
+     -52
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "store_facts_carried": "13/13"
+   },
+   "complaint": ""
+  },
+  "shell_static": {
+   "passed": false,
+   "complaint": "create_agent is missing"
+  },
+  "smoke": {
+   "ran": false
+  },
+  "ablation": {
+   "ran": false
+  }
+ },
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": false,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   1,
+   -61
+  ],
+  "B_wins_score": [
+   0,
+   0
+  ],
+  "C_wins_score": [
+   0,
+   0
+  ],
+  "D_wins_score": [
+   0,
+   -202
+  ]
+ },
+ "protocol": "half-maturing pilot: V2-with-mind, shell-only redesign, weights frozen"
+}

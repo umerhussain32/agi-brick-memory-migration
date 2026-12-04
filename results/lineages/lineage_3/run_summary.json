@@ -1,0 +1,99 @@
+{
+ "lineage": 3,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    2,
+    true,
+    false,
+    63
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    2,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L2",
+    3,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L3",
+    1,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    2,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    3,
+    false,
+    false,
+    -75
+   ]
+  ],
+  "memory_notes": 5,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    41
+   ],
+   [
+    "L2",
+    false,
+    true,
+    -52
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "rewrite": {
+   "reply_chars": 2759,
+   "code_chars": 2236,
+   "has_create_agent": true,
+   "ruleset_present": false,
+   "syntax": "OK"
+  },
+  "converter": {
+   "reply_chars": 2422,
+   "code_chars": 2409,
+   "has_convert": true,
+   "syntax": "OK",
+   "converted_total": 3,
+   "converted_kept": 3
+  }
+ }
+}

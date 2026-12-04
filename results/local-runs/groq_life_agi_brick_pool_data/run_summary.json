@@ -1,0 +1,95 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 2,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 10,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": {
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try1.py\", line 81, in act: player_pos = parsed.get(\"player\", (None, None))"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: TypeError: unhashable type: 'list' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try2.py\", line 193, in act: if cache_key in self.value_cache:"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": true,
+    "score": 60,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    97,
+    97,
+    63
+   ]
+  },
+  "B": {
+   "wins": 2,
+   "scores": [
+    51,
+    93,
+    -80
+   ]
+  },
+  "C": {
+   "wins": 1,
+   "scores": [
+    81,
+    -59,
+    -80
+   ]
+  },
+  "D": {
+   "wins": 0,
+   "scores": [
+    -75,
+    -60,
+    -80
+   ]
+  }
+ },
+ "B_beats_C": true,
+ "usage": {}
+}

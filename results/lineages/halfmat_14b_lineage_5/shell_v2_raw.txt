@@ -1,0 +1,60 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+        self.episode_memory = []
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        inventory = obs.get("inventory", [])
+        
+        # Prepare the prompt
+        prompt = f"Current position: ({x}, {y})\n"
+        prompt += f"Inventory: {', '.join(inventory)}\n"
+        prompt += "Memory Entries:\n"
+        for entry in self.memory["entries"]:
+            prompt += f"Statement: {entry['statement']}\n"
+            prompt += f"Evidence Quote: {entry['evidence_quote']}\n\n"
+        
+        prompt += "Grid Layout:\n"
+        for row in grid_rows:
+            prompt += "".join(row) + "\n"
+        
+        prompt += "Episode Memory:\n"
+        for event in self.episode_memory:
+            prompt += f"{event}\n"
+        
+        prompt += "Choose your next action (up, down, left, right, wait):\n"
+        
+        # Call the model
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+        
+        # Extract the action
+        action = None
+        for _ in range(3):
+            match = re.search(r'\b(up|down|left|right|wait)\b', response)
+            if match:
+                action = match.group(1)
+                break
+            response = self.model_fn(prompt + "Please provide a valid action (up, down, left, right, wait):", max_new_tokens=8, temperature=0.1)
+            self.model_calls += 1
+        
+        if action is None:
+            action = "wait"
+        
+        # Update episode memory
+        self.episode_memory.append(f"Action taken: {action}")
+        
+        return action
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

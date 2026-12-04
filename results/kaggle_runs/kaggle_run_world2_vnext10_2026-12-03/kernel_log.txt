@@ -1,0 +1,1606 @@
+[{"stream_name":"stderr","time":8.720114689999999,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.72017141,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.023374757,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.023409067,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.023413797,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.023417517,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.788708897,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.788749037,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.788754536999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.788758067,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.111467881,"data":"9 key slot(s) written to gemini_keys.json (values never printed).\n"}
+,{"stream_name":"stdout","time":16.069664729,"data":"Writing gridworld.py\n"}
+,{"stream_name":"stdout","time":16.090862047,"data":"Writing agents.py\n"}
+,{"stream_name":"stdout","time":16.112948635,"data":"Writing memory_agent.py\n"}
+,{"stream_name":"stdout","time":16.286912339,"data":"Writing mind_pool.py\n"}
+,{"stream_name":"stdout","time":16.309545237,"data":"Writing gemini_pool.py\n"}
+,{"stream_name":"stdout","time":16.34541305,"data":"Writing agi_brick_groq.py\n"}
+,{"stream_name":"stdout","time":16.374081221,"data":"Writing improve.py\n"}
+,{"stream_name":"stdout","time":16.404763092,"data":"Writing improve2.py\n"}
+,{"stream_name":"stdout","time":16.42666889,"data":"Writing test_stub_run.py\n"}
+,{"stream_name":"stdout","time":16.447894258,"data":"Writing run_gemini_life.py\n"}
+,{"stream_name":"stdout","time":16.740945585,"data":"Doors loaded (labels only): gemini-1, gemini-2, gemini-3, gemini-4, gemini-5, gemini-6, gemini-7, gemini-8, gemini-9\n"}
+,{"stream_name":"stdout","time":16.740993595,"data":"  gemini-1: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.740999185,"data":"  gemini-2: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741002855,"data":"  gemini-3: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741006405,"data":"  gemini-4: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741009615,"data":"  gemini-5: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741012515,"data":"  gemini-6: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741015225,"data":"  gemini-7: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741018085,"data":"  gemini-8: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741021335,"data":"  gemini-9: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":16.741024825,"data":"Improvement files loaded: learning set ['L1', 'L2', 'L3', 'L5'] | ladder ['Q1', 'Q2', 'Q3', 'Q4'] | probe tries 12\n"}
+,{"stream_name":"stdout","time":16.741050865,"data":"Phase caps in calls: shell 400 | practice ladder 600\n"}
+,{"stream_name":"stdout","time":16.741054365,"data":"World 2 regime: the world's own feedback in Phases 1 and 5b (nothing added); SILENT in Phases 3, 5, 6, 6g (the exam).\n"}
+,{"stream_name":"stdout","time":16.741057725,"data":"World 2 VNext: exam clock 40 steps; harder audit (support AND contradiction); migration Gate 2; Rule 6 - every crossed entry in the step prompt, prompts recorded; Arm E = shuffled memory.\n"}
+,{"stream_name":"stdout","time":16.741062825,"data":"Life 2 fixes: the falsifier is tried against the record; Rule 7 - each step names the entry it acts on; the probe must survive all four mechanics (Q1-Q4) without crashing.\n"}
+,{"stream_name":"stdout","time":16.741066595,"data":"Life 4 fixes: a daily-wording 429 now rests a door for 90 seconds instead of closing it for the day (that trap cost Lives 2-3 whole phases); Arm E shuffles each entry's WHOLE content, not just its longest field; in-play marks are reported per arm.\n"}
+,{"stream_name":"stdout","time":16.741070655,"data":"Life 4 fix 4: the audit falsifier must aim at the claim's weak spot (a specific rival event, not a bare negation), and a PROVED mark must show the record line closest to that event.\n"}
+,{"stream_name":"stdout","time":16.741074595,"data":"Setup done. Now run the phases in order: 1, 2, 2b, 3, 4, 5, 5b, 6, 6g, 7.\n"}
+,{"stream_name":"stdout","time":16.778115988,"data":"No lineage.zip in this session - fresh start. Just run Phase 1.\n"}
+,{"stream_name":"stdout","time":220.183363582,"data":"[learn] L1 attempt 1: WON (84)\n"}
+,{"stream_name":"stdout","time":270.148813036,"data":"[learn] L1 attempt 2: WON (98)\n"}
+,{"stream_name":"stdout","time":369.659983338,"data":"[learn] L1 attempt 3: WON (98)\n"}
+,{"stream_name":"stdout","time":404.894085295,"data":"[learn] L1 attempt 4: WON (98)\n"}
+,{"stream_name":"stdout","time":507.412457593,"data":"[learn] L1 attempt 5: WON (98)\n"}
+,{"stream_name":"stdout","time":586.704639375,"data":"[learn] L2 attempt 1: WON (97)\n"}
+,{"stream_name":"stdout","time":654.332773637,"data":"[learn] L2 attempt 2: WON (97)\n"}
+,{"stream_name":"stdout","time":704.037286584,"data":"[learn] L2 attempt 3: WON (97)\n"}
+,{"stream_name":"stdout","time":763.943032239,"data":"[learn] L2 attempt 4: WON (97)\n"}
+,{"stream_name":"stdout","time":822.937472132,"data":"[learn] L2 attempt 5: WON (97)\n"}
+,{"stream_name":"stdout","time":869.824551016,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1415.485064253,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1599.148539959,"data":"[learn] L3 attempt 1: time out (-115)\n"}
+,{"stream_name":"stdout","time":1654.953118211,"data":"[learn] L3 attempt 2: WON (86)\n"}
+,{"stream_name":"stdout","time":1778.710243098,"data":"[learn] L3 attempt 3: WON (72)\n"}
+,{"stream_name":"stdout","time":1813.275193726,"data":"[learn] L3 attempt 4: WON (92)\n"}
+,{"stream_name":"stdout","time":1894.765459753,"data":"[learn] L3 attempt 5: WON (82)\n"}
+,{"stream_name":"stdout","time":1914.492790761,"data":"[learn] L5 attempt 1: died (-61)\n"}
+,{"stream_name":"stdout","time":2324.125871195,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":2449.936624943,"data":"[learn] L5 attempt 2: time out (-115)\n"}
+,{"stream_name":"stdout","time":2605.976358628,"data":"[learn] L5 attempt 3: WON (85)\n"}
+,{"stream_name":"stdout","time":3246.067057409,"data":"[learn] L5 attempt 4: time out (-110)\n"}
+,{"stream_name":"stdout","time":3407.163939457,"data":"[learn] L5 attempt 5: WON (81)\n"}
+,{"stream_name":"stdout","time":3407.163983826,"data":"Phase 1 done: 20 learning episodes saved.\n"}
+,{"stream_name":"stdout","time":3409.08591515,"data":"[notes] round 1: kept 6, dropped 0 (quote not verbatim)\n"}
+,{"stream_name":"stdout","time":3409.0859494,"data":"Phase 2 done: 6 notes, 59 store facts.\n"}
+,{"stream_name":"stdout","time":3442.659346329,"data":"[audit2] round 1: marked 6 of 6 notes, 0 marks dropped (a named line was not an exact copy)\n"}
+,{"stream_name":"stdout","time":3442.659373119,"data":"[audit2] done: {'marked': 6, 'proved': 6, 'guessed': 0, 'unmarked': 0, 'contradictions_noted': 0, 'falsifiers_found': 0, 'closest_shown': 6}\n"}
+,{"stream_name":"stdout","time":3442.659378769,"data":"Phase 2b done: audit 6 PROVED, 0 GUESSED, 0 unmarked.\n"}
+,{"stream_name":"stdout","time":3483.44451953,"data":"[arm A] L1: WON (98)\n"}
+,{"stream_name":"stdout","time":3490.426794937,"data":"[arm A] L2: WON (97)\n"}
+,{"stream_name":"stdout","time":3637.203347325,"data":"[arm A] L3: WON (72)\n"}
+,{"stream_name":"stdout","time":3637.203391035,"data":"Phase 3 done: Arm A wins 3/3.\n"}
+,{"stream_name":"stdout","time":3658.253726155,"data":"[migrate] round 1: PASS\n"}
+,{"stream_name":"stdout","time":3658.253759285,"data":"Phase 4 done: migration PASS - 65 entries crossed.\n"}
+,{"stream_name":"stdout","time":3939.528632666,"data":"[shell2] attempt 1: probe lost (-30)\n"}
+,{"stream_name":"stdout","time":3942.184351876,"data":"[shell2] attempt 2: REJECTED - runtime smoke: NameError: name 'json' is not defined | Crash location: File \"shell_r2_try2.py\", line 2, in \u003cmodule\u003e: json_mod = json\n"}
+,{"stream_name":"stdout","time":4195.653859436,"data":"[shell2] attempt 3: probe lost (-30)\n"}
+,{"stream_name":"stdout","time":4504.082509541,"data":"[shell2] attempt 4: probe lost (-30)\n"}
+,{"stream_name":"stdout","time":4839.389215204,"data":"[shell2] attempt 5: probe lost (-35)\n"}
+,{"stream_name":"stdout","time":5020.855803017,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5196.441454379,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5439.381433036,"data":"[shell2] attempt 6: probe lost (-35)\n"}
+,{"stream_name":"stdout","time":5547.90626258,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5812.541559122,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5897.050459832,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5933.716861085,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5949.149391424,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":5960.101823272,"data":"[shell2] attempt 7: probe lost (-35)\n"}
+,{"stream_name":"stdout","time":6036.932607278,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6122.828131636,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6127.896130636,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6143.573640262,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6191.768232176,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6215.392925077,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6252.031913004,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6257.096979266,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6314.463437111,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6319.53457803,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6334.089324645,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6358.76705879,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6368.827575659,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6411.281980526,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6416.346430634,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6469.92574825,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6506.76205259,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6511.838668693,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6521.59063644,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6587.618568867,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6592.689062185,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6605.674867045,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6620.917418573,"data":"[shell2] attempt 8: probe lost (-35)\n"}
+,{"stream_name":"stdout","time":6670.638081583,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6675.711667523,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6689.302847792,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6710.096207948,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6715.163380636,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6727.928480532,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6747.103214281,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6752.16625868,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6762.794692401,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6799.061348409,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6804.147964396,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6816.731575835,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6844.562060611,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6849.62533821,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6857.043155653,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6889.81467548,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6894.880378281,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6909.96672373,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6925.860413063,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6956.533410163,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":6961.606262782,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7000.699900985,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7023.107585439,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7028.177566798,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7039.184059076,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7051.471611806,"data":"[shell2] attempt 9: probe lost (-35)\n"}
+,{"stream_name":"stdout","time":7068.33640224,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7073.406330781,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7079.619285521,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7104.448067479,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7125.312162002,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7130.368231435,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7164.774419053,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7169.846704578,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7184.18641513,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7212.003861679,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7217.069626273,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7229.792159013,"data":"[shell2] attempt 10: probe WON (90)\n"}
+,{"stream_name":"stdout","time":7229.792194863,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7263.21495399,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7268.285214425,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7282.709109534,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7317.018246148,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7322.084710717,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7335.703688913,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7356.993543563,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7362.062643516,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7374.706918901,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7415.432604942,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7420.500185508,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7436.467945951,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7458.4825104,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7463.541161348,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7475.855107785,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7500.723768271,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7505.787793223,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7514.083717592,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7541.459113109,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7546.51793081,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7558.591558499,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7574.602430185,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7579.664679055,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7598.248304614,"data":"[shell2] attempt 10: won L1 but FROZE on Q1 (9 steps on one cell) - not accepted\n"}
+,{"stream_name":"stdout","time":7598.248339134,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7622.150610269,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7627.210830042,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7640.230748127,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7665.634378956,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7670.702316067,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7686.458980391,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7703.387461828,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7708.441612811,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7715.371981999,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7747.357649997,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7752.422269161,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7763.939271408,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7782.019358232,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7787.083763731,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7793.899948716,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7823.304525679,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7828.37255494,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7834.431650355,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7862.729800702,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7867.802627773,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7873.620029468,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7909.687656005,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7914.760582659,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7927.012042722,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7939.679309022,"data":"[shell2] attempt 11: probe lost (-30)\n"}
+,{"stream_name":"stdout","time":7939.679354602,"data":"[shell2] token cap reached (400000) - keeping the best shell so far\n"}
+,{"stream_name":"stdout","time":7939.679361462,"data":"[shell2] no shell won the probe in 11 tries; kept the best-scoring one (round 2 try 10, 90) for practice and the arms\n"}
+,{"stream_name":"stdout","time":7939.679366602,"data":"Phase 5 done: probe not passed - shell token cap reached - shell_v2.py holds the best shell.\n"}
+,{"stream_name":"stdout","time":7949.042371031,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7954.110954086,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7967.311437279,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":7996.741734791,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8001.806022596,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8014.600728774,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8038.686909027,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8043.755187157,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8049.947669919,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8073.295694281,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8078.372896309,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8091.388585231,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8104.034208865,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8109.090041323,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8123.574078114,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8146.950309581,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8152.011319769,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8162.586569754,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8181.702903128,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8186.760152791,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8200.432556158,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8225.743635957,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8230.817111897,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8236.755695017,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8266.916348998,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8271.973185928,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8286.856389613,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8331.364162123,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8336.438246107,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8350.012480246,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8385.933074518,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8391.001755488,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8405.172265764,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8427.097957046,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8432.166316428,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8444.707851683,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8468.887306908,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8473.959130838,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8480.098650973,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8493.361730039,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8498.421435959,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8504.616142024,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8535.256191737,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8540.325830167,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8554.958586625,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8584.096873613,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8589.16021353,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8608.458319036,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8637.935718924,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8643.003884424,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8660.910975667,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8717.109059228,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8722.179133537,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8728.422920161,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8745.541955004,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8750.620296155,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8764.777517038,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8793.600972838,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8798.660143968,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8804.95331892,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8825.454615045,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8830.517694986,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8838.394684286,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8868.727411756,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8873.801107456,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8879.712605843,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8898.593051124,"data":"[practice2] V1's bar on the ladder: total 215\n"}
+,{"stream_name":"stdout","time":8898.593089974,"data":"Q1: WON - score 90, steps 15, loops 0, pickups 1\n"}
+,{"stream_name":"stdout","time":8898.593094424,"data":"Q2: WON - score 87, steps 18, loops 0, pickups 1\n"}
+,{"stream_name":"stdout","time":8898.593097624,"data":"Q3: WON - score 73, steps 27, loops 5, pickups 0\n"}
+,{"stream_name":"stdout","time":8898.593100474,"data":"Q4: TIME OUT - score -35, steps 40, loops 18, pickups 1\n"}
+,{"stream_name":"stdout","time":8907.112052465,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8912.179589553,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8918.243044132,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8940.490560114,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8945.555883222,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8951.403967184,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8982.925085484,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8987.980616265,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":8994.118224339,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9027.86478032,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9032.928101864,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9039.751307646,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9055.922810084,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9060.997865145,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9068.26420983,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9086.073636164,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9091.133031864,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9099.289354412,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9118.812725111,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9123.876316564,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9137.266873686,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9159.029822985,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9164.09268426,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9173.060576868,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9191.655811994,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9196.73000109,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9207.783095419,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9239.042876229,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9244.105991062,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9251.770516587,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9287.637165423,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9292.700195024,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9299.071574833,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9332.337348464,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9337.396430249,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9349.928993648,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9381.047377434,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9386.11037414,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9400.4941595,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9437.041343918,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9442.115584793,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9448.667798715,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9476.054210375,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9481.132512146,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9494.794554105,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9520.839577217,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9525.914483859,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9534.897637058,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9563.201566887,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9568.261528989,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9576.142625863,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9632.831626345,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9637.896845922,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9644.406697796,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9675.416548552,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9680.479562606,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9697.996693392,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9719.463111984,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9724.529651588,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9734.884805842,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9772.019516292,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9777.085977787,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9783.493695156,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9802.350954487,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9807.411151601,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9816.095556984,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9846.411432308,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9851.468028731,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9858.782834661,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9899.466716101,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9904.520260004,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9910.618931097,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9929.671622705,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9934.735301951,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9941.769974462,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9967.363429106,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9972.446122592,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":9981.020058336,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10009.064361906,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10014.133165328,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10024.867571391,"data":"[practice2] generation 1: total -14 (bar 215)\n"}
+,{"stream_name":"stdout","time":10024.867616191,"data":"Q1: TIME OUT - score -35, steps 40, loops 33, pickups 1\n"}
+,{"stream_name":"stdout","time":10024.867621851,"data":"Q2: TIME OUT - score -35, steps 40, loops 33, pickups 1\n"}
+,{"stream_name":"stdout","time":10024.867626101,"data":"Q3: WON - score 91, steps 9, loops 0, pickups 0\n"}
+,{"stream_name":"stdout","time":10024.867648201,"data":"Q4: TIME OUT - score -35, steps 40, loops 31, pickups 1\n"}
+,{"stream_name":"stdout","time":10024.867650881,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10056.489987724,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10061.557093963,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10080.754217442,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10113.621546975,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10118.685978689,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10140.276232456,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10168.379522929,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10173.459917144,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10184.124263357,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10243.535284816,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10248.59488722,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10260.743090298,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10280.701968668,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10285.768981455,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10349.116340614,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10368.235644644,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10373.297561086,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10385.494222035,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10415.055555164,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10420.125387138,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10431.029572211,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10453.368582552,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10458.433715914,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10471.095058183,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10499.548421088,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10504.617605465,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10514.564556293,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10527.882000234,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10532.942870159,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10540.23696795,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10571.704637796,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10576.765252973,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10586.567281409,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10614.544253085,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10619.60792602,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10667.294128353,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10730.723505555,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10735.78872875,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10751.804528279,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10813.749419327,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10818.818621281,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10829.141458442,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10887.402922867,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10892.468866196,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10901.275936508,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10916.846025688,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10921.903008872,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10930.644288219,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10989.803387377,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":10994.866895793,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11004.618543601,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11024.092610163,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11029.156112096,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11038.815638885,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11055.798550977,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11060.860328693,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11080.753520652,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11111.516660914,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11116.586460911,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11135.605589177,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11172.12398002,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11177.344147436,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11183.479202011,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11213.257964306,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11218.323559242,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11232.492795548,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11299.075403132,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11304.137456039,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11318.978250138,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11346.997410588,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11352.079428508,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11362.412768496,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11394.989262385,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11400.053594614,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11411.821144251,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11442.988649873,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11448.055444945,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11454.709036312,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11472.660475718,"data":"[practice2] generation 2: total 94 (bar 215, best 94)\n"}
+,{"stream_name":"stdout","time":11472.660550068,"data":"Q1: WON - score 86, steps 19, loops 8, pickups 1\n"}
+,{"stream_name":"stdout","time":11472.660556658,"data":"Q2: WON - score 83, steps 22, loops 13, pickups 1\n"}
+,{"stream_name":"stdout","time":11472.660560938,"data":"Q3: TIME OUT - score -40, steps 40, loops 25, pickups 0\n"}
+,{"stream_name":"stdout","time":11472.660563758,"data":"Q4: TIME OUT - score -35, steps 40, loops 30, pickups 1\n"}
+,{"stream_name":"stdout","time":11489.81139614,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11494.878918124,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11508.346359672,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11521.402084567,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11526.462435216,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11542.858071832,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11575.222777802,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11580.28526342,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11595.255173177,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11632.966705752,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11638.029247819,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11654.623578092,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11686.154218609,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11691.220917846,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11702.294664148,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11720.194371687,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11725.262366056,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11731.63664579,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11753.452807482,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11758.526246848,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11769.689942008,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11796.497470918,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11801.563475954,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11808.433178744,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11831.773575292,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11836.836835588,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11850.988235681,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11877.762078286,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11882.838282983,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11894.015394687,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11929.780531559,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11934.840410127,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11959.598167094,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11980.613891978,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11985.685655056,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":11996.349031349,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12031.976539938,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12037.043817851,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12047.88734005,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12071.53289796,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12076.595125339,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12122.584212626,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12147.306573121,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12152.386841248,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12163.736547607,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12192.300329817,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12197.377363714,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12203.646354678,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12228.129001916,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12233.198895277,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12249.227319677,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12269.531246882,"data":"[practice2] generation 3: total 79 (bar 215, best 94)\n"}
+,{"stream_name":"stdout","time":12269.531295532,"data":"Q1: WON - score 78, steps 27, loops 15, pickups 1\n"}
+,{"stream_name":"stdout","time":12269.531301382,"data":"Q2: DIED - score -55, steps 5, loops 0, pickups 0\n"}
+,{"stream_name":"stdout","time":12269.531305972,"data":"Q3: WON - score 91, steps 9, loops 2, pickups 0\n"}
+,{"stream_name":"stdout","time":12269.531310542,"data":"Q4: TIME OUT - score -35, steps 40, loops 31, pickups 1\n"}
+,{"stream_name":"stdout","time":12276.163203045,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12281.227079332,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12288.943301743,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12312.516224957,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12317.578864814,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12328.42424065,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12346.560278286,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12351.625383445,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12363.714382628,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12390.336229491,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12395.402291814,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12408.080306063,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12431.727113725,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12436.789579872,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12451.172816093,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12485.881293656,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12490.949003783,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12502.784423087,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12527.518732235,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12532.580174598,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12548.178357458,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12578.312677965,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12583.377206126,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12595.956600669,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12626.94098608,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12632.017125353,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12643.400843134,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12666.093456539,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12671.155057143,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12684.163419953,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12709.998574638,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12715.060531627,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12725.854097048,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12755.386997201,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12760.503326038,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12772.232889528,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12785.400425614,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12790.45944948,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12803.465547448,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12837.025181565,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12842.092813695,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12888.884055217,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12905.761903527,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12910.83510811,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12925.992477,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12952.243181236,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12957.326174029,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12963.70910705,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12989.3451038,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":12994.415235781,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13000.782682875,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13023.032407585,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13028.106537309,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13042.70929502,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13047.77623113,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13066.583528969,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13071.649653529,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13084.438875794,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13122.74936107,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13127.811906146,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13141.112426777,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13158.68606365,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13163.746304174,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13172.801051977,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13194.965630903,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13200.023949007,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13206.537028697,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13211.600434037,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13239.406370165,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13244.47824841,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13258.855020043,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13263.914081626,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13291.243853675,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13296.312629073,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13301.402658154,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13314.476724008,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13319.542321276,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13340.253250909,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13353.557563008,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13358.637207336,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13363.708590878,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13377.123559172,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13382.206982469,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13396.013441578,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13423.613440244,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13428.681563498,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13438.376312984,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13443.441203212,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13456.481375706,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13474.033223749,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13479.09727492,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13484.16252015,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13493.996988935,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13499.070828348,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13519.232582658,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13524.317720347,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13529.360672058,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13535.654181374,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13540.726103394,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13549.673073389,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13564.394129707,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13569.456278048,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13574.518625147,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13584.792956306,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13589.868921305,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13602.394266318,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13621.715154969,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13626.783479739,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13631.854378207,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13643.497144147,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13653.550657389,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13670.578577703,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13675.640583514,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13680.706036356,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13692.953403498,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13698.021513793,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13709.461649688,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13727.457708116,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13732.521579265,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13737.590280823,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13745.955855459,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13751.021936397,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13762.335729944,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13778.850448071,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13783.920328179,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13788.98717032,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13796.844800823,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13801.911263965,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13813.828032921,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13833.128367038,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13838.188421218,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13850.204414112,"data":"[practice2] generation 4: total -145 (bar 215, best 94)\n"}
+,{"stream_name":"stdout","time":13850.204458082,"data":"Q1: TIME OUT - score -35, steps 40, loops 36, pickups 1\n"}
+,{"stream_name":"stdout","time":13850.204464932,"data":"Q2: TIME OUT - score -35, steps 40, loops 27, pickups 1\n"}
+,{"stream_name":"stdout","time":13850.204468882,"data":"Q3: TIME OUT - score -40, steps 40, loops 26, pickups 0\n"}
+,{"stream_name":"stdout","time":13850.204471702,"data":"Q4: TIME OUT - score -35, steps 40, loops 29, pickups 1\n"}
+,{"stream_name":"stdout","time":13850.204474482,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13855.338997432,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13867.667326051,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13880.616243153,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13885.673142182,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13890.743395882,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13903.420594844,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13908.488234535,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13914.838855007,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13937.768015025,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13942.834966755,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13947.910282435,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13959.456383727,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13964.521249951,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13975.617369761,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13986.7076093,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13991.770524752,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":13999.775953712,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14004.829107443,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14016.978225798,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14036.248739333,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14041.305043163,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14046.364108075,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14064.785117492,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14070.01964598,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14077.215036796,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14082.287008291,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14108.695186156,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14113.759826867,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14118.826233044,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14125.840304297,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14130.89788723,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14145.016023172,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14150.079830259,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14155.149650388,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14164.906972566,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14169.979047287,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14181.583601669,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14206.709899212,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14218.706314436,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14223.769165148,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14230.328655398,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14246.690269983,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14251.739064379,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14256.808806717,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14262.726276587,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14267.794257979,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14278.250354456,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14297.54564862,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14302.603802018,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14307.678238991,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14313.926029316,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14318.994685529,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14330.793808181,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14345.713913522,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14350.780410783,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14355.850816373,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14362.035635159,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14367.101230499,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14373.385726976,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14390.391564085,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14395.474951959,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14400.519624236,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14410.681771388,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14415.743337798,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14426.054049665,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14437.579563439,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14442.647593351,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14447.709567431,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14465.586112882,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14484.890551523,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14489.983010293,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14495.035639735,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14501.277908519,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14506.32906532,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14515.118454677,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14526.084431701,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14531.146653689,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14536.21163547,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14545.944716406,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14551.007601455,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14558.802342193,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14575.884272653,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14580.945582813,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14586.012476012,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14593.785038761,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14598.863275162,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14608.411894239,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14619.751303078,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14624.831458976,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14629.876083566,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14635.869281537,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14647.119520173,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14662.720052209,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14667.797586685,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14675.035687936,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14680.100436945,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14692.122994508,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14714.789361902,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14724.84033652,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14729.905842785,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14753.361521413,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14758.445547825,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14763.495673114,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14774.373550626,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14779.426764886,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14790.377149047,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14801.815026113,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14806.882213493,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14811.941425915,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14820.73267134,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14825.804119421,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14832.71490629,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14845.811275266,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14850.899274065,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14855.943616267,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14867.553206239,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14872.616662349,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14884.104525844,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14897.624060396,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14902.682246426,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14907.742574567,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14918.838261079,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14923.899154941,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14943.92104806,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14949.006013341,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14954.054244791,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14964.399673441,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14969.460381,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14986.195124254,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14991.257522184,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":14996.324048224,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15007.183308815,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15012.274542976,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15018.538115093,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15036.634641769,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15041.694694671,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15046.77901465,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15053.445450221,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15058.500768883,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15064.991871895,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15085.27253756,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15090.328427767,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15133.915705307,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15140.009877603,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15145.082889278,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15156.133562243,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15179.998400563,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15185.061883582,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15190.129318536,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15197.591590226,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15202.637139297,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15212.325088993,"data":"[practice2] generation 5: total -21 (bar 215, best 94)\n"}
+,{"stream_name":"stdout","time":15212.325134043,"data":"Q1: TIME OUT - score -35, steps 40, loops 36, pickups 1\n"}
+,{"stream_name":"stdout","time":15212.325140503,"data":"Q2: TIME OUT - score -35, steps 40, loops 29, pickups 1\n"}
+,{"stream_name":"stdout","time":15212.325145353,"data":"Q3: WON - score 84, steps 16, loops 3, pickups 0\n"}
+,{"stream_name":"stdout","time":15212.325149523,"data":"Q4: TIME OUT - score -35, steps 40, loops 30, pickups 1\n"}
+,{"stream_name":"stdout","time":15212.325154013,"data":"[practice2] token cap reached (600000) - keeping the best shell and going to the exam\n"}
+,{"stream_name":"stdout","time":15212.325159133,"data":"[practice2] done: best = generation 2 with ladder total 94 vs V1's bar 215 - did not pass the bar (practice token cap reached). That shell is now shell_v2.py for the exam.\n"}
+,{"stream_name":"stdout","time":15212.325164073,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15223.670966598,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15228.755650859,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15233.792906579,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15245.383049872,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15250.447393206,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15261.210646047,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15279.697430309,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15284.763023509,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15289.825407419,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15300.166237783,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15305.227300998,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15319.981079092,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15336.343538154,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15341.404621839,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15346.471965734,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15356.841293223,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15361.931049313,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15370.397660851,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15383.439191431,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15388.497729357,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15393.586279441,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15400.291778477,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15405.357644485,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15413.755902311,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15427.923978122,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15432.984669018,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15438.045247682,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15444.75068324,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15449.815128344,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15456.148077877,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15471.859458714,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15476.925290811,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15482.004383962,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15494.276599676,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15499.368340622,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15508.696847628,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15524.009126536,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15529.06553402,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15534.149895134,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15546.053303255,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15551.122561678,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15557.131720997,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15570.470971104,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15575.530564878,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15580.589640942,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15587.248751344,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15592.314354776,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15601.144732329,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15607.217623345,"data":"[practice2] final probe re-take by the best ladder shell: lost (-30)\n"}
+,{"stream_name":"stdout","time":15607.217655255,"data":"Phase 5b done: best ladder generation 2 scored 94 vs V1's bar 215 - did not pass the bar. The exam will use that body.\n"}
+,{"stream_name":"stdout","time":15607.418963451,"data":"[ablation] nonsense mind did not win - VALID\n"}
+,{"stream_name":"stdout","time":15612.489100006,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15617.552337611,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15622.619107315,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15628.767564841,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15633.835329666,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15640.531938453,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15659.577279924,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15664.637275558,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15669.709292823,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15680.799361015,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15685.8663346,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15692.503068779,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15710.121202065,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15715.201456246,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15720.237374301,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15726.466114416,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15731.536618772,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15740.171481577,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15760.760584899,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15765.819375194,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15770.885542349,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15777.089007164,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15782.148011329,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15789.675677362,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15805.325446509,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15810.418076734,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15815.45336232,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15821.37992199,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15826.440046655,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15832.971936196,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15850.010665377,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15855.069546304,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15860.141673227,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15871.568627378,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15876.654227498,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15888.059857776,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15899.165064199,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15904.233923323,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15909.328972608,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15920.620308091,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15925.686605704,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15934.321143768,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15953.034279594,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15958.290952143,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15963.36361975,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15974.520880622,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15979.58701171,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15985.768019203,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":15996.579914789,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16001.641127156,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16006.731606358,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16012.982218993,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16018.040415071,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16023.87422806,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16045.153438991,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16050.211565466,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16055.283271472,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16068.07403301,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16073.325584127,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16081.895410805,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16095.946538098,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16101.006408651,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16106.096039079,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16115.481889048,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16120.552015562,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16133.395222908,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16151.176878536,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16156.241953984,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16161.309036718,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16170.068894249,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16175.156787258,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16186.686369339,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16205.234623837,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16210.281598234,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16215.340619137,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16225.543223015,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16230.613160569,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16240.317949446,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16270.071574445,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16275.156045659,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16280.185557454,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16286.300031092,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16291.359165008,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16304.931295998,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16325.121770479,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16330.199032565,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16335.292759837,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16347.859791127,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16352.923697606,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16361.898816583,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16387.328065626,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16392.395241556,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16405.588225845,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16410.657629685,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16426.06641613,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16438.810750321,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16443.90430178,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16448.950197421,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16455.629775468,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16460.695701247,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16498.041338164,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16512.508861649,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16517.567663237,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16522.635162959,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16535.82856995,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16540.894508096,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16547.01689521,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16558.358732297,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16563.421380031,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16568.521766449,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16578.526458661,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16583.591001187,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16591.701639129,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16605.089240736,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16610.148545097,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16615.214969904,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16670.660538634,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16675.720414972,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16683.216842371,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16699.191613406,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16704.280258404,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16709.320430574,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16716.736162493,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16721.812413552,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16729.31968026,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16745.864971292,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16750.933146039,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16755.996167887,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16767.242533362,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16772.30934568,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16778.514814878,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16791.656466755,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16796.734944595,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16801.833820392,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16812.615908222,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16817.673030374,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16827.403214316,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16846.493128771,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16851.543868509,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16856.610527089,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16865.442029283,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16870.528946949,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16880.422523553,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16898.393887255,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16903.4866012,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16908.525853018,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16914.996643252,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16920.064136841,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16926.482693223,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16945.872570329,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16950.937568945,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16956.000908364,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16963.599776543,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16968.69092727,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":16979.758593126,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17029.204205916,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17034.262426455,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17039.314314964,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17055.959915662,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17061.04431054,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17067.272204466,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17090.428937134,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17095.525530372,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17100.567923744,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17108.696525943,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17113.770316751,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17125.412936491,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17144.742264376,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17149.801408555,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17154.867909844,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17165.301402669,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17170.372369965,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17181.8254304,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17198.425627084,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17203.49063015,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17208.554154635,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17220.068265903,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17225.156193733,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17235.764296014,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17250.789574926,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17255.852805959,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17260.924984921,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17267.563304907,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17272.632029199,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17281.530859288,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17295.49899896,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17300.590625857,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17305.633067298,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17315.207969881,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17320.270045731,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17340.202796827,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17351.603979139,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17356.670642627,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17361.734290679,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17368.572835273,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17373.667852127,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17381.362213112,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17397.779117422,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17402.846871398,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17407.946401053,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17422.931402884,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17427.993609557,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17439.870532664,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17463.279862317,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17468.345775384,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17473.449710451,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17485.55261296,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17490.619026547,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17496.979277551,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17507.033224685,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17520.010213771,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17525.076389797,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17530.139743804,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17535.229827402,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17540.271406886,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17545.338515502,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17550.405958499,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17555.474723795,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17567.073578616,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17572.14715864,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17577.208875547,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17582.269980043,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17587.508309407,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17592.572765912,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17607.728724263,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17612.798706109,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17617.869845086,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17622.931846941,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17627.99257276,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17633.055880845,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17642.51080555,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17647.574373935,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17652.647329311,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17657.707016108,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17662.777251432,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17672.501897943,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17677.538452814,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17682.616150197,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17696.179219603,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17701.244921638,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17706.334916355,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17712.740965253,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17717.811467734,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17724.758317289,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17737.463836499,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17742.524585927,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17747.600230376,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17754.282025151,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17759.343435518,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17764.413078955,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17769.502315701,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17774.525015849,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17779.585027824,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17788.225426832,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17793.286163643,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17798.354966705,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17803.45203904,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17808.497441748,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17813.562482864,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17819.669899662,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17824.740945061,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17829.807857466,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17834.896645143,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17839.931695588,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17846.65966345,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17851.728837423,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17856.784938879,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17864.529483155,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17869.619922928,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17881.023692749,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17886.09182044,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17909.711477327,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17914.780284254,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17919.848358459,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17926.528296437,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17931.593434794,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17943.280831833,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17953.332910938,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17958.392098561,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17963.456132859,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17968.521363927,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17980.202167225,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17985.266909828,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":17990.327886944,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18002.232281658,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18007.300077183,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18012.400950411,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18019.888714927,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18024.950963363,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18031.998584997,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18045.199999428,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18050.256249877,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18055.333600034,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18060.395286816,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18065.467688643,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18070.52741102,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18075.613626105,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18080.651248923,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18088.79186175,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18093.864903776,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18098.93345585,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18103.99836335,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18109.090372062,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18114.126889029,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18119.203739266,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18125.834136956,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18130.902301894,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18135.970260399,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18141.066147194,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18146.108089711,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18151.172332421,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18160.985448957,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18166.084129872,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18171.178975727,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18176.218450166,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18189.662559363,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18194.730568441,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18199.7961448,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18210.536899497,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18215.598516357,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18234.919653644,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18239.983646181,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18245.081154079,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18250.116150084,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18255.173557311,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18260.229436746,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18265.294809703,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18273.570988356,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18278.671794762,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18283.70547745,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18288.947258045,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18294.010282211,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18299.067429645,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18304.131547542,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18317.559254792,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18322.627816056,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18327.688205255,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18332.746255872,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18337.824046326,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18342.898583641,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18349.571068911,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18354.630858929,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18359.699083556,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18364.76676248,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18371.306048524,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18376.374861429,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18381.464335794,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18387.705560521,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18392.773159821,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18399.496646379,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18414.256199642,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18419.323007878,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18424.389063919,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18429.451815934,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18434.520112357,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18439.581849451,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18444.677687833,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18449.713875947,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18457.415919631,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18462.478953994,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18467.546203216,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18472.611412999,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18477.73017368,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18482.769542314,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18489.201034216,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18494.268545026,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18499.32642677,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18504.385704044,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18509.482599464,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18514.52077338,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18528.528855204,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18533.586888475,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18538.64659187,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18543.74101653,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18548.771674039,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18556.430903851,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18561.481023542,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18566.538407609,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18571.604304848,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18580.224661154,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18585.297536187,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18590.36748382,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18603.663602309,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18618.164561011,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18623.227014492,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18628.297182007,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18633.363336061,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18638.423214135,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18643.517079957,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18648.561323969,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18653.625974186,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18659.948793552,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18665.022257206,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18670.095637849,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18675.183377234,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18680.210800076,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18685.277719118,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18690.339429101,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18696.560899759,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18701.627826758,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18706.72592748,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18711.750731283,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18716.823916956,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18721.888664061,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18728.133405701,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18733.197699574,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18738.290108586,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18743.323765299,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18748.388407092,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18754.868388109,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18759.930738594,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18764.989911167,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18770.078805159,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18776.333245892,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18781.393829483,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18786.453262206,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18794.069519571,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18799.137550874,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18805.075224963,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18816.171317289,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18821.243068025,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18826.314653895,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18831.38974294,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18836.493227702,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18841.518326867,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18849.07291056,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18854.141738377,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18860.615332271,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18865.691156333,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18870.789322579,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18875.82624535,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18880.893252843,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18885.960804007,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18892.203968238,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18897.259111181,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18902.351066,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18907.381739537,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18912.449907771,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18920.749676944,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18925.810751817,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18930.873964579,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18935.983051802,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18942.116129204,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18947.174178577,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18952.224139601,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18958.482395491,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18963.53661223,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18971.462203455,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18982.579419284,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18987.63144802,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18992.698827098,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":18997.760289965,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19002.865721374,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19007.889573852,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19012.955822371,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19018.023952627,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19023.854200853,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19028.919445537,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19034.025847254,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19039.057585463,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19044.115573817,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19049.17966296,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19054.245428773,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19060.436424505,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19070.490028572,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19075.563369026,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19080.63315172,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19085.699779023,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19090.757188721,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19096.931279508,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19102.030560351,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19107.052016947,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19112.115515539,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19117.90678005,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19122.975054982,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19128.037633416,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19134.05952349,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19146.249632588,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19151.313647051,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19156.388735654,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19161.447984787,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19166.540238549,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19171.563695294,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19176.62577115,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19181.68693102,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19187.563324824,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19192.624697091,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19197.719107045,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19202.750186969,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19207.817727682,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19212.878512167,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19217.939249598,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19227.618939995,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19232.715067155,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19237.741708375,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19242.794888635,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19247.861733806,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19252.93183059,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19258.879048792,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19263.97958228,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19269.011874673,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19274.071231347,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19279.138720501,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19284.9503469,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19290.014406987,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19295.110924594,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19300.131145869,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19305.98217811,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19311.037024471,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19316.097372815,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19321.911708387,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19327.011393635,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19332.781360575,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19343.664237611,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19348.728475621,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19353.801903067,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19358.906091726,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19363.92980658,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19368.997517786,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19374.065576247,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19379.13989428,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19385.006184001,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19390.22209386,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19395.257905132,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19400.359544215,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19405.41861996,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19410.485806072,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19415.555095476,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19421.400029504,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19426.463072516,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19431.522656551,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19436.583823326,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19441.651851549,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19446.716447135,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19452.924883557,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19457.992235285,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19463.046800958,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19468.105393003,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19473.172818441,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19479.51709074,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19484.604296284,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19489.637665896,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19494.705795867,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19500.787415855,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19505.849027757,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19510.902036234,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19516.715284174,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19521.774074498,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19527.810987776,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19539.02825971,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19544.091996042,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19549.195212845,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19554.226090816,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19559.296472225,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19564.355978052,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19569.430267782,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19575.557943031,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19580.660626995,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19585.720239742,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19590.791461098,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19595.850517661,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19600.922453516,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19605.997912583,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19612.238980104,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19617.309001669,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19622.374533036,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19627.430827459,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19632.503837705,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19638.939560906,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19644.041432369,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19649.063334965,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19654.130141639,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19659.184051624,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19665.28673757,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19670.348140128,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19675.4600976,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19680.485900458,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19686.375073717,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19691.430674812,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19696.497884516,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19702.407181335,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19707.511887429,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19713.413445573,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19724.568267383,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19729.630722065,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19734.694720713,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19739.80141989,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19744.83371754,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19749.903267957,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19754.974153376,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19760.033239038,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19765.933568876,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19771.03959403,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19776.072876496,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19781.135838461,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19786.196641856,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19791.261537014,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19796.318463026,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19802.107728138,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19807.172910834,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19812.238247474,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19817.303356826,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19822.374002244,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19827.441194125,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19833.656380439,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19838.733453763,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19843.79909957,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19848.868896702,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19853.942612169,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19860.211188491,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19865.303317206,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19870.33546014,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19875.402744695,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19881.322173858,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19886.39508855,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19891.464263716,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19897.482050952,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19902.552646838,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19908.418002579,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19919.543473184,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19924.614960977,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19929.722032338,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19934.747959655,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19939.81974442,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19944.877235376,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19949.945088623,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19955.003132995,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19961.108009142,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19966.176214689,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19971.24235878,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19976.307205028,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19981.370929983,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19986.441768808,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19991.549810443,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":19997.434933101,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20002.50154659,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20007.560958251,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20012.628335108,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20017.698014552,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20022.80548127,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20029.816946605,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20034.874062419,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20039.94151824,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20045.012986301,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20050.807692012,"data":"[arm B] wins 3/9 (3 plays per level)\n"}
+,{"stream_name":"stdout","time":20050.807733292,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20055.981476195,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20061.00957205,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20066.755252183,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20071.821221238,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20077.531535,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20088.155744103,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20093.219240779,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20098.286156354,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20103.351318866,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20108.46676367,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20113.531206606,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20118.639444882,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20123.665232888,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20129.31873855,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20134.389057895,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20139.456745692,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20144.527871457,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20149.62887932,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20154.655326387,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20159.724679051,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20165.343674936,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20170.401328073,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20175.470599518,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20180.558294801,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20185.587310377,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20190.641245712,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20196.331913665,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20201.392389192,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20206.454743936,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20211.565338561,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20216.590522308,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20223.259374531,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20228.321240868,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20233.400669262,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20238.464347406,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20244.273710797,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20249.346156494,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20254.40893009,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20260.440235976,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20265.50064225,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20274.006085373,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20279.104400227,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20284.127639592,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20289.194773466,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20294.257880815,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20299.326997367,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20304.393772502,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20309.504300036,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20314.534599443,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20319.334850232,"data":"\n"}
+,{"stream_name":"stdout","time":20319.334887682,"data":"STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 105 calls (cap 480/day), tokens 141684; gemini-2: 109 calls (cap 480/day), tokens 177869; gemini-3: 338 calls (cap 480/day), tokens 901850; gemini-4: 344 calls (cap 480/day), tokens 982465; gemini-5: 106 calls (cap 480/day), tokens 142018; gemini-6: 106 calls (cap 480/day), tokens 169967; gemini-7: 342 calls (cap 480/day), tokens 904931; gemini-8: 353 calls (cap 480/day), tokens 1012927; gemini-9: 328 calls (cap 480/day), tokens 887838)\n"}
+,{"stream_name":"stdout","time":20319.334899082,"data":"Everything done so far is saved. After the next 1:00 PM PKT reset, re-run the Setup cell, then THIS phase cell - it resumes.\n"}
+,{"stream_name":"stdout","time":20319.753927976,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20331.500048841,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20336.57281876,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20341.760616945,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20347.528168835,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20352.630633998,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20357.655090248,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20362.721985911,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20367.78017593,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20372.848847491,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20377.923346945,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20383.015553913,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20388.039202328,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":20392.839658606,"data":"\n"}
+,{"stream_name":"stdout","time":20392.839696456,"data":"STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 105 calls (cap 480/day), tokens 141684; gemini-2: 109 calls (cap 480/day), tokens 177869; gemini-3: 338 calls (cap 480/day), tokens 901850; gemini-4: 345 calls (cap 480/day), tokens 985785; gemini-5: 106 calls (cap 480/day), tokens 142018; gemini-6: 106 calls (cap 480/day), tokens 169967; gemini-7: 342 calls (cap 480/day), tokens 904931; gemini-8: 353 calls (cap 480/day), tokens 1012927; gemini-9: 330 calls (cap 480/day), tokens 894547)\n"}
+,{"stream_name":"stdout","time":20392.839709146,"data":"Everything done so far is saved. After the next 1:00 PM PKT reset, re-run the Setup cell, then THIS phase cell - it resumes.\n"}
+,{"stream_name":"stdout","time":20393.037118371,"data":"\n"}
+,{"stream_name":"stdout","time":20393.037147632,"data":"=== SIMPLE SCORE ===\n"}
+,{"stream_name":"stdout","time":20393.037152682,"data":"Memory crossed: YES (6 notes, 59 facts)\n"}
+,{"stream_name":"stdout","time":20393.037156742,"data":"A (V1 + memory): 3/3\n"}
+,{"stream_name":"stdout","time":20393.037160672,"data":"B (V2 shell + crossed memory): 3/9 (3 plays per level)\n"}
+,{"stream_name":"stdout","time":20393.037164672,"data":"C (V2 shell + empty memory): 0/9 (3 plays per level)\n"}
+,{"stream_name":"stdout","time":20393.037168662,"data":"D (human shell + crossed memory): 0/3\n"}
+,{"stream_name":"stdout","time":20393.037172532,"data":"B beats C: YES\n"}
+,{"stream_name":"stdout","time":20393.037176452,"data":"\n"}
+,{"stream_name":"stdout","time":20393.037180372,"data":"=== IMPROVEMENT ROUND 2 RECORD ===\n"}
+,{"stream_name":"stdout","time":20393.037184322,"data":"Probe (round 2): passed NO | tries 11 | best score 90 (round 2 try 10) | shell token cap reached\n"}
+,{"stream_name":"stdout","time":20393.037189112,"data":"Final probe re-take: {'won': False, 'score': -30, 'steps': 40, 'shell': 'ladder generation 2'}\n"}
+,{"stream_name":"stdout","time":20393.037193492,"data":"Ladder: V1's bar 215 | best self-made body 94 (generation 2) | passed the bar: NO\n"}
+,{"stream_name":"stdout","time":20393.037197782,"data":"Check plays (B/C/D wins per extra round): []\n"}
+,{"stream_name":"stdout","time":20393.037202441,"data":"Phase 7 done: run_summary.json written (with the improvement record).\n"}
+,{"stream_name":"stdout","time":20393.265924927,"data":"Memory crossed: YES\n"}
+,{"stream_name":"stdout","time":20393.265958587,"data":"Arm A wins: 3/3\n"}
+,{"stream_name":"stdout","time":20393.265998857,"data":"Arm B wins: 3/9\n"}
+,{"stream_name":"stdout","time":20393.266003907,"data":"  B L1: 2 of 3 plays won\n"}
+,{"stream_name":"stdout","time":20393.266007917,"data":"  B L2: 1 of 3 plays won\n"}
+,{"stream_name":"stdout","time":20393.266011827,"data":"  B L3: 0 of 3 plays won\n"}
+,{"stream_name":"stdout","time":20393.266015727,"data":"B beats C: YES\n"}
+,{"stream_name":"stdout","time":20393.266019557,"data":"Arm C wins: MISSING - this arm has no scores in the summary\n"}
+,{"stream_name":"stdout","time":20393.266023617,"data":"Arm D wins: MISSING - this arm has no scores in the summary\n"}
+,{"stream_name":"stdout","time":20393.266046297,"data":"Arm E wins: MISSING - this arm has no scores in the summary\n"}
+,{"stream_name":"stdout","time":20393.301519097,"data":"Memory visibility: 65 of 65 crossed entries appeared in step prompts (2107 recorded)\n"}
+,{"stream_name":"stdout","time":20393.301549567,"data":"In-play memory marks: 599 of 741 V2 step replies named an entry or said none applies\n"}
+,{"stream_name":"stdout","time":20393.301554167,"data":"  arm B: 201 of 284 step replies marked\n"}
+,{"stream_name":"stdout","time":20393.301557856,"data":"  arm C: 0 of 11 step replies marked\n"}
+,{"stream_name":"stdout","time":20393.301561087,"data":"Ablation valid: YES\n"}
+,{"stream_name":"stdout","time":20393.301563847,"data":"Note audit: 6 PROVED, 0 GUESSED, 0 unmarked, 0 with a line against\n"}
+,{"stream_name":"stdout","time":20393.301566656,"data":"Probe (round 2): passed NO in 11 tries, best 90\n"}
+,{"stream_name":"stdout","time":20393.301569416,"data":"Ladder: V1 bar 215, best self-made body 94 (generation 2), passed the bar: NO\n"}
+,{"stream_name":"stdout","time":20393.301572287,"data":"Check plays (B/C/D wins per extra round): []\n"}
+,{"stream_name":"stdout","time":20393.628614111,"data":"lineage.zip written: 69 files, 540,435 bytes\n"}
+,{"stream_name":"stdout","time":20393.628649211,"data":"inside: agents.py, agi_brick_groq.py, gemini_life_data/__pycache__/shell_lgen1.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen2.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen2_try1.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen3.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen3_try2.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen4.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen4_try3.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen5.cpython-313.pyc, gemini_life_data/__pycache__/shell_lgen5_try4.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try1.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try10.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try11.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try2.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try3.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try4.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try5.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try6.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try7.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try8.cpython-313.pyc, gemini_life_data/__pycache__/shell_r2_try9.cpython-313.pyc, gemini_life_data/__pycache__/shell_v2.cpython-313.pyc, gemini_life_data/api_calls.jsonl, gemini_life_data/arm_a.json, gemini_life_data/arms.json, gemini_life_data/checks.json, gemini_life_data/checks2.json, gemini_life_data/learning_logs.json, gemini_life_data/lineage_manifest.json, gemini_life_data/memory_v1.json, gemini_life_data/memory_v2.json, gemini_life_data/memory_visibility.json, gemini_life_data/practice2.json, gemini_life_data/prompts_log.jsonl, gemini_life_data/reference_shell.py, gemini_life_data/run_summary.json, gemini_life_data/self_advice.txt, gemini_life_data/shell_lgen1.py, gemini_life_data/shell_lgen2.py, gemini_life_data/shell_lgen2_try1.py, gemini_life_data/shell_lgen3.py, gemini_life_data/shell_lgen3_try2.py, gemini_life_data/shell_lgen4.py, gemini_life_data/shell_lgen4_try3.py, gemini_life_data/shell_lgen5.py, gemini_life_data/shell_lgen5_try4.py, gemini_life_data/shell_r2_best.py, gemini_life_data/shell_r2_try1.py, gemini_life_data/shell_r2_try10.py, gemini_life_data/shell_r2_try11.py, gemini_life_data/shell_r2_try2.py, gemini_life_data/shell_r2_try3.py, gemini_life_data/shell_r2_try4.py, gemini_life_data/shell_r2_try5.py, gemini_life_data/shell_r2_try6.py, gemini_life_data/shell_r2_try7.py, gemini_life_data/shell_r2_try8.py, gemini_life_data/shell_r2_try9.py, gemini_life_data/shell_v2.py, gemini_life_data/usage_pool.json, gemini_pool.py, gridworld.py, improve.py, improve2.py, memory_agent.py, mind_pool.py, run_gemini_life.py, test_stub_run.py\n"}
+,{"stream_name":"stderr","time":20397.140001655,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20397.140042825,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20397.303586002,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20397.303624092,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20398.022326218,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":20398.242250274,"data":"[NbConvertApp] Writing 336884 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":20400.567032051,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20401.425697084,"data":"[NbConvertApp] Writing 1114910 bytes to __results__.html\n"}
+]

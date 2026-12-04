@@ -1,0 +1,149 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "type": "note",
+   "trigger": "when you stand in front of a locked door that matches a key you have",
+   "rule": "Using the matching key automatically opens the door; you don't need an extra action.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n2",
+   "type": "note",
+   "trigger": "when you see a colored key on the floor",
+   "rule": "Pick it up immediately; the key will be needed later to open the same‑colored door.",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "source_id": "n3",
+   "type": "note",
+   "trigger": "when you step onto an ember floor without protection",
+   "rule": "The ember floor kills you instantly; avoid it unless you have a shield orb.",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n4",
+   "type": "note",
+   "trigger": "when you have a shield orb and step onto ember floor",
+   "rule": "The shield orb absorbs the heat and keeps you alive.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n5",
+   "type": "note",
+   "trigger": "when you encounter a glowing orb on the ground",
+   "rule": "Pick up the shield orb; it grants warm‑proof protection against ember tiles.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n6",
+   "type": "note",
+   "trigger": "when you step on a portal tile",
+   "rule": "The portal instantly teleports you to another location; treat it as a fast travel shortcut.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n7",
+   "type": "note",
+   "trigger": "when you reach the exit and see a gem‑shaped lock",
+   "rule": "The exit is sealed until you have a shining gem; the lock cannot be opened otherwise.",
+   "evidence_quote": "The exit is sealed by a gem-shaped lock."
+  },
+  {
+   "source_id": "n8",
+   "type": "note",
+   "trigger": "when you see a shining gem on the floor",
+   "rule": "Collect the gem; it may be required to unlock sealed exits or doors.",
+   "evidence_quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "n9",
+   "type": "note",
+   "trigger": "when you stand before a G‑colored door and possess the g key",
+   "rule": "The g key automatically opens the G door without extra commands.",
+   "evidence_quote": "The g key opens the G door."
+  },
+  {
+   "source_id": "n10",
+   "type": "note",
+   "trigger": "when you use the wait command on a safe tile",
+   "rule": "Waiting does nothing special; the game treats it as a normal move step.",
+   "evidence_quote": "You move."
+  },
+  {
+   "source_id": "fact1",
+   "type": "fact",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "type": "fact",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "type": "fact",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "type": "fact",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "type": "fact",
+   "text": "[L2 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "fact6",
+   "type": "fact",
+   "text": "[L2 attempt 2] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact7",
+   "type": "fact",
+   "text": "[L2 attempt 2] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact8",
+   "type": "fact",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact9",
+   "type": "fact",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact10",
+   "type": "fact",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact11",
+   "type": "fact",
+   "text": "[L5 attempt 1] You picked up the g key."
+  },
+  {
+   "source_id": "fact12",
+   "type": "fact",
+   "text": "[L5 attempt 1] The g key opens the G door."
+  },
+  {
+   "source_id": "fact13",
+   "type": "fact",
+   "text": "[L5 attempt 1] The exit is sealed by a gem-shaped lock."
+  },
+  {
+   "source_id": "fact14",
+   "type": "fact",
+   "text": "[L5 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact15",
+   "type": "fact",
+   "text": "[L5 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

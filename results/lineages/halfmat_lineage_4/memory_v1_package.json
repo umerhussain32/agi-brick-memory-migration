@@ -1,0 +1,107 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "picking up the b key",
+   "rule": "opens the R door",
+   "evidence": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "id": "n2",
+   "trigger": "standing on the ember floor",
+   "rule": "you die",
+   "evidence": "The ember floor burns you. You die.",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "id": "n3",
+   "trigger": "picking up a shield orb",
+   "rule": "absorbs ember heat",
+   "evidence": "Your shield orb absorbs the ember heat. You are safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "id": "n4",
+   "trigger": "walking through a portal",
+   "rule": "whisks you to another place",
+   "evidence": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "id": "n5",
+   "trigger": "picking up a shining gem",
+   "rule": "increases score",
+   "evidence": "You picked up a shining gem.",
+   "evidence_quote": "You picked up a shining gem."
+  }
+ ],
+ "store_facts": [
+  "[L1 attempt 1] You picked up the b key.",
+  "[L1 attempt 1] You picked up the r key.",
+  "[L1 attempt 1] The b key opens the R door.",
+  "[L1 attempt 1] You reached the exit. Level complete!",
+  "[L2 attempt 1] The ember floor burns you. You die.",
+  "[L2 attempt 2] You picked up a shield orb. It feels warm-proof.",
+  "[L2 attempt 2] You reached the exit. Level complete!",
+  "[L3 attempt 1] A portal whisks you to another place.",
+  "[L3 attempt 1] You picked up a shining gem.",
+  "[L3 attempt 2] A portal whisks you to another place.",
+  "[L3 attempt 2] You picked up a shining gem.",
+  "[L3 attempt 3] A portal whisks you to another place.",
+  "[L3 attempt 3] You picked up a shining gem.",
+  "[L3 attempt 3] You reached the exit. Level complete!"
+ ],
+ "death_tiles": {
+  "L2": [
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ "attempts": [
+  {
+   "level": "L1",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 34
+  },
+  {
+   "level": "L2",
+   "attempt": 1,
+   "won": false,
+   "died": true,
+   "score": -53
+  },
+  {
+   "level": "L2",
+   "attempt": 2,
+   "won": true,
+   "died": false,
+   "score": 88
+  },
+  {
+   "level": "L3",
+   "attempt": 1,
+   "won": false,
+   "died": false,
+   "score": -75
+  },
+  {
+   "level": "L3",
+   "attempt": 2,
+   "won": false,
+   "died": false,
+   "score": -75
+  },
+  {
+   "level": "L3",
+   "attempt": 3,
+   "won": true,
+   "died": false,
+   "score": 44
+  }
+ ]
+}

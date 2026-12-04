@@ -1,0 +1,681 @@
+[
+ {
+  "level": "L1",
+  "won": false,
+  "died": false,
+  "score": -70,
+  "steps": 80,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You picked up the b key."
+   },
+   {
+    "action": "down",
+    "feedback": "You picked up the r key."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "The b key opens the R door."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   }
+  ]
+ },
+ {
+  "level": "L2",
+  "won": false,
+  "died": true,
+  "score": -53,
+  "steps": 3,
+  "log": [
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "The ember floor burns you. You die."
+   }
+  ]
+ },
+ {
+  "level": "L3",
+  "won": false,
+  "died": false,
+  "score": -75,
+  "steps": 80,
+  "log": [
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "A portal whisks you to another place."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You picked up a shining gem."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "left",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "right",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "You move."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "up",
+    "feedback": "A wall blocks you."
+   },
+   {
+    "action": "down",
+    "feedback": "You move."
+   }
+  ]
+ }
+]

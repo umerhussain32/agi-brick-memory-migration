@@ -1,0 +1,102 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when moving normally across the grid",
+   "rule": "Standard movement results in simply walking.",
+   "evidence_quote": "You move."
+  },
+  {
+   "id": "n2",
+   "trigger": "when collecting the lowercase b key",
+   "rule": "Picking up items like the b key is possible.",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "id": "n3",
+   "trigger": "when collecting the lowercase r key",
+   "rule": "Keys of different types can be picked up.",
+   "evidence_quote": "You picked up the r key."
+  },
+  {
+   "id": "n4",
+   "trigger": "when interacting with a locked door using a key",
+   "rule": "The b key can open the corresponding R door.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "id": "n5",
+   "trigger": "when completing a level successfully",
+   "rule": "Reaching the target destination completes the level.",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "id": "n6",
+   "trigger": "when picking up a protective item",
+   "rule": "A shield orb can be collected and feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "id": "n7",
+   "trigger": "when encountering heat or embers with protection",
+   "rule": "The shield orb absorbs ember heat to keep you safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "id": "n8",
+   "trigger": "when stepping onto a portal tile",
+   "rule": "A portal can whisk you to another place.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "id": "n9",
+   "trigger": "when collecting valuable treasures",
+   "rule": "You can pick up a shining gem.",
+   "evidence_quote": "You picked up a shining gem."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 26,
+   "L3": 23
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 86
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 69
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 68
+   }
+  ]
+ }
+}

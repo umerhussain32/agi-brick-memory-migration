@@ -1,0 +1,31 @@
+{
+ "D (human shell + migrated)": [
+  {
+   "level": "L1",
+   "won": false,
+   "died": false,
+   "score": -70,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L2",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L3",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  }
+ ]
+}

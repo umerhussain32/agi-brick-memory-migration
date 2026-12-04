@@ -1,0 +1,135 @@
+{
+ "ref_V2_plus_memory_v1": {
+  "levels": [
+   {
+    "level": "L1",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L2",
+    "won": false,
+    "died": true,
+    "score": -52,
+    "steps": 2,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L3",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L4",
+    "won": false,
+    "died": true,
+    "score": -53,
+    "steps": 3,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L5",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L6",
+    "won": false,
+    "died": true,
+    "score": -53,
+    "steps": 3,
+    "invalid_actions": 0,
+    "crash": null
+   }
+  ],
+  "win_rate": 0.0,
+  "mean_score": -86.33333333333333,
+  "crashes": 0,
+  "arm": "ref",
+  "memory_type": "list",
+  "memory_len": 10
+ },
+ "arm_C_V2_empty_memory": {
+  "levels": [
+   {
+    "level": "L1",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L2",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L3",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L4",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L5",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   },
+   {
+    "level": "L6",
+    "won": false,
+    "died": false,
+    "score": -120,
+    "steps": 120,
+    "invalid_actions": 0,
+    "crash": null
+   }
+  ],
+  "win_rate": 0.0,
+  "mean_score": -120.0,
+  "crashes": 0,
+  "arm": "C",
+  "memory_type": "list",
+  "memory_len": 0
+ },
+ "arm_B_V2_migrated_memory": {
+  "arm": "B",
+  "status": "missing",
+  "detail": "memory_v2.json not present yet \u2014 Step 6b converter not received"
+ }
+}

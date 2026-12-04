@@ -1,0 +1,124 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -40
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    92,
+    77,
+    68
+   ]
+  },
+  "B": {
+   "wins": 2,
+   "scores": [
+    70,
+    84,
+    -40
+   ]
+  },
+  "C": {
+   "wins": 3,
+   "scores": [
+    84,
+    95,
+    73
+   ]
+  },
+  "D": {
+   "wins": 1,
+   "scores": [
+    -35,
+    91,
+    -40
+   ]
+  },
+  "E": {
+   "wins": 2,
+   "scores": [
+    93,
+    85,
+    -40
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": true,
+  "probe2_tries": 4,
+  "probe2_best_score": 81,
+  "probe2_best_source": "round 2 try 4",
+  "probe2_decision": "probe won on try 4",
+  "probe2_final": {
+   "won": true,
+   "score": 94,
+   "steps": 16,
+   "shell": "ladder generation 3"
+  },
+  "ladder_bar_v1_total": 194,
+  "ladder_best_total": 222,
+  "ladder_best_generation": 3,
+  "ladder_passed_bar": true,
+  "ladder_decision": "the mind chose EXAM",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -145
+   },
+   {
+    "gen": 2,
+    "total": -20
+   },
+   {
+    "gen": 3,
+    "total": 222
+   }
+  ],
+  "check_plays": [
+   {
+    "B": 1,
+    "C": 1,
+    "D": 1
+   },
+   {
+    "B": 2,
+    "C": 3,
+    "D": 2
+   }
+  ]
+ }
+}

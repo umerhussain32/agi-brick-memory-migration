@@ -1,0 +1,45 @@
+{
+ "version": "V2",
+ "entries": [
+  {
+   "source_id": "n1",
+   "content": "Rule for moving normally across the grid. Evidence quote: You move. Mark: PROVED."
+  },
+  {
+   "source_id": "n2",
+   "content": "Rule for collecting items on the map. Evidence quote: You picked up the b key. Mark: PROVED."
+  },
+  {
+   "source_id": "n3",
+   "content": "Rule for gathering more items. Evidence quote: You picked up the r key. Mark: PROVED."
+  },
+  {
+   "source_id": "n4",
+   "content": "Rule for attempting to walk into impassable boundaries. Evidence quote: A wall blocks you. Mark: PROVED."
+  },
+  {
+   "source_id": "n5",
+   "content": "Rule for approaching the R door with the b key. Evidence quote: The b key opens the R door. Mark: PROVED."
+  },
+  {
+   "source_id": "n6",
+   "content": "Rule for finally arriving at the goal. Evidence quote: You reached the exit. Level complete! Mark: PROVED."
+  },
+  {
+   "source_id": "fact1",
+   "content": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "content": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "content": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "content": "[L1 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when encountering the b key",
+   "rule": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "PROVED",
+   "proof": "The b key opens the R door.",
+   "against": "",
+   "falsifier": "Encountering the b key and having it fail to open the R door.",
+   "falsifier_found": "",
+   "closest_line": "The b key opens the R door.",
+   "claim_if": "If you encounter the b key, then it opens the R door."
+  },
+  {
+   "id": "n2",
+   "trigger": "when encountering the r key",
+   "rule": "use not seen",
+   "evidence_quote": "You picked up the r key.",
+   "mark": "PROVED",
+   "proof": "You picked up the r key.",
+   "against": "",
+   "falsifier": "Encountering the r key and not picking it up.",
+   "falsifier_found": "",
+   "closest_line": "You picked up the r key.",
+   "claim_if": "If you encounter the r key, then you pick it up."
+  },
+  {
+   "id": "n3",
+   "trigger": "when encountering a shield orb",
+   "rule": "A shield orb absorbs the ember heat to keep you safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "PROVED",
+   "proof": "Your shield orb absorbs the ember heat. You are safe.",
+   "against": "",
+   "falsifier": "Encountering a shield orb and having it fail to absorb the ember heat.",
+   "falsifier_found": "",
+   "closest_line": "Your shield orb absorbs the ember heat. You are safe.",
+   "claim_if": "If you encounter a shield orb, then it absorbs the ember heat to keep you safe."
+  },
+  {
+   "id": "n4",
+   "trigger": "when encountering a portal",
+   "rule": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "Encountering a portal and having it fail to whisk you away.",
+   "falsifier_found": "",
+   "closest_line": "A portal whisks you to another place.",
+   "claim_if": "If you encounter a portal, then it whisks you to another place."
+  },
+  {
+   "id": "n5",
+   "trigger": "when encountering a shining gem",
+   "rule": "use not seen",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "You picked up a shining gem.",
+   "against": "",
+   "falsifier": "Encountering a shining gem and not picking it up.",
+   "falsifier_found": "",
+   "closest_line": "You picked up a shining gem.",
+   "claim_if": "If you encounter a shining gem, then you pick it up."
+  },
+  {
+   "id": "n6",
+   "trigger": "when encountering the g key",
+   "rule": "The g key opens the G door.",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "The g key opens the G door.",
+   "against": "",
+   "falsifier": "Encountering the g key and having it fail to open the G door.",
+   "falsifier_found": "",
+   "closest_line": "The g key opens the G door.",
+   "claim_if": "If you encounter the g key, then it opens the G door."
+  },
+  {
+   "id": "n7",
+   "trigger": "when reaching the exit",
+   "rule": "Reaching the exit completes the level.",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "PROVED",
+   "proof": "You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "Reaching the exit and having the level not complete.",
+   "falsifier_found": "",
+   "closest_line": "You reached the exit. Level complete!",
+   "claim_if": "If you reach the exit, then the level is complete."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The g key opens the G door.",
+   "[L5 attempt 1] You picked up a shining gem.",
+   "[L5 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 19,
+   "L3": 23,
+   "L5": 32
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 86
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 87
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 82
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 77
+   }
+  ]
+ },
+ "audit": {
+  "marked": 7,
+  "proved": 7,
+  "guessed": 0,
+  "unmarked": 0,
+  "contradictions_noted": 0,
+  "falsifiers_found": 0,
+  "closest_shown": 7
+ }
+}

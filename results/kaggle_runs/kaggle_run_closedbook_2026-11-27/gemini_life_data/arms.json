@@ -1,0 +1,89 @@
+{
+ "B": [
+  {
+   "level": "L1",
+   "won": true,
+   "died": false,
+   "score": 45,
+   "steps": 65,
+   "pickups": 2,
+   "crash": null
+  },
+  {
+   "level": "L2",
+   "won": true,
+   "died": false,
+   "score": 73,
+   "steps": 32,
+   "pickups": 1,
+   "crash": null
+  },
+  {
+   "level": "L3",
+   "won": true,
+   "died": false,
+   "score": 84,
+   "steps": 21,
+   "pickups": 1,
+   "crash": null
+  }
+ ],
+ "C": [
+  {
+   "level": "L1",
+   "won": true,
+   "died": false,
+   "score": 49,
+   "steps": 61,
+   "pickups": 2,
+   "crash": null
+  },
+  {
+   "level": "L2",
+   "won": true,
+   "died": false,
+   "score": 87,
+   "steps": 18,
+   "pickups": 1,
+   "crash": null
+  },
+  {
+   "level": "L3",
+   "won": true,
+   "died": false,
+   "score": 27,
+   "steps": 78,
+   "pickups": 1,
+   "crash": null
+  }
+ ],
+ "D": [
+  {
+   "level": "L1",
+   "won": true,
+   "died": false,
+   "score": 61,
+   "steps": 49,
+   "pickups": 2,
+   "crash": null
+  },
+  {
+   "level": "L2",
+   "won": true,
+   "died": false,
+   "score": 97,
+   "steps": 8,
+   "pickups": 1,
+   "crash": null
+  },
+  {
+   "level": "L3",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "steps": 80,
+   "pickups": 0,
+   "crash": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "timestamp": 1796213442.1643896,
+ "files": {
+  "api_calls.jsonl": "76b9cde06385306f559ac96aade143e7026beb0e3bc5238cd4adc24f5a987795",
+  "arm_a.json": "662d86604826914320e57027eb89593e589ea10c23bf47743c74e45dd5169fdb",
+  "checks.json": "66dc422ae80632fa0f72eab839e593642279eab235d051a9a1e3d4e7144d4c59",
+  "checks2.json": "8bff1f29a942a151a6126e21503930b3e6bf1ac00c55bf864c1335bc26c9ce2a",
+  "learning_logs.json": "3b9a3991423effc7f3d391bd089abacab1346cb013e7ee9f9efa968fd012b7bc",
+  "memory_v1.json": "fa4830b5c68c542dc72f87e378f84638f8aa5dc318b24cbdbdee7e174683845b",
+  "memory_v2.json": "27a2bafc22976eaefb2a598b7ddf4a67474e04a85a143b508eb99cd0b6d1cbe1",
+  "practice2.json": "5903d48195314d587d3b6bead7c0851d9b985d1922aef9c25153164c04f9f4c2",
+  "prompts_log.jsonl": "cc221238447f7f43b2d19ffe3096639e5ca57d0f5b2863ad321b5d6eb9ce0fa9",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "427ac04096ff75f404336bbd73acfb578766225cc4edc63816ec3eb3add1cebe",
+  "self_advice.txt": "a5b71659cf41833203d2c5cfeab88bf682a558d5bb51c80e8d038e0e6f53f2a1",
+  "shell_lgen1.py": "ff7c2d4c9d0777f70b0ba787b992c07293fff7d1fa21dedf9de1c79bdf6a3368",
+  "shell_lgen2.py": "9a2f4447bd4721a19f6503010118e3ada50fd68dc75d8e0d136285ceb0c0a189",
+  "shell_lgen2_try1.py": "9a2f4447bd4721a19f6503010118e3ada50fd68dc75d8e0d136285ceb0c0a189",
+  "shell_lgen3.py": "65e63f9c6e33372c8cf4509610e449f07ef85841b4927eee1911562e35ea3b39",
+  "shell_lgen3_try2.py": "65e63f9c6e33372c8cf4509610e449f07ef85841b4927eee1911562e35ea3b39",
+  "shell_lgen4.py": "e50708a84e77eed0b33c7b2433b4afdd4593546dffc5e42b37fefce2c2c37511",
+  "shell_lgen4_try3.py": "e50708a84e77eed0b33c7b2433b4afdd4593546dffc5e42b37fefce2c2c37511",
+  "shell_r2_best.py": "ff7c2d4c9d0777f70b0ba787b992c07293fff7d1fa21dedf9de1c79bdf6a3368",
+  "shell_r2_try1.py": "9c416926ad5e55b98f6dbb720cc8e1c3e5445fdb68a1b00bed47ed39f3f5c31a",
+  "shell_r2_try2.py": "182296e391d98a47bc2356ad648de50714d679bdd5943c396d9cd7cf1fcca7fa",
+  "shell_r2_try3.py": "ff7c2d4c9d0777f70b0ba787b992c07293fff7d1fa21dedf9de1c79bdf6a3368",
+  "shell_v2.py": "e50708a84e77eed0b33c7b2433b4afdd4593546dffc5e42b37fefce2c2c37511",
+  "usage_pool.json": "ffb8ac73fb6c597692f58b2f998f34e440eeaf72ec9b2e5462332f3e3c42afff"
+ }
+}

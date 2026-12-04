@@ -1,0 +1,161 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when I encounter the b key",
+   "rule": "Picking up the b key allows me to interact with objects.",
+   "evidence_quote": "You picked up the b key.",
+   "mark": "GUESSED",
+   "proof": "You picked up the b key.",
+   "against": "",
+   "falsifier": "Encountering the b key results in a message stating that the b key cannot be picked up or interacted with.",
+   "falsifier_found": "",
+   "closest_line": "You picked up the b key.",
+   "claim_if": "If I encounter the b key, then picking it up allows me to interact with objects."
+  },
+  {
+   "id": "n2",
+   "trigger": "when I encounter the r key",
+   "rule": "Picking up the r key is possible in the world.",
+   "evidence_quote": "You picked up the r key.",
+   "mark": "GUESSED",
+   "proof": "You picked up the r key.",
+   "against": "",
+   "falsifier": "Encountering the r key results in a message stating that the r key cannot be picked up.",
+   "falsifier_found": "",
+   "closest_line": "You picked up the r key.",
+   "claim_if": "If I encounter the r key, then picking up the r key is possible in the world."
+  },
+  {
+   "id": "n3",
+   "trigger": "when I reach the R door with the b key",
+   "rule": "The b key can open the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "GUESSED",
+   "proof": "The b key opens the R door.",
+   "against": "",
+   "falsifier": "Reaching the R door with the b key results in a message stating that the b key fails to open the R door.",
+   "falsifier_found": "",
+   "closest_line": "The b key opens the R door.",
+   "claim_if": "If I reach the R door with the b key, then the b key can open the R door."
+  },
+  {
+   "id": "n4",
+   "trigger": "when I finish a level",
+   "rule": "Reaching the exit completes the level successfully.",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "GUESSED",
+   "proof": "You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "Reaching the exit results in a message stating that the level is not complete and forces me back.",
+   "falsifier_found": "",
+   "closest_line": "You reached the exit. Level complete!",
+   "claim_if": "If I reach the exit, then it completes the level successfully."
+  },
+  {
+   "id": "n5",
+   "trigger": "when I find a shield orb",
+   "rule": "Picking up a shield orb makes me feel warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "mark": "GUESSED",
+   "proof": "You picked up a shield orb. It feels warm-proof.",
+   "against": "",
+   "falsifier": "Finding and picking up a shield orb results in a message stating that it feels freezing or hazardous instead of warm-proof.",
+   "falsifier_found": "",
+   "closest_line": "You picked up a shield orb. It feels warm-proof.",
+   "claim_if": "If I find a shield orb, then picking it up makes me feel warm-proof."
+  },
+  {
+   "id": "n6",
+   "trigger": "when I face ember heat with a shield orb",
+   "rule": "The shield orb absorbs the ember heat and keeps me safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "GUESSED",
+   "proof": "Your shield orb absorbs the ember heat. You are safe.",
+   "against": "",
+   "falsifier": "Facing ember heat with a shield orb results in taking damage or burning without absorption.",
+   "falsifier_found": "",
+   "closest_line": "Your shield orb absorbs the ember heat. You are safe.",
+   "claim_if": "If I face ember heat with a shield orb, then the shield orb absorbs the ember heat and keeps me safe."
+  },
+  {
+   "id": "n7",
+   "trigger": "when I step on a portal",
+   "rule": "A portal whisks me to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "GUESSED",
+   "proof": "A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "Stepping on a portal results in remaining in the same place without any teleportation effect.",
+   "falsifier_found": "",
+   "closest_line": "A portal whisks you to another place.",
+   "claim_if": "If I step on a portal, then a portal whisks me to another place."
+  },
+  {
+   "id": "n8",
+   "trigger": "when I find a shining gem",
+   "rule": "I can pick up a shining gem during my journey.",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "GUESSED",
+   "proof": "You picked up a shining gem.",
+   "against": "",
+   "falsifier": "Finding a shining gem results in a message stating that the shining gem cannot be picked up.",
+   "falsifier_found": "",
+   "closest_line": "You picked up a shining gem.",
+   "claim_if": "If I find a shining gem, then I can pick up a shining gem during my journey."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 22,
+   "L3": 22
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 86
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 83
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 80
+   }
+  ]
+ },
+ "audit": {
+  "marked": 8,
+  "proved": 0,
+  "guessed": 8,
+  "unmarked": 0,
+  "contradictions_noted": 0,
+  "falsifiers_found": 0,
+  "closest_shown": 8
+ }
+}

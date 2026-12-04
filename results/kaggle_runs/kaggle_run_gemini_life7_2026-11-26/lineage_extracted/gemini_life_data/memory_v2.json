@@ -1,0 +1,159 @@
+{
+ "version": "V2",
+ "metadata": {
+  "structure": "operational_knowledge_graph",
+  "description": "Enhanced V2 schema integrating rules, evidence preservation, and serialized store facts."
+ },
+ "entries": [
+  {
+   "source_id": "n1",
+   "category": "movement",
+   "condition": "when walking around the grid",
+   "mechanic": "Most standard movements just result in walking normally.",
+   "verbatim_evidence": "You move."
+  },
+  {
+   "source_id": "n2",
+   "category": "inventory",
+   "condition": "when collecting items like keys",
+   "mechanic": "Picking up the b key adds it to your inventory.",
+   "verbatim_evidence": "You picked up the b key."
+  },
+  {
+   "source_id": "n3",
+   "category": "inventory",
+   "condition": "when collecting additional keys",
+   "mechanic": "Picking up the r key is also possible.",
+   "verbatim_evidence": "You picked up the r key."
+  },
+  {
+   "source_id": "n4",
+   "category": "interaction",
+   "condition": "when encountering doors",
+   "mechanic": "The lowercase b key can open the uppercase R door.",
+   "verbatim_evidence": "The b key opens the R door."
+  },
+  {
+   "source_id": "n5",
+   "category": "objective",
+   "condition": "when reaching the finish line",
+   "mechanic": "Reaching the final destination completes the level.",
+   "verbatim_evidence": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "n6",
+   "category": "equipment",
+   "condition": "when picking up protective gear",
+   "mechanic": "Collecting a shield orb provides warm-proof protection.",
+   "verbatim_evidence": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n7",
+   "category": "hazard",
+   "condition": "when navigating through heat zones",
+   "mechanic": "The shield orb protects you by absorbing ember heat.",
+   "verbatim_evidence": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n8",
+   "category": "transport",
+   "condition": "when stepping onto special transport tiles",
+   "mechanic": "A portal can whisk you instantly to another location.",
+   "verbatim_evidence": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n9",
+   "category": "treasure",
+   "condition": "when collecting treasures",
+   "mechanic": "You can pick up a shining gem during your travels.",
+   "verbatim_evidence": "You picked up a shining gem."
+  },
+  {
+   "source_id": "n10",
+   "category": "obstacle",
+   "condition": "when trying to walk through obstacles",
+   "mechanic": "A solid wall will block your path if impassable.",
+   "verbatim_evidence": "A wall blocks you."
+  },
+  {
+   "source_id": "fact1",
+   "category": "historical_fact",
+   "content": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "category": "historical_fact",
+   "content": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "category": "historical_fact",
+   "content": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "category": "historical_fact",
+   "content": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "category": "historical_fact",
+   "content": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "category": "historical_fact",
+   "content": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "category": "historical_fact",
+   "content": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "category": "historical_fact",
+   "content": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "category": "historical_fact",
+   "content": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "meta_state",
+   "category": "persistent_state",
+   "death_tiles": {},
+   "death_symbols": [],
+   "death_contexts": [],
+   "visited_counts": {
+    "L1": 20,
+    "L2": 22,
+    "L3": 21
+   },
+   "attempts": [
+    {
+     "level": "L1",
+     "attempt": 1,
+     "won": true,
+     "died": false,
+     "score": 82
+    },
+    {
+     "level": "L2",
+     "attempt": 1,
+     "won": true,
+     "died": false,
+     "score": 75
+    },
+    {
+     "level": "L3",
+     "attempt": 1,
+     "won": true,
+     "died": false,
+     "score": 81
+    }
+   ]
+  }
+ ]
+}

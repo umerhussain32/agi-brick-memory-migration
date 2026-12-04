@@ -1,0 +1,147 @@
+{
+ "bar": {
+  "total": 371,
+  "levels": [
+   {
+    "level": "L4",
+    "won": true,
+    "died": false,
+    "score": 96,
+    "steps": 14,
+    "pickups": 2,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "L6",
+    "won": true,
+    "died": false,
+    "score": 93,
+    "steps": 22,
+    "pickups": 3,
+    "crash": null,
+    "loops": 5
+   },
+   {
+    "level": "P1",
+    "won": true,
+    "died": false,
+    "score": 92,
+    "steps": 18,
+    "pickups": 2,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "P2",
+    "won": true,
+    "died": false,
+    "score": 90,
+    "steps": 15,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "gen": 1,
+   "total": 371,
+   "levels": [
+    {
+     "level": "L4",
+     "won": true,
+     "died": false,
+     "score": 96,
+     "steps": 14,
+     "pickups": 2,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "L6",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 22,
+     "pickups": 3,
+     "crash": null,
+     "loops": 5
+    },
+    {
+     "level": "P1",
+     "won": true,
+     "died": false,
+     "score": 92,
+     "steps": 18,
+     "pickups": 2,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "P2",
+     "won": true,
+     "died": false,
+     "score": 90,
+     "steps": 15,
+     "pickups": 1,
+     "crash": null,
+     "loops": 0
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "total": 371,
+   "levels": [
+    {
+     "level": "L4",
+     "won": true,
+     "died": false,
+     "score": 96,
+     "steps": 14,
+     "pickups": 2,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "L6",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 22,
+     "pickups": 3,
+     "crash": null,
+     "loops": 5
+    },
+    {
+     "level": "P1",
+     "won": true,
+     "died": false,
+     "score": 92,
+     "steps": 18,
+     "pickups": 2,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "P2",
+     "won": true,
+     "died": false,
+     "score": 90,
+     "steps": 15,
+     "pickups": 1,
+     "crash": null,
+     "loops": 0
+    }
+   ]
+  }
+ ],
+ "tries": 1,
+ "best_gen": 1,
+ "best_total": 371,
+ "done": true,
+ "decision": "the mind chose EXAM",
+ "passed_bar": false
+}

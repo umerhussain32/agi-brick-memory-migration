@@ -1,0 +1,118 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 9,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": {
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": true,
+    "score": 98,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    94
+   ]
+  },
+  "B": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    94
+   ]
+  },
+  "C": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    94
+   ]
+  },
+  "D": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    94
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement": {
+  "audit": {
+   "marked": 9,
+   "proved": 9,
+   "guessed": 0,
+   "unmarked": 0
+  },
+  "practice_bar_v1_total": 371,
+  "practice_best_total": 371,
+  "practice_best_generation": 1,
+  "practice_passed_bar": false,
+  "practice_decision": "the mind chose EXAM",
+  "practice_generations": [
+   {
+    "gen": 1,
+    "total": 371
+   },
+   {
+    "gen": 2,
+    "total": 371
+   }
+  ],
+  "check_plays": [
+   {
+    "B": 3,
+    "C": 3,
+    "D": 3
+   },
+   {
+    "B": 3,
+    "C": 3,
+    "D": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+```python
+import re
+import json
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        inventory = obs.get("inventory", [])
+        visible_tiles = self.get_visible_tiles(grid_rows, x, y)
+
+        # Prepare the prompt
+        prompt = f"Current position: ({x}, {y})\nInventory: {inventory}\nVisible tiles:\n{self.format_grid(grid_rows)}\n\n"
+        prompt += "Memory entries:\n"
+        for entry in self.memory["entries"]:
+            prompt += f"{entry['statement']} (Evidence: {entry['evidence_quote']})\n"
+
+        # Get candidate moves
+        candidate_moves = self.get_candidate_moves(grid_rows, x, y, inventory)
+        prompt += f"\nCandidate moves: {candidate_moves}\n\n"
+
+        # Query the model for the next action
+        action = self.query_model(prompt)
+        self.model_calls += 1
+
+        # Parse the action from the model's reply
+        final_action = self.parse_action(action)
+        if final_action not in ["up", "down", "left", "right", "wait"]:
+            final_action = "wait"
+
+        return final_action
+
+    def get_visible_tiles(self, grid_rows, x, y):
+        visible_tiles = []
+        for dx in range(-1, 2):
+            for dy in range(-1, 2):
+                nx, ny = x + dx, y + dy
+                if 0 <= nx < len(grid_rows[0]) and 0 <= ny < len(grid_rows):
+                    visible_tiles.append((nx, ny, grid_rows[ny][nx]))
+        return visible_tiles
+
+    def format_grid(self, grid_rows):
+        formatted_grid = "\n".join([" ".join(row) for row in grid_rows])
+        return formatted_grid
+
+    def get_candidate_moves(self, grid_rows, x, y, inventory):
+        moves = []
+        directions = {"up": (-1, 0), "down": (1, 0), "left": (0, -1), "right": (0, 1)}
+        for direction, (dx, dy) in directions.items():
+            nx, ny = x + dx, y + dy
+            if 0 <= nx < len(grid_rows[0]) and 0 <= ny < len(grid_rows):
+                tile = grid_rows[ny][nx]
+                if self.is_passable(tile, inventory):
+                    moves.append(direction)
+        return moves
+
+    def is_passable(self, tile, inventory):
+        # Check if the tile is passable based on the inventory
+        if tile == "E":
+            return False  # Ember floor
+        if tile == "P":
+            return True  # Portal
+        if tile == "D":
+            return "b" in inventory or "r" in inventory  # Door
+        if tile == "L":
+            return "shining gem" in inventory  # Gem-shaped lock
+        return True
+
+    def query_model(self, prompt):
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        return response.strip()
+
+    def parse_action(self, action):
+        action_words = ["up", "down", "left", "right", "wait"]
+        words = re.findall(r'\b\w+\b', action.lower())
+        for word in words:
+            if word in action_words:
+                return word
+        return "wait"
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

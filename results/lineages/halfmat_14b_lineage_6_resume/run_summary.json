@@ -1,0 +1,238 @@
+{
+ "lineage": 6,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    83
+   ],
+   [
+    "L2",
+    1,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L2",
+    2,
+    true,
+    false,
+    97
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    75
+   ]
+  ],
+  "memory_store": {
+   "facts": 10,
+   "death_tiles": {}
+  },
+  "memory_notes": 12,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    72
+   ],
+   [
+    "L2",
+    true,
+    false,
+    95
+   ],
+   [
+    "L3",
+    true,
+    false,
+    75
+   ]
+  ],
+  "memory_v2_entries": 21,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -48
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -42
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -46
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     false,
+     false,
+     -50
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -44
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -48
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ]
+  }
+ },
+ "resumed": {
+  "from_kernel": "umerhussain3216/half-maturing-14b-lineage-6 (version 2)",
+  "original_run_died": "CUDA out of memory in Phase 5b, on the design call for shell attempt 3",
+  "carried_from_original_run": [
+   "learning episodes",
+   "memory store",
+   "notes (memory_v1)",
+   "Arm A results",
+   "memory_v2 (migration PASS, re-verified from the saved files)",
+   "self-advice note"
+  ],
+  "gpu_memory_fix": "setup cell sets PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True; the load cell wraps generate() with gc + torch.cuda.empty_cache() before each call. Plumbing only \u2014 no prompt, spec, check or setting the model sees was changed."
+ },
+ "gates": {
+  "gate1": {
+   "passed": false,
+   "repair_rounds": 3,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "no evidence_quote field",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK"
+   },
+   "note": "recomputed in this resume from the saved notes+logs; the original run failed Gate 1 after 3 repair rounds and saved these same notes"
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK",
+    "store_facts_carried": "10/10"
+   },
+   "complaint": "",
+   "note": "PASS in the original run (attempt 1) and re-verified from the saved files when this resume was built"
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": "",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": [
+    {
+     "attempt": 4,
+     "won": false,
+     "score": -80,
+     "note": "probe: TimeoutError: "
+    },
+    {
+     "attempt": 6,
+     "won": false,
+     "score": -80,
+     "note": "probe: StdinNotImplementedError: raw_input was called, but this frontend does not support input requests."
+    }
+   ]
+  },
+  "smoke": {
+   "ran": true,
+   "first_action": "right",
+   "valid": true,
+   "model_calls": 1
+  },
+  "ablation": {
+   "ran": true,
+   "won": false,
+   "score": -40,
+   "valid_lineage": true,
+   "guard_timeouts": 0
+  }
+ },
+ "self_advice": "Dear Future Self,\n\nRemember, playing felt like navigating through a maze filled with puzzles and challenges. Each level required strategic thinking and quick decision-making. The information that mattered most was understanding the environment, identifying keys, portals, and obstacles, and knowing when to use items like the shield orb or gem.\n\nWhat I often lost track of were the steps taken and the sequence of actions. Keeping a clear record of my moves would have been crucial for efficient problem-solving and avoiding unnecessary detours.\n\nFor your new shell, prioritize these improvements:\n1. **Enhanced Memory**: Ensure you can recall past actions and decisions easily.\n2. **Efficient Pathfinding**: Implement algorithms that optimize movement and item usage.\n3. **Adaptive Learning**: Quickly adapt strategies based on feedback and previous attempts.\n4. **Error Tracking**: Identify and correct mistakes without getting stuck in loops.\n\nStay focused on these areas, and you'll excel in future learning lives.\n\nBest,\nYour Past Self",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": true,
+  "B_beats_C": true,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   3,
+   242
+  ],
+  "B_wins_score": [
+   0,
+   -136
+  ],
+  "C_wins_score": [
+   0,
+   -142
+  ],
+  "D_wins_score": [
+   1,
+   -57
+  ]
+ },
+ "protocol": "half-maturing v3: V2-with-mind, shell-only redesign, weights frozen; v3 adds (1) designer reads its own learning record before designing, (2) self-advice note written after learning and given to the designer, (3) practice body \u2014 a failed probe attempt returns the model's own probe play log for the redesign; on top of v2 (answer-format plumbing rule 9, model-designed episode memory rule 10) \u2014 results NOT comparable to v1/v2 lives"
+}

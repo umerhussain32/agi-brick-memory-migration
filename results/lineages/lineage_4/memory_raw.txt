@@ -1,0 +1,68 @@
+[
+    {
+        "id": "n1",
+        "trigger": "The player moves down.",
+        "rule": "Moves downward in the grid.",
+        "evidence": "In all levels, moving down led to movement downward."
+    },
+    {
+        "id": "n2",
+        "trigger": "The player moves right.",
+        "rule": "Moves rightward in the grid.",
+        "evidence": "In all levels, moving right led to movement rightward."
+    },
+    {
+        "id": "n3",
+        "trigger": "The player picks up the 'b' key.",
+        "rule": "Opens the R door.",
+        "evidence": "In Level L1, picking up the 'b' key allowed the player to open the R door."
+    },
+    {
+        "id": "n4",
+        "trigger": "The player encounters an ember floor.",
+        "rule": "Causes death.",
+        "evidence": "In Levels L2 attempts 1, 2, and 3, encountering an ember floor resulted in death."
+    },
+    {
+        "id": "n5",
+        "trigger": "The player picks up a shining gem.",
+        "rule": "Increases score.",
+        "evidence": "In Level L3 attempts 1, 2, and 3, picking up a shining gem increased the score."
+    },
+    {
+        "id": "n6",
+        "trigger": "The player encounters a portal.",
+        "rule": "Whisks the player to another place.",
+        "evidence": "In Level L3 attempts 1, 2, and 3, encountering a portal caused the player to teleport to another location."
+    },
+    {
+        "id": "n7",
+        "trigger": "The player moves up.",
+        "rule": "Moves upward in the grid.",
+        "evidence": "In all levels, moving up led to movement upward."
+    },
+    {
+        "id": "n8",
+        "trigger": "The player moves left.",
+        "rule": "Moves leftward in the grid.",
+        "evidence": "In all levels, moving left led to movement leftward."
+    },
+    {
+        "id": "n9",
+        "trigger": "The player reaches the exit.",
+        "rule": "Wins the level.",
+        "evidence": "In Level L1, reaching the exit resulted in winning the level."
+    },
+    {
+        "id": "n10",
+        "trigger": "The player dies.",
+        "rule": "Loses the level.",
+        "evidence": "In Levels L2 attempts 1, 2, and 3, dying resulted in losing the level."
+    },
+    {
+        "id": "n11",
+        "trigger": "The player encounters a wall.",
+        "rule": "Blocks movement.",
+        "evidence": "In multiple levels, encountering walls blocked further movement."
+    }
+]

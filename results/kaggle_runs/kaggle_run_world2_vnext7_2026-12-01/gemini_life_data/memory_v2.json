@@ -1,0 +1,94 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "summary": "You move.",
+   "audit_mark": "PROVED",
+   "quote": "You move."
+  },
+  {
+   "source_id": "n2",
+   "summary": "You picked up the b key.",
+   "audit_mark": "PROVED",
+   "quote": "You picked up the b key."
+  },
+  {
+   "source_id": "n3",
+   "summary": "You picked up the r key.",
+   "audit_mark": "PROVED",
+   "quote": "You picked up the r key."
+  },
+  {
+   "source_id": "n4",
+   "summary": "The b key opens the R door.",
+   "audit_mark": "PROVED",
+   "quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n5",
+   "summary": "You reached the exit. Level complete!",
+   "audit_mark": "PROVED",
+   "quote": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "n6",
+   "summary": "You picked up a shield orb. It feels warm-proof.",
+   "audit_mark": "PROVED",
+   "quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n7",
+   "summary": "Your shield orb absorbs the ember heat. You are safe.",
+   "audit_mark": "PROVED",
+   "quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n8",
+   "summary": "A portal whisks you to another place.",
+   "audit_mark": "PROVED",
+   "quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n9",
+   "summary": "You picked up a shining gem.",
+   "audit_mark": "PROVED",
+   "quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "fact1",
+   "content": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "content": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "content": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "content": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "content": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "content": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "content": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "content": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "content": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

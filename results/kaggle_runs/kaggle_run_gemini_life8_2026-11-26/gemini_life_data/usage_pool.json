@@ -1,0 +1,34 @@
+{
+ "2026-11-26": {
+  "gemini-1": {
+   "calls": 84,
+   "tokens": 55320,
+   "neurons": 0.0
+  },
+  "gemini-2": {
+   "calls": 83,
+   "tokens": 50520,
+   "neurons": 0.0
+  },
+  "gemini-3": {
+   "calls": 86,
+   "tokens": 52482,
+   "neurons": 0.0
+  },
+  "gemini-4": {
+   "calls": 84,
+   "tokens": 51726,
+   "neurons": 0.0
+  },
+  "gemini-5": {
+   "calls": 82,
+   "tokens": 51733,
+   "neurons": 0.0
+  },
+  "gemini-6": {
+   "calls": 84,
+   "tokens": 50208,
+   "neurons": 0.0
+  }
+ }
+}

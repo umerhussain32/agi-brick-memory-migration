@@ -1,0 +1,52 @@
+[
+ {
+  "source_id": "n1",
+  "dropped": true,
+  "reason": "name 're' is not defined"
+ },
+ {
+  "source_id": "n2",
+  "dropped": true,
+  "reason": "name 're' is not defined"
+ },
+ {
+  "source_id": "n3",
+  "dropped": true,
+  "reason": "name 're' is not defined"
+ },
+ {
+  "source_id": "n4",
+  "dropped": true,
+  "reason": "Invalid action: item"
+ },
+ {
+  "source_id": "n5",
+  "dropped": true,
+  "reason": "Invalid action: exit"
+ },
+ {
+  "source_id": "n6",
+  "dropped": true,
+  "reason": "Invalid action: wall"
+ },
+ {
+  "source_id": "n7",
+  "dropped": true,
+  "reason": "Invalid action: floor"
+ },
+ {
+  "source_id": "n8",
+  "dropped": true,
+  "reason": "Invalid action: key"
+ },
+ {
+  "source_id": "n9",
+  "dropped": true,
+  "reason": "Invalid action: key"
+ },
+ {
+  "source_id": "n10",
+  "dropped": true,
+  "reason": "Invalid action: portal"
+ }
+]

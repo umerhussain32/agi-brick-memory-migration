@@ -1,0 +1,47 @@
+World 2 VNext LIFE 4 - kernel agi-brick-gemini-world2-vnext-life v4, launched 2026-11-29 ~20:20 PKT
+Session status on check: ERROR (session ended, PapermillExecutionError)
+8923	agents.py
+34463	agi_brick_groq.py
+87872	gemini_life_data/api_calls.jsonl
+355	gemini_life_data/arm_a.json
+208	gemini_life_data/checks.json
+1029	gemini_life_data/checks2.json
+5143	gemini_life_data/learning_logs.json
+5774	gemini_life_data/memory_v1.json
+2192	gemini_life_data/memory_v2.json
+988207	gemini_life_data/prompts_log.jsonl
+1756	gemini_life_data/reference_shell.py
+849	gemini_life_data/self_advice.txt
+4096	gemini_life_data/shell_r2_best.py
+3085	gemini_life_data/shell_r2_try1.py
+3190	gemini_life_data/shell_r2_try2.py
+4478	gemini_life_data/shell_r2_try3.py
+4096	gemini_life_data/shell_r2_try4.py
+3783	gemini_life_data/shell_r2_try5.py
+3865	gemini_life_data/shell_r2_try6.py
+3911	gemini_life_data/shell_r2_try7.py
+697	gemini_life_data/usage_pool.json
+8817	gemini_pool.py
+10245	gridworld.py
+21423	improve.py
+25328	improve2.py
+7481	memory_agent.py
+13278	mind_pool.py
+1379	run_gemini_life.py
+6585	test_stub_run.py
+
+SKIPPED (never downloaded/filed):
+SKIPPED	__pycache__/agents.cpython-313.pyc
+SKIPPED	__pycache__/agi_brick_groq.cpython-313.pyc
+SKIPPED	__pycache__/gemini_pool.cpython-313.pyc
+SKIPPED	__pycache__/gridworld.cpython-313.pyc
+SKIPPED	__pycache__/improve.cpython-313.pyc
+SKIPPED	__pycache__/improve2.cpython-313.pyc
+SKIPPED	__pycache__/memory_agent.cpython-313.pyc
+SKIPPED	__pycache__/mind_pool.cpython-313.pyc
+SKIPPED	gemini_keys.json
+SKIPPED	gemini_life_data/__pycache__/shell_r2_try1.cpython-313.pyc
+SKIPPED	gemini_life_data/__pycache__/shell_r2_try4.cpython-313.pyc
+SKIPPED	gemini_life_data/__pycache__/shell_r2_try5.cpython-313.pyc
+SKIPPED	gemini_life_data/__pycache__/shell_r2_try6.cpython-313.pyc
+SKIPPED	gemini_life_data/__pycache__/shell_r2_try7.cpython-313.pyc

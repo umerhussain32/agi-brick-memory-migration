@@ -1,0 +1,89 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -40,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 7,
+    "stage": "probe",
+    "won": true,
+    "score": 66,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": false,
+      "score": -35,
+      "crash": ""
+     },
+     "Q2": {
+      "won": false,
+      "score": -54,
+      "crash": ""
+     },
+     "Q3": {
+      "won": false,
+      "score": -40,
+      "crash": ""
+     },
+     "Q4": {
+      "won": false,
+      "score": -40,
+      "crash": ""
+     }
+    }
+   }
+  ],
+  "best_score": 66,
+  "best_source": "round 2 try 7",
+  "start_tokens": 180000,
+  "decision": "probe won on try 7 (cross-mechanic gate passed)"
+ },
+ "probe2_final": {
+  "won": false,
+  "score": -35,
+  "steps": 40,
+  "shell": "ladder generation 2"
+ }
+}

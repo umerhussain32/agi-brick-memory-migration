@@ -1,0 +1,88 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 9,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": {
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try2.py\", line 16, in act: pos = grid_info.get(\"agent_pos\", (0, 0))"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": true,
+    "score": 89,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    78
+   ]
+  },
+  "B": {
+   "wins": 2,
+   "scores": [
+    39,
+    83,
+    -80
+   ]
+  },
+  "C": {
+   "wins": 2,
+   "scores": [
+    31,
+    41,
+    -80
+   ]
+  },
+  "D": {
+   "wins": 1,
+   "scores": [
+    -75,
+    97,
+    -80
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {}
+}

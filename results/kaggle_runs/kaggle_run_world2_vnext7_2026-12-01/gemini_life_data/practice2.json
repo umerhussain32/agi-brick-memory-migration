@@ -1,0 +1,54 @@
+{
+ "bar": {
+  "total": 196,
+  "levels": [
+   {
+    "level": "Q1",
+    "won": true,
+    "died": false,
+    "score": 96,
+    "steps": 9,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q2",
+    "won": true,
+    "died": false,
+    "score": 81,
+    "steps": 24,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q3",
+    "won": true,
+    "died": false,
+    "score": 77,
+    "steps": 23,
+    "pickups": 0,
+    "crash": null,
+    "loops": 6
+   },
+   {
+    "level": "Q4",
+    "won": false,
+    "died": true,
+    "score": -58,
+    "steps": 13,
+    "pickups": 1,
+    "crash": null,
+    "loops": 2
+   }
+  ]
+ },
+ "rounds": [],
+ "tries": 0,
+ "best_gen": null,
+ "best_total": null,
+ "done": false,
+ "decision": "",
+ "start_tokens": 253000
+}

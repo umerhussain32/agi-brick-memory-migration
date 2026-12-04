@@ -1,0 +1,89 @@
+```python
+import re
+import json
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+        self.episode_history = []
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        inventory = obs["inventory"]
+        last_feedback = obs.get("last_feedback", "")
+        open_directions = obs.get("open_directions", [])
+        distinct_cells_visited = obs.get("distinct_cells_visited", 0)
+        recent_moves = obs.get("recent_moves", [])
+
+        memory_entries = self.memory.get("entries", [])
+
+        # Construct the prompt
+        prompt = (
+            "You are playing a grid-world game. Symbols: @ you, # wall, . floor,\n"
+            "S start, E exit, r/b/g keys, R/B/G locked doors, o shield orb, * gem,\n"
+            "~ ember floor, p portal. Some rules of this world are hidden; your memory\n"
+            "notes and the feedback messages tell you what you have learned.\n"
+            "Goal: reach the exit E. Stepping on an item picks it up.\n\n"
+            f"Memory notes:\n{self._format_memory_entries(memory_entries)}\n\n"
+            "Grid:\n"
+        )
+        for row in grid_rows:
+            prompt += "".join(row) + "\n"
+        prompt += (
+            f"\nYou are at row {y + 1}, column {x + 1}. Inventory: {inventory}\n"
+            f"Last feedback: {last_feedback}\n"
+            "Around you:\n"
+        )
+        for direction in ["up", "down", "left", "right"]:
+            if direction in open_directions:
+                prompt += f"- {direction}: open floor\n"
+            else:
+                prompt += f"- {direction}: wall\n"
+        prompt += (
+            f"Open directions you have NOT visited yet: {', '.join(open_directions)}\n"
+            f"Distinct cells visited so far: {distinct_cells_visited}\n"
+            f"Your recent moves (action -> result): {', '.join(recent_moves)}\n\n"
+            "LONG-TERM MEMORY (from your memory module — this persists across attempts):\n"
+            f"Map memory: you have visited 0 distinct cells of this level across all attempts.\n\n"
+            "Rules for moving:\n"
+            "- If feedback says a wall blocks you, that direction is a wall from that cell. Never repeat a blocked move.\n"
+            "- Prefer directions listed as not visited yet. Explore new cells instead of pacing back and forth between two cells.\n"
+            "Reply with exactly ONE action word: up, down, left, or right.\n"
+        )
+
+        # Call the model
+        response = self.model_fn(prompt, max_new_tokens=160, temperature=0.1)
+        self.model_calls += 1
+
+        # Extract the action word
+        action = self._extract_action(response)
+        if not action:
+            return "wait"
+
+        # Update episode history
+        self.episode_history.append(f"did {action} -> {last_feedback}")
+
+        return action
+
+    def _format_memory_entries(self, entries):
+        formatted_entries = []
+        for entry in entries:
+            formatted_entries.append(
+                f"- {entry['source_id']}: {entry['statement']} (evidence: {entry['evidence_quote']})"
+            )
+        return "\n".join(formatted_entries)
+
+    def _extract_action(self, response):
+        action_words = ["up", "down", "left", "right", "wait"]
+        words = re.findall(r"\b\w+\b", response)
+        for word in words:
+            if word in action_words:
+                return word
+        return None
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

@@ -1,0 +1,240 @@
+{
+ "bar": {
+  "total": 193,
+  "levels": [
+   {
+    "level": "Q1",
+    "won": true,
+    "died": false,
+    "score": 92,
+    "steps": 13,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q2",
+    "won": true,
+    "died": false,
+    "score": 95,
+    "steps": 10,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q3",
+    "won": true,
+    "died": false,
+    "score": 61,
+    "steps": 39,
+    "pickups": 0,
+    "crash": null,
+    "loops": 7
+   },
+   {
+    "level": "Q4",
+    "won": false,
+    "died": true,
+    "score": -55,
+    "steps": 10,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "gen": 1,
+   "total": -150,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 32
+    },
+    {
+     "level": "Q2",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 17
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 15
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 19
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "total": -12,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 35
+    },
+    {
+     "level": "Q2",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 10
+    },
+    {
+     "level": "Q3",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 7,
+     "pickups": 0,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 20
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "total": 97,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 33
+    },
+    {
+     "level": "Q2",
+     "won": true,
+     "died": false,
+     "score": 74,
+     "steps": 31,
+     "pickups": 1,
+     "crash": null,
+     "loops": 7
+    },
+    {
+     "level": "Q3",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 7,
+     "pickups": 0,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 18
+    }
+   ]
+  },
+  {
+   "gen": 4,
+   "total": -195,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 34
+    },
+    {
+     "level": "Q2",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 11
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 21
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": true,
+     "score": -85,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 21
+    }
+   ]
+  }
+ ],
+ "tries": 3,
+ "best_gen": 3,
+ "best_total": 97,
+ "done": true,
+ "decision": "practice token cap reached",
+ "start_tokens": 581000,
+ "passed_bar": false
+}

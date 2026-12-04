@@ -1,0 +1,60 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        inventory = obs["inventory"]
+        relevant_memory = self.retrieve_relevant_memory(grid_rows, inventory)
+
+        prompt = self.create_prompt(obs, relevant_memory)
+        response = self.get_model_response(prompt)
+        action = self.parse_action(response)
+        return action
+
+    def retrieve_relevant_memory(self, grid_rows, inventory):
+        relevant_entries = []
+        for entry in self.memory["entries"]:
+            if any(tag in entry["tags"] for tag in ["key", "door", "shield", "warmth", "portal", "transportation", "gem", "exit", "level", "wall", "movement"]):
+                relevant_entries.append(entry)
+        return relevant_entries
+
+    def create_prompt(self, obs, relevant_memory):
+        grid_str = "\n".join(" ".join(row) for row in obs["grid"])
+        inventory_str = ", ".join(obs["inventory"])
+        memory_str = "\n".join(f"Statement: {entry['statement']}\nEvidence: {entry['evidence_quote']}" for entry in relevant_memory)
+
+        prompt = (
+            f"Observation:\n{grid_str}\n\n"
+            f"Inventory: {inventory_str}\n\n"
+            f"Memory:\n{memory_str}\n\n"
+            f"Current Position: ({obs['x']}, {obs['y']})\n\n"
+            f"Action:"
+        )
+        return prompt
+
+    def get_model_response(self, prompt):
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+        return response
+
+    def parse_action(self, response):
+        actions = ["up", "down", "left", "right", "wait"]
+        for _ in range(3):
+            match = re.search(r"\b(up|down|left|right|wait)\b", response, re.IGNORECASE)
+            if match:
+                return match.group(1).lower()
+            response = self.get_model_response(f"Invalid response. Please provide a valid action.\n\n{response}")
+        return "wait"
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

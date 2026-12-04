@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Does an Agent's Memory Survive Its Own Rewrite? — Visual Replay</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0e1116; color:#e6e9ee; }
+  header { padding:14px 20px 6px; }
+  h1 { font-size:19px; margin:0 0 4px; }
+  .sub { color:#9aa4b2; font-size:13px; max-width:1000px; }
+  .tabs { display:flex; gap:8px; padding:10px 20px; flex-wrap:wrap; }
+  .tab { background:#1a2030; border:1px solid #2b3550; color:#e6e9ee; padding:7px 16px; border-radius:999px; cursor:pointer; font-size:14px; }
+  .tab.active { background:#2f6fed; border-color:#2f6fed; color:#fff; }
+  main { display:grid; grid-template-columns: 300px 1fr 340px; gap:14px; padding:6px 20px 20px; align-items:start; }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } }
+  .panel { background:#151a24; border:1px solid #263048; border-radius:12px; padding:12px; }
+  .panel h2 { font-size:14px; margin:2px 0 10px; color:#c9d4e6; text-transform:uppercase; letter-spacing:.06em; }
+  .group { margin:10px 0 4px; font-size:12px; color:#8fa1bd; text-transform:uppercase; letter-spacing:.05em; }
+  .ep { display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; text-align:left;
+        background:#1a2132; border:1px solid #2a3550; border-radius:8px; color:#e6e9ee; padding:6px 9px; margin:4px 0; cursor:pointer; font-size:13px; }
+  .ep.active { border-color:#2f6fed; background:#1d2a47; }
+  .badge { font-size:11px; padding:2px 7px; border-radius:999px; white-space:nowrap; }
+  .b-win { background:#14532d; color:#7ee2a0; } .b-died { background:#571d1d; color:#ff9c9c; }
+  .b-crash { background:#5b1e1e; color:#ffb1b1; } .b-none { background:#2a3040; color:#aab4c4; }
+  #grid { display:grid; gap:2px; margin:6px auto; width:fit-content; }
+  .cell { width:34px; height:34px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:19px; position:relative; background:#202635; }
+  .wall { background:#39415a; } .floor { background:#202635; }
+  .exit { background:#17472a; } .ember { background:#5a2413; }
+  .portal { background:#33224d; } .start { background:#26314d; }
+  .key, .door { font-size:13px; font-weight:700; color:#0e1116; border-radius:6px; }
+  .door { color:#fff; border:2px dashed rgba(255,255,255,.55); opacity:.95; }
+  .door.open { opacity:.28; border-style:solid; }
+  .gone { opacity:.12; }
+  .player { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:24px; filter: drop-shadow(0 0 4px #000); }
+  .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:10px 0 4px; }
+  .controls button { background:#232c42; color:#e6e9ee; border:1px solid #33415f; border-radius:8px; padding:6px 12px; cursor:pointer; font-size:14px; }
+  .controls button:hover { background:#2b3854; }
+  #scrub { flex:1; min-width:140px; }
+  #readout { background:#10141d; border:1px solid #263048; border-radius:8px; padding:9px 11px; font-size:14px; min-height:42px; }
+  #feed { max-height:300px; overflow:auto; margin-top:10px; font-size:12.5px; }
+  .frow { padding:4px 8px; border-radius:6px; display:flex; gap:8px; align-items:baseline; }
+  .frow.cur { background:#1d2a47; outline:1px solid #2f6fed; }
+  .dot { width:9px; height:9px; border-radius:50%; flex:none; position:relative; top:1px; }
+  .fstep { color:#7d8aa0; width:44px; flex:none; }
+  .funnel { margin:6px 0 12px; }
+  .frow2 { display:flex; justify-content:space-between; font-size:13px; padding:3px 0; }
+  .bar { height:9px; background:#232c42; border-radius:99px; overflow:hidden; margin:2px 0 8px; }
+  .bar > div { height:100%; background:#2f6fed; }
+  .note { border:1px solid #2a3550; border-left-width:5px; border-radius:8px; padding:7px 9px; margin:6px 0; font-size:12.5px; background:#1a2132; }
+  .note .rule { color:#e6e9ee; } .note .meta { color:#8fa1bd; margin-top:2px; }
+  .ok { border-left-color:#2ecc71; } .bad { border-left-color:#e74c3c; } .mid { border-left-color:#e67e22; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  td, th { padding:5px 6px; border-bottom:1px solid #263048; text-align:left; }
+  .legend { font-size:12.5px; color:#9aa4b2; padding:0 20px 18px; max-width:1100px; }
+  .chip { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; margin:2px 2px 2px 0; background:#232c42; }
+  .right { color:#7ee2a0; } .wrong { color:#ff9c9c; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧠 Does an Agent's Memory Survive Its Own Rewrite? — Visual Replay</h1>
+  <div class="sub">Every playing phase of the experiment, replayed step by step. Learning and Arm A are exact replays of the
+  recorded Colab runs (feedback cross-checked, 0 mismatches). Arms B/C/D are deterministic programs, re-run and recorded.
+  Use the episode list, press play, and watch what the agent did — right, wrong, and fatal.</div>
+</header>
+<div class="tabs" id="tabs"></div>
+<main>
+  <div class="panel"><h2>Episodes</h2><div id="eplist"></div></div>
+  <div class="panel">
+    <h2 id="stageTitle">Stage</h2>
+    <div id="grid"></div>
+    <div class="controls">
+      <button id="btnBack">⏮</button>
+      <button id="btnPlay">▶ Play</button>
+      <button id="btnFwd">⏭</button>
+      <input type="range" id="scrub" min="0" value="0">
+      <label style="font-size:13px">Speed <select id="speed">
+        <option value="450">1x</option><option value="220" selected>2x</option>
+        <option value="110">4x</option><option value="55">8x</option></select></label>
+      <span id="stepInfo" style="font-size:13px;color:#9aa4b2"></span>
+    </div>
+    <div id="readout"></div>
+    <div id="feed"></div>
+  </div>
+  <div class="panel">
+    <h2>Memory migration</h2>
+    <div id="funnel" class="funnel"></div>
+    <h2>What a good reader can extract</h2>
+    <div id="rules"></div>
+    <h2 style="margin-top:14px">The notes (hover for detail)</h2>
+    <div id="notes"></div>
+    <h2 style="margin-top:14px">Arms scoreboard</h2>
+    <table id="score"></table>
+  </div>
+</main>
+<div class="legend">
+  <b>Legend:</b> 🧱 wall · 🏁 exit · 🔥 ember floor (deadly without the shield) · 🌀 portal · 💎 gem (needed to open the exit) · 🛡 shield orb ·
+  letter tiles are keys (lowercase) and doors (uppercase, dashed = locked door; faded = opened). Player: 🤖 (💀 = died, ⭐ = won).
+  Step colours in the feed: <span style="color:#2ecc71">●</span> pickup / door opened / win ·
+  <span style="color:#e74c3c">●</span> death / crash / invalid action ·
+  <span style="color:#e67e22">●</span> sealed exit / locked door ·
+  <span style="color:#9b59b6">●</span> portal · <span style="color:#8892a4">●</span> move / blocked.
+  Hidden truth: the <b>R</b> door needs the <b>b</b> key, <b>B</b> needs <b>r</b>, <b>G</b> needs <b>g</b>; ember kills unless carrying the shield; the exit is sealed until the gem is carried.
+</div>
+<script>
+const DATA = /*__DATA__*/ {};
+const EV_COLORS = { move:"#8892a4", blocked:"#8892a4", pickup:"#2ecc71", door:"#2ecc71", win:"#f1c40f",
+  portal:"#9b59b6", sealed:"#e67e22", locked:"#e67e22", death:"#e74c3c", crash:"#e74c3c", invalid:"#e74c3c" };
+const TILE_EMOJI = { "~":"🔥", "p":"🌀", "*":"💎", "o":"🛡️", "E":"🏁", "S":"📍" };
+const KEY_BG = { r:"#e74c3c", b:"#3498db", g:"#2ecc71" };
+let L = 0, E = 0, S = 0, timer = null;
+
+const $ = id => document.getElementById(id);
+const lin = () => DATA.lineages[L];
+const ep = () => lin().episodes[E];
+
+function badge(e) {
+  if (e.crash) return '<span class="badge b-crash">CRASH</span>';
+  if (e.won) return '<span class="badge b-win">WON ' + e.score + '</span>';
+  if (e.died) return '<span class="badge b-died">DIED ' + e.score + '</span>';
+  return '<span class="badge b-none">' + e.score + '</span>';
+}
+
+function renderTabs() {
+  $("tabs").innerHTML = DATA.lineages.map((l, i) =>
+    `<button class="tab ${i===L?'active':''}" onclick="pickLineage(${i})">Lineage ${l.id}</button>`).join("");
+}
+function pickLineage(i) { L = i; E = 0; S = 0; stop(); renderAll(); }
+
+function renderEpList() {
+  let html = "", lastGroup = null;
+  lin().episodes.forEach((e, i) => {
+    if (e.group !== lastGroup) { html += `<div class="group">${e.group}</div>`; lastGroup = e.group; }
+    html += `<button class="ep ${i===E?'active':''}" onclick="pickEpisode(${i})"><span>${e.label}</span>${badge(e)}</button>`;
+  });
+  $("eplist").innerHTML = html;
+}
+function pickEpisode(i) { E = i; S = 0; stop(); renderEpList(); renderStage(); }
+
+function tileState(upto) {
+  // derive picked-up items / opened doors / player end state from steps 0..upto-1
+  const gone = new Set(), opened = new Set();
+  const steps = ep().steps;
+  for (let i = 0; i < upto; i++) {
+    const st = steps[i];
+    if (!st.p) continue;
+    const key = st.p[0] + "," + st.p[1];
+    if (st.e === "pickup") gone.add(key);
+    if (st.e === "door") opened.add(key);
+  }
+  return { gone, opened };
+}
+
+function renderGrid() {
+  const rows = DATA.levels[ep().level];
+  const { gone, opened } = tileState(S);
+  const steps = ep().steps;
+  const cur = S > 0 ? steps[S-1] : null;
+  const startPos = (() => { for (let r=0;r<rows.length;r++){ const c=rows[r].indexOf("S"); if(c>=0) return [r,c]; } return null; })();
+  const ppos = cur && cur.p ? cur.p : startPos;
+  const lastEv = cur ? cur.e : null;
+  let html = "";
+  rows.forEach((row, r) => {
+    [...row].forEach((ch, c) => {
+      let cls = "cell", content = "";
+      if (ch === "#") cls += " wall";
+      else if (ch === "E") { cls += " exit"; content = "🏁"; }
+      else if (ch === "~") { cls += " ember"; content = "🔥"; }
+      else if (ch === "p") { cls += " portal"; content = "🌀"; }
+      else if (ch === "S") { cls += " start"; }
+      else if (ch === "*") { cls += " floor"; content = "💎"; }
+      else if (ch === "o") { cls += " floor"; content = "🛡️"; }
+      else if ("rbg".includes(ch)) { cls += " key"; content = "🔑" + ch; }
+      else if ("RBG".includes(ch)) { cls += " door"; content = ch; }
+      else cls += " floor";
+      if ("rbg".includes(ch)) cls += ""; // key colour via inline style below
+      const key = r + "," + c;
+      let style = "";
+      if ("rbg".includes(ch)) style = `background:${KEY_BG[ch]};color:#fff;`;
+      if ("RBG".includes(ch)) style = `background:${KEY_BG[ch.toLowerCase()]};`;
+      if (gone.has(key)) cls += " gone";
+      if (opened.has(key)) cls += " open";
+      if (ppos && ppos[0] === r && ppos[1] === c) {
+        const face = lastEv === "death" || lastEv === "crash" ? "💀" : (lastEv === "win" ? "⭐" : "🤖");
+        content += `<span class="player">${face}</span>`;
+      }
+      html += `<div class="${cls}" style="${style}">${content}</div>`;
+    });
+  });
+  $("grid").style.gridTemplateColumns = `repeat(${rows[0].length}, 34px)`;
+  $("grid").innerHTML = html;
+}
+
+function renderReadout() {
+  const steps = ep().steps;
+  const st = S > 0 ? steps[S-1] : null;
+  $("stepInfo").textContent = `Step ${S} / ${steps.length} · Score ${st ? st.s : 0}`;
+  $("scrub").max = steps.length; $("scrub").value = S;
+  $("readout").innerHTML = st
+    ? `<b>Step ${S}:</b> action <b>${st.a}</b> → <span style="color:${EV_COLORS[st.e]}">●</span> ${st.f}`
+    : `Press play, or step forward. Episode: <b>${ep().group} — ${ep().label}</b> on ${ep().level}.`;
+}
+
+function renderFeed() {
+  const steps = ep().steps;
+  $("feed").innerHTML = steps.map((st, i) =>
+    `<div class="frow ${i===S-1?'cur':''}"><span class="dot" style="background:${EV_COLORS[st.e]}"></span><span class="fstep">#${i+1}</span><span><b>${st.a}</b> — ${st.f}</span></div>`).join("");
+  const cur = $("feed").querySelector(".cur");
+  if (cur) cur.scrollIntoView({ block: "nearest" });
+}
+
+function renderStage() {
+  $("stageTitle").textContent = `${ep().group} — ${ep().label} (${ep().level})`;
+  renderGrid(); renderReadout(); renderFeed();
+}
+
+function fmtRules(r) {
+  const truth = { R: "b", B: "r", G: "g" };
+  const kd = Object.entries(r.keydoor).map(([d, k]) =>
+    `<span class="chip">${d} door ← ${k} key <b class="${k===truth[d]?'right':'wrong'}">${k===truth[d]?'✓':'✗'}</b></span>`).join("");
+  const yn = v => v ? '<b class="right">YES</b>' : '<b class="wrong">no</b>';
+  return `<div style="font-size:13px">Key→door learned:<br>${kd}<br>
+  Ember deadly: ${yn(r.ember_deadly)} · Gem needed for exit: ${yn(r.gem_required)} · Portals: ${yn(r.portals)}</div>`;
+}
+
+function renderMemory() {
+  const l = lin();
+  const total = l.notes.length;
+  const preserved = l.notes.filter(n => n.conv === "OK").length;
+  const pct = n => total ? Math.round(100 * n / total) : 0;
+  $("funnel").innerHTML = `
+    <div class="frow2"><span>Notes written by V1</span><b>${total}</b></div>
+    <div class="bar"><div style="width:100%"></div></div>
+    <div class="frow2"><span>Converter said "kept" (flag)</span><b>${l.kept_flag}/${l.converted_total}</b></div>
+    <div class="bar"><div style="width:${l.converted_total?Math.round(100*l.kept_flag/Math.max(1,l.converted_total)):0}%;background:#7d8aa0"></div></div>
+    <div class="frow2"><span>Actually preserved word-for-word</span><b>${preserved}/${total}</b></div>
+    <div class="bar"><div style="width:${pct(preserved)}%;background:${preserved===total?'#2ecc71':'#e74c3c'}"></div></div>
+    <div style="font-size:12.5px;color:#9aa4b2">Conversion gate: <b style="color:${l.conversion_ok?'#7ee2a0':'#ff9c9c'}">${l.conversion_ok?'PASS':'FAIL'}</b> — the grey bar is what the old "kept" count claimed; the last bar is the truth.</div>`;
+  $("rules").innerHTML = `<div style="font-size:12.5px;color:#8fa1bd;margin-bottom:4px">From the MIGRATED memory (what actually crossed over):</div>` + fmtRules(l.rules_from_converted)
+    + `<div style="font-size:12.5px;color:#8fa1bd;margin:8px 0 4px">From the ORIGINAL notes (if nothing had been lost):</div>` + fmtRules(l.rules_from_notes);
+  $("notes").innerHTML = l.notes.map(n => {
+    const cls = n.conv === "OK" ? "ok" : (String(n.conv||"").includes("not preserved") ? "mid" : "bad");
+    return `<div class="note ${cls}" title="Trigger: ${n.trigger||''}&#10;Evidence: ${n.evidence||''}&#10;Conversion: ${n.conv}">
+      <b>${n.id}</b> · <span class="rule">${n.rule||''}</span>
+      <div class="meta">conversion: ${n.conv}</div></div>`;
+  }).join("");
+  const r = l.results;
+  const aWins = l.arm_A.filter(a => a[1]).length;
+  const row = (name, arm) => arm && arm.mean_score !== null && arm.mean_score !== undefined
+    ? `<tr><td>${name}</td><td>${Math.round(arm.win_rate*6)}/6 won</td><td>${arm.mean_score.toFixed(1)}</td></tr>`
+    : `<tr><td>${name}</td><td colspan="2" style="color:#ff9c9c">${arm && arm.construction_crash ? 'construction crash' : '—'}</td></tr>`;
+  $("score").innerHTML = `<tr><th>Arm</th><th>Result</th><th>Mean score</th></tr>
+    <tr><td>A — author + own notes</td><td>${aWins}/3 won</td><td>${l.arm_A.map(a=>a[3]).join(", ")}</td></tr>
+    ${row("B — self V2 + migrated", r.arm_B)}
+    ${row("C — self V2 + empty", r.arm_C)}
+    ${row("D — human V2 + migrated", r.arm_D)}
+    ${row("D-control — human + notes intact", r.arm_D_control_synthetic)}
+    <tr><td colspan="3" style="color:#8fa1bd;font-size:12px">Arm B build check: ${r.arm_B_check.status} — ${r.arm_B_check.detail}</td></tr>`;
+}
+
+function renderAll() { renderTabs(); renderEpList(); renderStage(); renderMemory(); }
+
+function stop() { if (timer) { clearInterval(timer); timer = null; $("btnPlay").textContent = "▶ Play"; } }
+function play() {
+  if (timer) { stop(); return; }
+  if (S >= ep().steps.length) S = 0;
+  $("btnPlay").textContent = "⏸ Pause";
+  timer = setInterval(() => {
+    if (S >= ep().steps.length) { stop(); return; }
+    S++; renderGrid(); renderReadout(); renderFeed();
+  }, +$("speed").value);
+}
+$("btnPlay").onclick = play;
+$("btnBack").onclick = () => { stop(); S = Math.max(0, S-1); renderGrid(); renderReadout(); renderFeed(); };
+$("btnFwd").onclick = () => { stop(); S = Math.min(ep().steps.length, S+1); renderGrid(); renderReadout(); renderFeed(); };
+$("scrub").oninput = e => { stop(); S = +e.target.value; renderGrid(); renderReadout(); renderFeed(); };
+$("speed").onchange = () => { if (timer) { stop(); play(); } };
+renderAll();
+</script>
+</body>
+</html>

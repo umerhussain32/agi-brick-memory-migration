@@ -1,0 +1,180 @@
+{
+ "lineage": 11,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    98
+   ],
+   [
+    "L2",
+    1,
+    true,
+    false,
+    97
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    94
+   ]
+  ],
+  "memory_store": {
+   "facts": 9,
+   "death_tiles": {}
+  },
+  "learning_prompts_captured": 6,
+  "memory_notes": 9,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    98
+   ],
+   [
+    "L2",
+    true,
+    false,
+    97
+   ],
+   [
+    "L3",
+    true,
+    false,
+    94
+   ]
+  ],
+  "memory_v2_entries": 18,
+  "arms_BCD": {
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     true,
+     false,
+     97
+    ],
+    [
+     "L3",
+     true,
+     false,
+     94
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "store_facts_carried": "9/9"
+   },
+   "complaint": ""
+  },
+  "shell_static": {
+   "passed": false,
+   "complaint": "passed the static check but FAILED the runtime smoke: act() returned 'wait' for a thinking reply whose final line said 'down' - the action must be parsed from the FINAL line of the reply, never the first action word in it (PROTOCOL V6 rule 15)",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": []
+  },
+  "smoke": {
+   "ran": false
+  },
+  "ablation": {
+   "ran": false
+  }
+ },
+ "self_advice": "wait",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": false,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   3,
+   289
+  ],
+  "B_wins_score": [
+   0,
+   0
+  ],
+  "C_wins_score": [
+   0,
+   0
+  ],
+  "D_wins_score": [
+   3,
+   289
+  ]
+ },
+ "protocol": "half-maturing v7 (the spec given to the model is the lineage-10 v7 text, word for word) + LINEAGE 11 gate plumbing on OUR side only: the runtime-smoke and acceptance-probe complaints now carry the crash location (deepest traceback frames: file, line, code text), so a redesign try is told WHERE it broke - in lineage 10 all 6 shells died on one wrong line and the old type-only complaint never said where; Phase 8 also records paired B/C metrics and a hashed lineage manifest inside the zip (reporting only - wins stay the headline). Results NOT comparable to v1-v6 lives; the v7 comparison to lineage 10 stands, except that there B and C never played.",
+ "paired_metrics": {
+  "arms": {
+   "D (human shell + migrated)": {
+    "n": 3,
+    "win_rate": 1.0,
+    "death_rate": 0.0,
+    "mean_score": 96.33333333333333,
+    "mean_steps": null,
+    "crashes": 0,
+    "model_calls": 31
+   }
+  },
+  "B_minus_C_score": {
+   "metric": "score",
+   "paired_n": 0,
+   "mean_B_minus_C": null,
+   "B_better_pairs": 0,
+   "ties": 0,
+   "C_better_pairs": 0
+  },
+  "B_minus_C_won": {
+   "metric": "won",
+   "paired_n": 0,
+   "mean_B_minus_C": null,
+   "B_better_pairs": 0,
+   "ties": 0,
+   "C_better_pairs": 0
+  }
+ }
+}

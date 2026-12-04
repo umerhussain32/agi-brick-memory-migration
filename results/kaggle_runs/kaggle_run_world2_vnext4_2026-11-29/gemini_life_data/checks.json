@@ -1,0 +1,9 @@
+{
+ "migration": "PASS",
+ "ablation": {
+  "ran": true,
+  "valid": false,
+  "score": null,
+  "note": "FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/gemini_life_data/shell_v2.py'"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "trigger": "any time you want to step to an adjacent cell",
+   "rule": "You can always move one step in any cardinal direction unless something explicitly blocks you.",
+   "evidence_quote": "You move."
+  },
+  {
+   "source_id": "n2",
+   "trigger": "when you encounter a locked door after picking up a key",
+   "rule": "A key you have collected can open the door that matches its type or color.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n3",
+   "trigger": "when you step onto a tile containing an item",
+   "rule": "Collecting an item adds its effect or inventory to you immediately.",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "source_id": "n4",
+   "trigger": "when you step onto ember floor while carrying a shield orb",
+   "rule": "A shield orb makes you immune to ember‑floor heat; it absorbs the damage.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n5",
+   "trigger": "when you step onto ember floor without protection",
+   "rule": "Stepping on ember floor without a shield orb kills you instantly.",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n6",
+   "trigger": "when you step on a portal tile",
+   "rule": "A portal instantly transports you to another location on the grid.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n7",
+   "trigger": "when you encounter a shining gem",
+   "rule": "Picking up a shining gem is possible; it adds to your collection (no immediate effect observed).",
+   "evidence_quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "n9",
+   "trigger": "when you step onto the exit tile",
+   "rule": "Reaching the exit ends the level successfully and awards the score.",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact1",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "text": "[L2 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "fact6",
+   "text": "[L2 attempt 2] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact7",
+   "text": "[L2 attempt 2] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact8",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact9",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact10",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

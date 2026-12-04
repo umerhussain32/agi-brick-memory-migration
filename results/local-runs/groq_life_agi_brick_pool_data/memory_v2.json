@@ -1,0 +1,104 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "trigger": "when stepping onto ember floor without a shield orb",
+   "rule": "Never step on ember floor unless you have a warm‑proof shield orb; otherwise you'll burn.",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n2",
+   "trigger": "when standing on ember floor while carrying a shield orb",
+   "rule": "A shield orb neutralizes ember heat, letting you pass safely.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n3",
+   "trigger": "when you see a shield orb tile",
+   "rule": "Pick up the shield orb; it grants warm‑proof protection for ember floors.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n4",
+   "trigger": "when encountering a locked door",
+   "rule": "Use the key that matches the door's color; the correct key will open it.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n5",
+   "trigger": "when you see a key tile",
+   "rule": "Collect keys as soon as you can; you may need them later to open doors.",
+   "evidence_quote": "You picked up the r key."
+  },
+  {
+   "source_id": "n6",
+   "trigger": "when you step on a portal tile",
+   "rule": "Portals instantly transport you to another location; treat them as shortcuts but verify where you emerge.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n7",
+   "trigger": "when you find a shining gem",
+   "rule": "Gather gems for bonus points; they don't affect the exit but increase your score.",
+   "evidence_quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "n8",
+   "trigger": "after dying on a level",
+   "rule": "Review the cause of death and adjust your strategy before retrying.",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n9",
+   "trigger": "when you reach the exit tile",
+   "rule": "Reaching the exit ends the level; ensure you have cleared necessary obstacles first.",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "n10",
+   "trigger": "when planning a path through the grid",
+   "rule": "Each move (up, down, left, right) advances you one cell; plan routes to avoid hazards and collect needed items.",
+   "evidence_quote": "You move."
+  },
+  {
+   "source_id": "fact1",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact2",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact3",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "text": "[L2 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "fact6",
+   "text": "[L2 attempt 2] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact7",
+   "text": "[L2 attempt 2] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact8",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact9",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact10",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

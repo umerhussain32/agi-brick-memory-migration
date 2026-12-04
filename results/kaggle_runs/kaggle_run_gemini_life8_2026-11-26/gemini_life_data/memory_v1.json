@@ -1,0 +1,102 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when moving into an impassable boundary",
+   "rule": "Walls will block your path if you try to walk through them.",
+   "evidence_quote": "A wall blocks you."
+  },
+  {
+   "id": "n2",
+   "trigger": "when collecting the b key",
+   "rule": "Picking up keys allows you to unlock corresponding doors.",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "id": "n3",
+   "trigger": "when collecting the r key",
+   "rule": "Different colored keys can be collected during exploration.",
+   "evidence_quote": "You picked up the r key."
+  },
+  {
+   "id": "n4",
+   "trigger": "when reaching a locked door with the correct key",
+   "rule": "Having the correct key opens matching doors to let you pass.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "id": "n5",
+   "trigger": "when finishing the level",
+   "rule": "Reaching the final destination completes the level.",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "id": "n6",
+   "trigger": "when finding the shield orb",
+   "rule": "You can pick up a shield orb that feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "id": "n7",
+   "trigger": "when encountering ember heat with a shield",
+   "rule": "Your shield orb absorbs ember heat and keeps you safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "id": "n8",
+   "trigger": "when stepping onto a portal",
+   "rule": "Stepping on certain tiles whisks you away to another place via a portal.",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "id": "n9",
+   "trigger": "when collecting a shining gem",
+   "rule": "You can pick up valuable items like a shining gem.",
+   "evidence_quote": "You picked up a shining gem."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 20,
+   "L2": 22,
+   "L3": 22
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 83
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 83
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 70
+   }
+  ]
+ }
+}

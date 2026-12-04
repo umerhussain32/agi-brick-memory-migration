@@ -1,0 +1,10 @@
+AGI Brick Gemini life - mind: gemini-3.5-flash-lite (AI Studio free tier)
+Doors loaded (labels only): gemini-1, gemini-2, gemini-3, gemini-4, gemini-5, gemini-6
+  gemini-1: 33 calls (cap 480/day), tokens 13324
+  gemini-2: 0 calls (cap 480/day), tokens 0
+  gemini-3: 0 calls (cap 480/day), tokens 0
+  gemini-4: 0 calls (cap 480/day), tokens 0
+  gemini-5: 0 calls (cap 480/day), tokens 0
+  gemini-6: 0 calls (cap 480/day), tokens 0
+AGI Brick Groq life - model openai/gpt-oss-120b, out gemini_life_data, daily caps 950 calls / 190000 tokens
+[learn] L2 attempt 1: WON (71)

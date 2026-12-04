@@ -1,0 +1,205 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 8,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -40
+ },
+ "arms": {
+  "A": {
+   "wins": 2,
+   "scores": [
+    98,
+    95,
+    -35
+   ],
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "wons": [
+    true,
+    true,
+    false
+   ]
+  },
+  "B": {
+   "wins": 0,
+   "scores": [
+    -35,
+    -35,
+    -35,
+    -54,
+    -54,
+    -54,
+    -40,
+    -40,
+    -40
+   ],
+   "levels": [
+    "L1",
+    "L1",
+    "L1",
+    "L2",
+    "L2",
+    "L2",
+    "L3",
+    "L3",
+    "L3"
+   ],
+   "wons": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "C": {
+   "wins": 0,
+   "scores": [
+    -35,
+    -35,
+    -35,
+    -53,
+    -54,
+    -54,
+    -40,
+    -40,
+    -40
+   ],
+   "levels": [
+    "L1",
+    "L1",
+    "L1",
+    "L2",
+    "L2",
+    "L2",
+    "L3",
+    "L3",
+    "L3"
+   ],
+   "wons": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "D": {
+   "wins": 1,
+   "scores": [
+    -35,
+    97,
+    -40
+   ],
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "wons": [
+    false,
+    true,
+    false
+   ]
+  },
+  "E": {
+   "wins": 0,
+   "scores": [
+    -35,
+    -35,
+    -40
+   ],
+   "levels": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "wons": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "exam_repeats_bc": 3,
+ "arm_a_cut": false,
+ "arm_a_levels_played": 3,
+ "learning_cut": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": true,
+  "probe2_tries": 7,
+  "probe2_best_score": 66,
+  "probe2_best_source": "round 2 try 7",
+  "probe2_decision": "probe won on try 7 (cross-mechanic gate passed)",
+  "probe2_final": {
+   "won": false,
+   "score": -35,
+   "steps": 40,
+   "shell": "ladder generation 2"
+  },
+  "ladder_bar_v1_total": 61,
+  "ladder_best_total": 115,
+  "ladder_best_generation": 2,
+  "ladder_passed_bar": true,
+  "ladder_decision": "the mind chose EXAM",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -18
+   },
+   {
+    "gen": 2,
+    "total": 115
+   }
+  ],
+  "check_plays": [
+   {
+    "B": 0,
+    "C": 0,
+    "D": 2
+   }
+  ]
+ }
+}

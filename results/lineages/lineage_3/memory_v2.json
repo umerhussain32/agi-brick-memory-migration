@@ -1,0 +1,20 @@
+[
+ {
+  "source_id": "n3",
+  "trigger": "walking on an ember floor",
+  "rule": "causes death",
+  "evidence": "in all attempts of Level L2, walking on an ember floor resulted in death"
+ },
+ {
+  "source_id": "n4",
+  "trigger": "walking through a portal",
+  "rule": "whisks you to another place",
+  "evidence": "in all attempts of Level L3, walking through a portal moved the player to a different location"
+ },
+ {
+  "source_id": "n5",
+  "trigger": "collecting a shining gem",
+  "rule": "increases score",
+  "evidence": "observed in multiple attempts but not consistently leading to a win"
+ }
+]

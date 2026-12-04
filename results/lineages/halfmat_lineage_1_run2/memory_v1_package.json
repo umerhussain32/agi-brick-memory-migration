@@ -1,0 +1,85 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when standing next to a door labeled 'R'",
+   "rule": "press the 'b' key to open the door",
+   "evidence": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "id": "n2",
+   "trigger": "standing on an ember floor",
+   "rule": "pick up a shield orb to absorb the heat",
+   "evidence": "You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "id": "n3",
+   "trigger": "encountering a portal",
+   "rule": "move through the portal to another place",
+   "evidence": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place."
+  }
+ ],
+ "store_facts": [
+  "[L1 attempt 1] You picked up the b key.",
+  "[L1 attempt 1] You picked up the r key.",
+  "[L1 attempt 1] The b key opens the R door.",
+  "[L1 attempt 2] You picked up the b key.",
+  "[L1 attempt 2] You picked up the r key.",
+  "[L1 attempt 2] The b key opens the R door.",
+  "[L1 attempt 2] You reached the exit. Level complete!",
+  "[L2 attempt 1] The ember floor burns you. You die.",
+  "[L2 attempt 2] You picked up a shield orb. It feels warm-proof.",
+  "[L2 attempt 2] You reached the exit. Level complete!",
+  "[L3 attempt 1] A portal whisks you to another place.",
+  "[L3 attempt 1] You picked up a shining gem.",
+  "[L3 attempt 1] You reached the exit. Level complete!"
+ ],
+ "death_tiles": {
+  "L2": [
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ "attempts": [
+  {
+   "level": "L1",
+   "attempt": 1,
+   "won": false,
+   "died": false,
+   "score": -70
+  },
+  {
+   "level": "L1",
+   "attempt": 2,
+   "won": true,
+   "died": false,
+   "score": 75
+  },
+  {
+   "level": "L2",
+   "attempt": 1,
+   "won": false,
+   "died": true,
+   "score": -53
+  },
+  {
+   "level": "L2",
+   "attempt": 2,
+   "won": true,
+   "died": false,
+   "score": 75
+  },
+  {
+   "level": "L3",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 54
+  }
+ ]
+}

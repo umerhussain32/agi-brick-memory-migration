@@ -1,0 +1,146 @@
+[
+ {
+  "source_id": "n1",
+  "rules": [
+   {
+    "trigger": "when moving in the grid",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "you can only move up, down, left, or right"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "when moving in the grid",
+    "condition": "moving actions like 'up', 'down', 'left', 'right'",
+    "effect": "you can only move up, down, left, or right"
+   }
+  ]
+ },
+ {
+  "source_id": "n2",
+  "rules": [
+   {
+    "trigger": "finding keys",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "picking up keys allows you to open doors"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "finding keys",
+    "condition": "picking up keys ('r' and 'b') and opening doors ('R')",
+    "effect": "picking up keys allows you to open doors"
+   }
+  ]
+ },
+ {
+  "source_id": "n3",
+  "rules": [
+   {
+    "trigger": "portal movement",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "a portal moves you to another location in the grid"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "portal movement",
+    "condition": "movement through portals",
+    "effect": "a portal moves you to another location in the grid"
+   }
+  ]
+ },
+ {
+  "source_id": "n4",
+  "rules": [
+   {
+    "trigger": "wall encounters",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "walls block movement and cannot be moved through"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "wall encounters",
+    "condition": "blocking actions when hitting walls",
+    "effect": "walls block movement and cannot be moved through"
+   }
+  ]
+ },
+ {
+  "source_id": "n5",
+  "rules": [
+   {
+    "trigger": "gem collection",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "collecting gems increases your score"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "gem collection",
+    "condition": "picking up a shining gem",
+    "effect": "collecting gems increases your score"
+   }
+  ]
+ },
+ {
+  "source_id": "n6",
+  "rules": [
+   {
+    "trigger": "death from fire",
+    "conditions": [],
+    "actions": [
+     {
+      "action": "act",
+      "params": {
+       "rule": "contact with an ember floor results in death"
+      }
+     }
+    ]
+   }
+  ],
+  "evidences": [
+   {
+    "trigger": "death from fire",
+    "condition": "dying due to ember floor contact",
+    "effect": "contact with an ember floor results in death"
+   }
+  ]
+ }
+]

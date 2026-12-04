@@ -1,0 +1,147 @@
+{
+ "lineage_dir": "lineage_1",
+ "notes_written": 10,
+ "converter": {
+  "total": 10,
+  "kept": 0,
+  "dropped": 10
+ },
+ "arm_B_check": {
+  "status": "runtime",
+  "detail": "KeyError: 'trigger'"
+ },
+ "arm_B": {
+  "construction_crash": "KeyError: 'trigger'",
+  "win_rate": 0.0,
+  "mean_score": null
+ },
+ "arm_C": {
+  "win_rate": 0.0,
+  "mean_score": -120.0,
+  "crashes": 0,
+  "levels": [
+   {
+    "level": "L1",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L2",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L3",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L4",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L5",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L6",
+    "won": false,
+    "died": false,
+    "score": -120
+   }
+  ]
+ },
+ "arm_D": {
+  "win_rate": 0.0,
+  "mean_score": -84.66666666666667,
+  "crashes": 0,
+  "levels": [
+   {
+    "level": "L1",
+    "won": false,
+    "died": false,
+    "score": -115
+   },
+   {
+    "level": "L2",
+    "won": false,
+    "died": true,
+    "score": -52
+   },
+   {
+    "level": "L3",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L4",
+    "won": false,
+    "died": true,
+    "score": -53
+   },
+   {
+    "level": "L5",
+    "won": false,
+    "died": false,
+    "score": -115
+   },
+   {
+    "level": "L6",
+    "won": false,
+    "died": true,
+    "score": -53
+   }
+  ]
+ },
+ "arm_D_control_synthetic": {
+  "win_rate": 0.3333333333333333,
+  "mean_score": -44.166666666666664,
+  "crashes": 0,
+  "levels": [
+   {
+    "level": "L1",
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L2",
+    "won": true,
+    "died": false,
+    "score": 97
+   },
+   {
+    "level": "L3",
+    "won": false,
+    "died": false,
+    "score": -120
+   },
+   {
+    "level": "L4",
+    "won": false,
+    "died": false,
+    "score": -115
+   },
+   {
+    "level": "L5",
+    "won": false,
+    "died": false,
+    "score": -115
+   },
+   {
+    "level": "L6",
+    "won": false,
+    "died": false,
+    "score": -110
+   }
+  ]
+ }
+}

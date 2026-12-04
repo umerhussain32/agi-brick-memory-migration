@@ -1,0 +1,89 @@
+{
+ "B (self shell + migrated)": [
+  {
+   "level": "L1",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L2",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L3",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  }
+ ],
+ "C (self shell + empty)": [
+  {
+   "level": "L1",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L2",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L3",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  }
+ ],
+ "D (human shell + migrated)": [
+  {
+   "level": "L1",
+   "won": false,
+   "died": false,
+   "score": -75,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L2",
+   "won": false,
+   "died": true,
+   "score": -52,
+   "crash": null,
+   "model_calls": 2,
+   "guard_timeouts": 0
+  },
+  {
+   "level": "L3",
+   "won": false,
+   "died": false,
+   "score": -80,
+   "crash": null,
+   "model_calls": 80,
+   "guard_timeouts": 0
+  }
+ ]
+}

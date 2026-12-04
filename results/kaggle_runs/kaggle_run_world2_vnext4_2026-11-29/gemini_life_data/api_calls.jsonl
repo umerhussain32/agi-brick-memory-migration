@@ -1,0 +1,515 @@
+{"time": 1795965521.201675, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 338, "elapsed": 4.56, "error": ""}
+{"time": 1795965522.4820447, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 336, "elapsed": 1.28, "error": ""}
+{"time": 1795965523.8228042, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 354, "elapsed": 1.34, "error": ""}
+{"time": 1795965525.1307766, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 366, "elapsed": 1.31, "error": ""}
+{"time": 1795965526.5229747, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 364, "elapsed": 1.39, "error": ""}
+{"time": 1795965527.8186147, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 381, "elapsed": 1.29, "error": ""}
+{"time": 1795965528.9879317, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 380, "elapsed": 1.17, "error": ""}
+{"time": 1795965530.2656121, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 379, "elapsed": 1.28, "error": ""}
+{"time": 1795965531.6246474, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 390, "elapsed": 1.36, "error": ""}
+{"time": 1795965532.7666123, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 400, "elapsed": 1.14, "error": ""}
+{"time": 1795965533.9498198, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 400, "elapsed": 1.18, "error": ""}
+{"time": 1795965535.1923487, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 410, "elapsed": 1.24, "error": ""}
+{"time": 1795965536.5330496, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 410, "elapsed": 1.34, "error": ""}
+{"time": 1795965537.7574239, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 415, "elapsed": 1.22, "error": ""}
+{"time": 1795965538.9088523, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 406, "elapsed": 1.15, "error": ""}
+{"time": 1795965540.0487974, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 398, "elapsed": 1.14, "error": ""}
+{"time": 1795965541.2618213, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 404, "elapsed": 1.21, "error": ""}
+{"time": 1795965542.4178727, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 402, "elapsed": 1.16, "error": ""}
+{"time": 1795965543.134978, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 404, "elapsed": 0.72, "error": ""}
+{"time": 1795965544.3461466, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 404, "elapsed": 1.21, "error": ""}
+{"time": 1795965545.4571495, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 403, "elapsed": 1.11, "error": ""}
+{"time": 1795965546.1994116, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 400, "elapsed": 0.74, "error": ""}
+{"time": 1795965547.2969608, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 401, "elapsed": 1.1, "error": ""}
+{"time": 1795965548.43505, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 398, "elapsed": 1.14, "error": ""}
+{"time": 1795965549.9290874, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 420, "elapsed": 1.49, "error": ""}
+{"time": 1795965551.085108, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 419, "elapsed": 1.16, "error": ""}
+{"time": 1795965552.2342837, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 423, "elapsed": 1.15, "error": ""}
+{"time": 1795965553.4849043, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 450, "elapsed": 1.25, "error": ""}
+{"time": 1795965554.6629238, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 444, "elapsed": 1.18, "error": ""}
+{"time": 1795965555.8663716, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 450, "elapsed": 1.2, "error": ""}
+{"time": 1795965557.066897, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 455, "elapsed": 1.2, "error": ""}
+{"time": 1795965557.7152402, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 459, "elapsed": 0.65, "error": ""}
+{"time": 1795965558.8707535, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 461, "elapsed": 1.15, "error": ""}
+{"time": 1795965560.0991435, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 470, "elapsed": 1.23, "error": ""}
+{"time": 1795965561.2631135, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 480, "elapsed": 1.16, "error": ""}
+{"time": 1795965562.5002987, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 486, "elapsed": 1.24, "error": ""}
+{"time": 1795965563.6974826, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 491, "elapsed": 1.2, "error": ""}
+{"time": 1795965564.3603427, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 491, "elapsed": 0.66, "error": ""}
+{"time": 1795965565.095257, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965571.4036458, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 490, "elapsed": 1.31, "error": ""}
+{"time": 1795965576.126192, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 497, "elapsed": 1.03, "error": ""}
+{"time": 1795965577.241381, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 487, "elapsed": 1.11, "error": ""}
+{"time": 1795965578.520193, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 487, "elapsed": 1.28, "error": ""}
+{"time": 1795965579.7043362, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 488, "elapsed": 1.18, "error": ""}
+{"time": 1795965580.914504, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 508, "elapsed": 1.21, "error": ""}
+{"time": 1795965582.1424081, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 528, "elapsed": 1.23, "error": ""}
+{"time": 1795965583.4064345, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 509, "elapsed": 1.26, "error": ""}
+{"time": 1795965584.5504487, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 456, "elapsed": 1.14, "error": ""}
+{"time": 1795965585.790701, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 455, "elapsed": 1.24, "error": ""}
+{"time": 1795965587.0554616, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 458, "elapsed": 1.26, "error": ""}
+{"time": 1795965587.7932973, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965594.0120578, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 477, "elapsed": 1.22, "error": ""}
+{"time": 1795965598.8455336, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 481, "elapsed": 1.05, "error": ""}
+{"time": 1795965599.5688572, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965605.310937, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965611.046059, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965616.7743783, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965622.5030258, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965628.2394192, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965634.711822, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 486, "elapsed": 1.47, "error": ""}
+{"time": 1795965635.6244078, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 501, "elapsed": 0.91, "error": ""}
+{"time": 1795965636.9664462, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 499, "elapsed": 1.34, "error": ""}
+{"time": 1795965637.693575, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965643.4201956, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965649.1588116, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965655.0949285, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.94, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965661.1235135, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 1.03, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965666.3896775, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965672.6518276, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 503, "elapsed": 1.26, "error": ""}
+{"time": 1795965673.5278347, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.88, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965679.8013783, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 506, "elapsed": 1.27, "error": ""}
+{"time": 1795965684.29045, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.76, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965690.2255905, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965695.9364703, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965701.178375, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.24, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965707.2790716, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 514, "elapsed": 1.1, "error": ""}
+{"time": 1795965707.999239, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965714.4463058, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 516, "elapsed": 1.45, "error": ""}
+{"time": 1795965718.6027074, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.6, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965724.7698348, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 524, "elapsed": 1.17, "error": ""}
+{"time": 1795965729.200936, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.6, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965735.0760734, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.87, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965741.0042448, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965747.357224, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 541, "elapsed": 1.35, "error": ""}
+{"time": 1795965748.072084, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965754.0064528, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965760.2254531, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 532, "elapsed": 1.22, "error": ""}
+{"time": 1795965760.948135, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965766.8873363, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.94, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965773.208517, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 521, "elapsed": 1.32, "error": ""}
+{"time": 1795965774.1307485, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.92, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965780.0128975, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.88, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965785.7413065, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965791.6131158, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.87, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965797.460535, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 528, "elapsed": 0.85, "error": ""}
+{"time": 1795965798.1881964, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965804.398432, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 531, "elapsed": 1.21, "error": ""}
+{"time": 1795965808.4927754, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.3, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965814.3921556, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.9, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965820.298691, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.91, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965826.1939206, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.89, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965831.9336314, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965838.20909, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 532, "elapsed": 1.27, "error": ""}
+{"time": 1795965838.9363408, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965844.2112577, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965849.9463863, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965855.6616042, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965861.3848412, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965867.5681705, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 521, "elapsed": 1.18, "error": ""}
+{"time": 1795965868.336701, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 516, "elapsed": 0.77, "error": ""}
+{"time": 1795965869.5921965, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 517, "elapsed": 1.25, "error": ""}
+{"time": 1795965870.8950915, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 515, "elapsed": 1.3, "error": ""}
+{"time": 1795965872.0792468, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 520, "elapsed": 1.18, "error": ""}
+{"time": 1795965873.0692704, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 516, "elapsed": 0.99, "error": ""}
+{"time": 1795965874.2723632, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 479, "elapsed": 1.2, "error": ""}
+{"time": 1795965875.6120183, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 478, "elapsed": 1.34, "error": ""}
+{"time": 1795965876.2862194, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 482, "elapsed": 0.67, "error": ""}
+{"time": 1795965877.4822197, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 494, "elapsed": 1.2, "error": ""}
+{"time": 1795965878.681883, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 497, "elapsed": 1.2, "error": ""}
+{"time": 1795965879.9153328, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 508, "elapsed": 1.23, "error": ""}
+{"time": 1795965881.1908207, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 513, "elapsed": 1.27, "error": ""}
+{"time": 1795965882.088612, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 515, "elapsed": 0.9, "error": ""}
+{"time": 1795965883.2380373, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 518, "elapsed": 1.15, "error": ""}
+{"time": 1795965884.0374408, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 524, "elapsed": 0.8, "error": ""}
+{"time": 1795965884.8676217, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 529, "elapsed": 0.83, "error": ""}
+{"time": 1795965885.441208, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 531, "elapsed": 0.57, "error": ""}
+{"time": 1795965886.6193216, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 538, "elapsed": 1.18, "error": ""}
+{"time": 1795965887.3167057, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 543, "elapsed": 0.7, "error": ""}
+{"time": 1795965888.4482486, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 544, "elapsed": 1.13, "error": ""}
+{"time": 1795965889.1615589, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 542, "elapsed": 0.71, "error": ""}
+{"time": 1795965890.3053427, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 541, "elapsed": 1.14, "error": ""}
+{"time": 1795965891.449831, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 542, "elapsed": 1.14, "error": ""}
+{"time": 1795965892.6112661, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 541, "elapsed": 1.16, "error": ""}
+{"time": 1795965893.33443, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965899.0649717, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965904.7958956, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965910.569549, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 542, "elapsed": 0.77, "error": ""}
+{"time": 1795965911.710239, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 542, "elapsed": 1.14, "error": ""}
+{"time": 1795965912.4412186, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965918.5899646, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 541, "elapsed": 1.15, "error": ""}
+{"time": 1795965923.097117, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 551, "elapsed": 0.66, "error": ""}
+{"time": 1795965924.4503431, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 544, "elapsed": 1.35, "error": ""}
+{"time": 1795965925.7359197, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 542, "elapsed": 1.28, "error": ""}
+{"time": 1795965926.4693046, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965932.8556259, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 547, "elapsed": 1.39, "error": ""}
+{"time": 1795965937.096138, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.63, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965942.832224, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965948.0955076, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965953.9725006, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.88, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965959.6995454, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965965.435488, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965971.1044056, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 544, "elapsed": 0.67, "error": ""}
+{"time": 1795965971.7716007, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 551, "elapsed": 0.67, "error": ""}
+{"time": 1795965972.0303807, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965977.7589316, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965983.8250542, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 554, "elapsed": 1.07, "error": ""}
+{"time": 1795965984.0772908, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.25, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795965990.2142491, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 546, "elapsed": 1.14, "error": ""}
+{"time": 1795965994.8488839, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.77, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966000.7729695, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.92, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966006.8657475, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 538, "elapsed": 1.09, "error": ""}
+{"time": 1795966007.1549537, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.29, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966012.8326046, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 535, "elapsed": 0.68, "error": ""}
+{"time": 1795966017.487352, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.33, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966023.210399, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966029.4980803, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 540, "elapsed": 1.29, "error": ""}
+{"time": 1795966030.2182274, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966036.1094809, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.89, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966042.033047, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.92, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966047.5032325, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.47, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966052.9111392, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.41, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966058.63479, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966064.5211415, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.89, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966070.4533088, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966076.2718554, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 555, "elapsed": 0.82, "error": ""}
+{"time": 1795966077.1631203, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.89, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966082.895304, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966088.3734157, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.48, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966094.103129, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966099.8253138, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966105.5515757, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966111.013321, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.46, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966116.9206052, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.91, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966122.8036027, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.88, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966129.981263, "door": "gemini-7", "tag": "notes", "status": "ok", "tokens": 1801, "elapsed": 2.06, "error": ""}
+{"time": 1795966133.3474429, "door": "gemini-8", "tag": "notes", "status": "ok", "tokens": 3030, "elapsed": 3.31, "error": ""}
+{"time": 1795966134.146975, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.74, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966140.0274472, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 728, "elapsed": 0.88, "error": ""}
+{"time": 1795966144.76333, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.62, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966150.4851904, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 727, "elapsed": 0.72, "error": ""}
+{"time": 1795966155.3989253, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.64, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966160.9771385, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 740, "elapsed": 0.58, "error": ""}
+{"time": 1795966165.9505613, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 750, "elapsed": 0.55, "error": ""}
+{"time": 1795966167.1432998, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 756, "elapsed": 1.19, "error": ""}
+{"time": 1795966168.398656, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 750, "elapsed": 1.25, "error": ""}
+{"time": 1795966169.1063454, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 762, "elapsed": 0.71, "error": ""}
+{"time": 1795966170.3700607, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 767, "elapsed": 1.26, "error": ""}
+{"time": 1795966171.0180619, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 772, "elapsed": 0.65, "error": ""}
+{"time": 1795966172.5301585, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 777, "elapsed": 1.51, "error": ""}
+{"time": 1795966173.6794198, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 779, "elapsed": 1.15, "error": ""}
+{"time": 1795966175.082463, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 783, "elapsed": 1.4, "error": ""}
+{"time": 1795966175.8146052, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 711, "elapsed": 0.73, "error": ""}
+{"time": 1795966176.915365, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 710, "elapsed": 1.1, "error": ""}
+{"time": 1795966178.0826817, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 714, "elapsed": 1.17, "error": ""}
+{"time": 1795966178.8010604, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 725, "elapsed": 0.72, "error": ""}
+{"time": 1795966180.0618134, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 730, "elapsed": 1.26, "error": ""}
+{"time": 1795966181.1928387, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 736, "elapsed": 1.13, "error": ""}
+{"time": 1795966181.9381967, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 740, "elapsed": 0.74, "error": ""}
+{"time": 1795966182.5830512, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 740, "elapsed": 0.64, "error": ""}
+{"time": 1795966183.9280517, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 724, "elapsed": 1.34, "error": ""}
+{"time": 1795966185.1770616, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 723, "elapsed": 1.25, "error": ""}
+{"time": 1795966185.9930615, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 726, "elapsed": 0.82, "error": ""}
+{"time": 1795966187.1645892, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 733, "elapsed": 1.17, "error": ""}
+{"time": 1795966188.3130057, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 743, "elapsed": 1.15, "error": ""}
+{"time": 1795966189.524016, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 747, "elapsed": 1.21, "error": ""}
+{"time": 1795966190.7021866, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 751, "elapsed": 1.18, "error": ""}
+{"time": 1795966191.4325545, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966197.5481393, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 756, "elapsed": 1.12, "error": ""}
+{"time": 1795966202.4334612, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 769, "elapsed": 1.0, "error": ""}
+{"time": 1795966203.6949346, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 776, "elapsed": 1.26, "error": ""}
+{"time": 1795966204.454092, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 774, "elapsed": 0.76, "error": ""}
+{"time": 1795966205.702046, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 782, "elapsed": 1.25, "error": ""}
+{"time": 1795966206.8826907, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 784, "elapsed": 1.18, "error": ""}
+{"time": 1795966208.161929, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 789, "elapsed": 1.28, "error": ""}
+{"time": 1795966208.896869, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966214.6200242, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966220.8033984, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 786, "elapsed": 1.18, "error": ""}
+{"time": 1795966221.0866678, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.28, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966226.353213, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966231.9663846, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 781, "elapsed": 0.61, "error": ""}
+{"time": 1795966233.1465409, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 786, "elapsed": 1.18, "error": ""}
+{"time": 1795966237.0533314, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 791, "elapsed": 0.7, "error": ""}
+{"time": 1795966237.7917795, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 796, "elapsed": 0.74, "error": ""}
+{"time": 1795966238.9233835, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 801, "elapsed": 1.13, "error": ""}
+{"time": 1795966240.3033257, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 800, "elapsed": 1.38, "error": ""}
+{"time": 1795966241.629812, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 799, "elapsed": 1.33, "error": ""}
+{"time": 1795966242.3427935, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 789, "elapsed": 0.71, "error": ""}
+{"time": 1795966243.5363624, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 786, "elapsed": 1.19, "error": ""}
+{"time": 1795966243.8109558, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966249.5447812, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966254.8105583, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966260.079388, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966265.3743236, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.29, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966271.1039102, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966277.255273, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 785, "elapsed": 1.15, "error": ""}
+{"time": 1795966277.509042, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.25, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966283.635034, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 783, "elapsed": 1.13, "error": ""}
+{"time": 1795966288.0927994, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 781, "elapsed": 0.58, "error": ""}
+{"time": 1795966290.623459, "door": "gemini-2", "tag": "migrate", "status": "ok", "tokens": 2444, "elapsed": 2.47, "error": ""}
+{"time": 1795966292.3459096, "door": "gemini-3", "tag": "advice", "status": "ok", "tokens": 232, "elapsed": 1.67, "error": ""}
+{"time": 1795966295.9006948, "door": "gemini-4", "tag": "shell", "status": "ok", "tokens": 3565, "elapsed": 3.55, "error": ""}
+{"time": 1795966299.347583, "door": "gemini-5", "tag": "shell", "status": "ok", "tokens": 3697, "elapsed": 3.44, "error": ""}
+{"time": 1795966303.499624, "door": "gemini-6", "tag": "shell", "status": "ok", "tokens": 3910, "elapsed": 4.15, "error": ""}
+{"time": 1795966307.4933827, "door": "gemini-7", "tag": "shell", "status": "ok", "tokens": 3852, "elapsed": 3.99, "error": ""}
+{"time": 1795966308.8903127, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 766, "elapsed": 1.39, "error": ""}
+{"time": 1795966310.2958987, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 748, "elapsed": 1.4, "error": ""}
+{"time": 1795966311.9677756, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 847, "elapsed": 1.67, "error": ""}
+{"time": 1795966313.4526966, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 788, "elapsed": 1.48, "error": ""}
+{"time": 1795966314.3484216, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 780, "elapsed": 0.9, "error": ""}
+{"time": 1795966315.3480701, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 854, "elapsed": 1.0, "error": ""}
+{"time": 1795966316.8108587, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 875, "elapsed": 1.46, "error": ""}
+{"time": 1795966318.2262695, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 844, "elapsed": 1.41, "error": ""}
+{"time": 1795966319.4572654, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 926, "elapsed": 1.23, "error": ""}
+{"time": 1795966320.8184218, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 862, "elapsed": 1.36, "error": ""}
+{"time": 1795966321.8357193, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 948, "elapsed": 1.02, "error": ""}
+{"time": 1795966322.7087739, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 876, "elapsed": 0.87, "error": ""}
+{"time": 1795966324.1963253, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 977, "elapsed": 1.49, "error": ""}
+{"time": 1795966325.782406, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1016, "elapsed": 1.59, "error": ""}
+{"time": 1795966327.210662, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 932, "elapsed": 1.43, "error": ""}
+{"time": 1795966328.6140792, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 941, "elapsed": 1.4, "error": ""}
+{"time": 1795966329.9516468, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 961, "elapsed": 1.34, "error": ""}
+{"time": 1795966330.9012237, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1008, "elapsed": 0.95, "error": ""}
+{"time": 1795966331.751073, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 980, "elapsed": 0.85, "error": ""}
+{"time": 1795966333.0727556, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1003, "elapsed": 1.32, "error": ""}
+{"time": 1795966333.9634085, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1021, "elapsed": 0.89, "error": ""}
+{"time": 1795966334.9715204, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1027, "elapsed": 1.01, "error": ""}
+{"time": 1795966336.353849, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1105, "elapsed": 1.38, "error": ""}
+{"time": 1795966337.4808528, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1083, "elapsed": 1.13, "error": ""}
+{"time": 1795966338.3366487, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1087, "elapsed": 0.86, "error": ""}
+{"time": 1795966339.3286777, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1110, "elapsed": 0.99, "error": ""}
+{"time": 1795966340.176496, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1118, "elapsed": 0.85, "error": ""}
+{"time": 1795966341.4473054, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1107, "elapsed": 1.27, "error": ""}
+{"time": 1795966342.9255514, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1136, "elapsed": 1.48, "error": ""}
+{"time": 1795966344.429189, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1208, "elapsed": 1.5, "error": ""}
+{"time": 1795966345.8061192, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1188, "elapsed": 1.38, "error": ""}
+{"time": 1795966346.7525172, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1197, "elapsed": 0.95, "error": ""}
+{"time": 1795966347.5697958, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1203, "elapsed": 0.82, "error": ""}
+{"time": 1795966348.6104321, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1235, "elapsed": 1.04, "error": ""}
+{"time": 1795966350.188353, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1230, "elapsed": 1.58, "error": ""}
+{"time": 1795966351.639174, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1282, "elapsed": 1.45, "error": ""}
+{"time": 1795966353.0104032, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1259, "elapsed": 1.37, "error": ""}
+{"time": 1795966354.076616, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1355, "elapsed": 1.07, "error": ""}
+{"time": 1795966354.978304, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1284, "elapsed": 0.9, "error": ""}
+{"time": 1795966355.750749, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1304, "elapsed": 0.77, "error": ""}
+{"time": 1795966359.1204216, "door": "gemini-3", "tag": "shell", "status": "ok", "tokens": 5499, "elapsed": 3.37, "error": ""}
+{"time": 1795966360.4241538, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 750, "elapsed": 1.3, "error": ""}
+{"time": 1795966361.329295, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 778, "elapsed": 0.9, "error": ""}
+{"time": 1795966362.8074956, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 802, "elapsed": 1.48, "error": ""}
+{"time": 1795966364.4653733, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 893, "elapsed": 1.66, "error": ""}
+{"time": 1795966366.138019, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 913, "elapsed": 1.67, "error": ""}
+{"time": 1795966367.1911058, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 878, "elapsed": 1.05, "error": ""}
+{"time": 1795966368.7580886, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 946, "elapsed": 1.57, "error": ""}
+{"time": 1795966370.4626467, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 862, "elapsed": 1.7, "error": ""}
+{"time": 1795966372.0438838, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 951, "elapsed": 1.58, "error": ""}
+{"time": 1795966373.031557, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 930, "elapsed": 0.99, "error": ""}
+{"time": 1795966374.0338213, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 966, "elapsed": 1.0, "error": ""}
+{"time": 1795966375.534517, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 947, "elapsed": 1.5, "error": ""}
+{"time": 1795966376.924984, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 999, "elapsed": 1.39, "error": ""}
+{"time": 1795966378.1653674, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1059, "elapsed": 1.24, "error": ""}
+{"time": 1795966379.0510683, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 977, "elapsed": 0.88, "error": ""}
+{"time": 1795966380.0603163, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 996, "elapsed": 1.01, "error": ""}
+{"time": 1795966381.6824749, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1102, "elapsed": 1.62, "error": ""}
+{"time": 1795966383.3474796, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1117, "elapsed": 1.66, "error": ""}
+{"time": 1795966385.0310462, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1132, "elapsed": 1.68, "error": ""}
+{"time": 1795966386.0400558, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1051, "elapsed": 1.01, "error": ""}
+{"time": 1795966387.0332344, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1112, "elapsed": 0.99, "error": ""}
+{"time": 1795966388.2481005, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1097, "elapsed": 1.21, "error": ""}
+{"time": 1795966389.9291463, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1196, "elapsed": 1.68, "error": ""}
+{"time": 1795966391.1269734, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1213, "elapsed": 1.2, "error": ""}
+{"time": 1795966392.4764972, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1154, "elapsed": 1.35, "error": ""}
+{"time": 1795966393.7813892, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1163, "elapsed": 1.3, "error": ""}
+{"time": 1795966395.4223406, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1260, "elapsed": 1.64, "error": ""}
+{"time": 1795966396.3340456, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1185, "elapsed": 0.91, "error": ""}
+{"time": 1795966397.036674, "door": "gemini-5", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.7, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966403.151668, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1291, "elapsed": 1.11, "error": ""}
+{"time": 1795966408.2692258, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1231, "elapsed": 1.23, "error": ""}
+{"time": 1795966409.8212495, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1225, "elapsed": 1.55, "error": ""}
+{"time": 1795966411.3389723, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1253, "elapsed": 1.52, "error": ""}
+{"time": 1795966412.8599198, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1296, "elapsed": 1.52, "error": ""}
+{"time": 1795966414.0616362, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1369, "elapsed": 1.2, "error": ""}
+{"time": 1795966415.3385167, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1300, "elapsed": 1.28, "error": ""}
+{"time": 1795966416.917543, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1314, "elapsed": 1.58, "error": ""}
+{"time": 1795966418.099686, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1347, "elapsed": 1.18, "error": ""}
+{"time": 1795966419.7687786, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1393, "elapsed": 1.67, "error": ""}
+{"time": 1795966421.0364406, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1450, "elapsed": 1.27, "error": ""}
+{"time": 1795966422.6382582, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1463, "elapsed": 1.6, "error": ""}
+{"time": 1795966426.039681, "door": "gemini-8", "tag": "shell", "status": "ok", "tokens": 5537, "elapsed": 3.4, "error": ""}
+{"time": 1795966427.4044611, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 771, "elapsed": 1.36, "error": ""}
+{"time": 1795966428.4138956, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 779, "elapsed": 1.01, "error": ""}
+{"time": 1795966429.7247205, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 821, "elapsed": 1.31, "error": ""}
+{"time": 1795966430.7222557, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 829, "elapsed": 1.0, "error": ""}
+{"time": 1795966432.098489, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 847, "elapsed": 1.38, "error": ""}
+{"time": 1795966433.1450582, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 872, "elapsed": 1.05, "error": ""}
+{"time": 1795966434.1429672, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 903, "elapsed": 1.0, "error": ""}
+{"time": 1795966435.4964063, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 915, "elapsed": 1.35, "error": ""}
+{"time": 1795966436.9093292, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 917, "elapsed": 1.41, "error": ""}
+{"time": 1795966437.9271898, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 930, "elapsed": 1.02, "error": ""}
+{"time": 1795966439.3459089, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 973, "elapsed": 1.42, "error": ""}
+{"time": 1795966440.6720643, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 965, "elapsed": 1.33, "error": ""}
+{"time": 1795966442.239526, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1014, "elapsed": 1.57, "error": ""}
+{"time": 1795966443.7290711, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1020, "elapsed": 1.49, "error": ""}
+{"time": 1795966445.2168517, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1009, "elapsed": 1.49, "error": ""}
+{"time": 1795966446.5748353, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1010, "elapsed": 1.36, "error": ""}
+{"time": 1795966448.0368948, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1041, "elapsed": 1.46, "error": ""}
+{"time": 1795966449.2381575, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1125, "elapsed": 1.2, "error": ""}
+{"time": 1795966450.1781528, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1077, "elapsed": 0.94, "error": ""}
+{"time": 1795966451.793193, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1174, "elapsed": 1.61, "error": ""}
+{"time": 1795966453.474041, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1187, "elapsed": 1.68, "error": ""}
+{"time": 1795966454.5549438, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1151, "elapsed": 1.08, "error": ""}
+{"time": 1795966456.2336466, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1158, "elapsed": 1.68, "error": ""}
+{"time": 1795966457.2526853, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1175, "elapsed": 1.02, "error": ""}
+{"time": 1795966458.6603093, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1160, "elapsed": 1.41, "error": ""}
+{"time": 1795966459.7721524, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1205, "elapsed": 1.11, "error": ""}
+{"time": 1795966461.246676, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1203, "elapsed": 1.47, "error": ""}
+{"time": 1795966462.0940483, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1212, "elapsed": 0.85, "error": ""}
+{"time": 1795966463.607107, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1252, "elapsed": 1.51, "error": ""}
+{"time": 1795966465.2866132, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1281, "elapsed": 1.68, "error": ""}
+{"time": 1795966466.6558874, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1255, "elapsed": 1.37, "error": ""}
+{"time": 1795966467.649394, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1284, "elapsed": 0.99, "error": ""}
+{"time": 1795966468.494724, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1301, "elapsed": 0.84, "error": ""}
+{"time": 1795966469.9272108, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1327, "elapsed": 1.43, "error": ""}
+{"time": 1795966471.286951, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1333, "elapsed": 1.36, "error": ""}
+{"time": 1795966472.9892757, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1366, "elapsed": 1.7, "error": ""}
+{"time": 1795966473.9747179, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1363, "elapsed": 0.98, "error": ""}
+{"time": 1795966475.3174367, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1349, "elapsed": 1.34, "error": ""}
+{"time": 1795966476.2438166, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1375, "elapsed": 0.93, "error": ""}
+{"time": 1795966476.9793994, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966483.5192952, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1481, "elapsed": 1.54, "error": ""}
+{"time": 1795966489.873799, "door": "gemini-4", "tag": "shell", "status": "ok", "tokens": 5549, "elapsed": 2.89, "error": ""}
+{"time": 1795966491.2184875, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 753, "elapsed": 1.34, "error": ""}
+{"time": 1795966492.6394017, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 785, "elapsed": 1.42, "error": ""}
+{"time": 1795966493.8867583, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 761, "elapsed": 1.25, "error": ""}
+{"time": 1795966494.6815975, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 779, "elapsed": 0.79, "error": ""}
+{"time": 1795966496.0265546, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 824, "elapsed": 1.34, "error": ""}
+{"time": 1795966497.408565, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 832, "elapsed": 1.38, "error": ""}
+{"time": 1795966498.9619055, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 940, "elapsed": 1.55, "error": ""}
+{"time": 1795966500.0319707, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 855, "elapsed": 1.07, "error": ""}
+{"time": 1795966501.2145946, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 974, "elapsed": 1.18, "error": ""}
+{"time": 1795966502.7384546, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 925, "elapsed": 1.52, "error": ""}
+{"time": 1795966504.0154557, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 919, "elapsed": 1.28, "error": ""}
+{"time": 1795966506.1261733, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 937, "elapsed": 2.11, "error": ""}
+{"time": 1795966507.1969042, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1021, "elapsed": 1.07, "error": ""}
+{"time": 1795966508.4912982, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1053, "elapsed": 1.29, "error": ""}
+{"time": 1795966509.8145587, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 970, "elapsed": 1.32, "error": ""}
+{"time": 1795966510.8797607, "door": "gemini-2", "tag": "step2", "status": "ok", "tokens": 1058, "elapsed": 1.06, "error": ""}
+{"time": 1795966511.9780676, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1040, "elapsed": 1.1, "error": ""}
+{"time": 1795966512.9579666, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1064, "elapsed": 0.98, "error": ""}
+{"time": 1795966514.247896, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1036, "elapsed": 1.29, "error": ""}
+{"time": 1795966515.674846, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1112, "elapsed": 1.43, "error": ""}
+{"time": 1795966516.4663332, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1064, "elapsed": 0.79, "error": ""}
+{"time": 1795966518.0952845, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1124, "elapsed": 1.63, "error": ""}
+{"time": 1795966519.4394095, "door": "gemini-9", "tag": "step2", "status": "ok", "tokens": 1104, "elapsed": 1.34, "error": ""}
+{"time": 1795966520.7730627, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1099, "elapsed": 1.33, "error": ""}
+{"time": 1795966521.4972138, "door": "gemini-2", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966527.6610644, "door": "gemini-3", "tag": "step2", "status": "ok", "tokens": 1173, "elapsed": 1.16, "error": ""}
+{"time": 1795966531.6727724, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.17, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966537.7423372, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1235, "elapsed": 1.07, "error": ""}
+{"time": 1795966542.4926553, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1168, "elapsed": 0.82, "error": ""}
+{"time": 1795966544.0018008, "door": "gemini-5", "tag": "step2", "status": "ok", "tokens": 1184, "elapsed": 1.51, "error": ""}
+{"time": 1795966544.7333207, "door": "gemini-6", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966550.45674, "door": "gemini-7", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966556.9134197, "door": "gemini-8", "tag": "step2", "status": "ok", "tokens": 1183, "elapsed": 1.46, "error": ""}
+{"time": 1795966558.3384037, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1191, "elapsed": 1.42, "error": ""}
+{"time": 1795966560.6096904, "door": "gemini-8", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.15, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966565.8778577, "door": "gemini-9", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966572.3326502, "door": "gemini-1", "tag": "step2", "status": "ok", "tokens": 1306, "elapsed": 1.45, "error": ""}
+{"time": 1795966573.0557585, "door": "gemini-9", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966578.7879357, "door": "gemini-1", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966584.2369564, "door": "gemini-2", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.45, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966589.9832191, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.75, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966596.0642343, "door": "gemini-4", "tag": "step2", "status": "ok", "tokens": 1239, "elapsed": 1.08, "error": ""}
+{"time": 1795966596.7893693, "door": "gemini-1", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966602.0300167, "door": "gemini-2", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.24, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966607.9320629, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.9, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966613.8591123, "door": "gemini-4", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966619.731801, "door": "gemini-5", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.87, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966625.9792535, "door": "gemini-6", "tag": "step2", "status": "ok", "tokens": 1310, "elapsed": 1.25, "error": ""}
+{"time": 1795966626.6773102, "door": "gemini-2", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.7, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966632.3939564, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966638.11594, "door": "gemini-4", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966643.990479, "door": "gemini-5", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.87, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966649.6968327, "door": "gemini-6", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966655.6780512, "door": "gemini-7", "tag": "step2", "status": "ok", "tokens": 1264, "elapsed": 0.98, "error": ""}
+{"time": 1795966656.3862484, "door": "gemini-3", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966661.6432085, "door": "gemini-4", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966667.364059, "door": "gemini-5", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966673.0726016, "door": "gemini-6", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.71, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966679.2061038, "door": "gemini-7", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 1.13, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966685.139724, "door": "gemini-8", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.93, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966690.609708, "door": "gemini-9", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.47, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966696.0665684, "door": "gemini-1", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.46, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966701.7853627, "door": "gemini-2", "tag": "step2", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966707.6212962, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 666, "elapsed": 0.76, "error": ""}
+{"time": 1795966708.3078074, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 665, "elapsed": 0.69, "error": ""}
+{"time": 1795966709.459529, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 669, "elapsed": 1.15, "error": ""}
+{"time": 1795966710.7272358, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 681, "elapsed": 1.27, "error": ""}
+{"time": 1795966711.9204319, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 684, "elapsed": 1.19, "error": ""}
+{"time": 1795966713.073431, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 695, "elapsed": 1.15, "error": ""}
+{"time": 1795966714.2643354, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 699, "elapsed": 1.19, "error": ""}
+{"time": 1795966714.9800012, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 707, "elapsed": 0.71, "error": ""}
+{"time": 1795966716.0682857, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 711, "elapsed": 1.09, "error": ""}
+{"time": 1795966716.7097554, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 718, "elapsed": 0.64, "error": ""}
+{"time": 1795966717.4899263, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 721, "elapsed": 0.78, "error": ""}
+{"time": 1795966718.5474243, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 658, "elapsed": 1.06, "error": ""}
+{"time": 1795966719.6764984, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 657, "elapsed": 1.13, "error": ""}
+{"time": 1795966720.470764, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 661, "elapsed": 0.79, "error": ""}
+{"time": 1795966721.241822, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 688, "elapsed": 0.77, "error": ""}
+{"time": 1795966721.829854, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 682, "elapsed": 0.59, "error": ""}
+{"time": 1795966723.0375407, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 691, "elapsed": 1.21, "error": ""}
+{"time": 1795966723.7402174, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 714, "elapsed": 0.7, "error": ""}
+{"time": 1795966724.493258, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 709, "elapsed": 0.75, "error": ""}
+{"time": 1795966725.1587615, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 657, "elapsed": 0.66, "error": ""}
+{"time": 1795966725.9034338, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 656, "elapsed": 0.74, "error": ""}
+{"time": 1795966726.6153927, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 661, "elapsed": 0.71, "error": ""}
+{"time": 1795966727.4546778, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 665, "elapsed": 0.84, "error": ""}
+{"time": 1795966728.6846654, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 680, "elapsed": 1.23, "error": ""}
+{"time": 1795966729.9961882, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 682, "elapsed": 1.31, "error": ""}
+{"time": 1795966730.8274696, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 687, "elapsed": 0.83, "error": ""}
+{"time": 1795966731.4923327, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 693, "elapsed": 0.66, "error": ""}
+{"time": 1795966732.7552006, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 697, "elapsed": 1.26, "error": ""}
+{"time": 1795966733.525929, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 700, "elapsed": 0.77, "error": ""}
+{"time": 1795966734.1402922, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 705, "elapsed": 0.61, "error": ""}
+{"time": 1795966735.3145378, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 715, "elapsed": 1.17, "error": ""}
+{"time": 1795966736.0914986, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 721, "elapsed": 0.78, "error": ""}
+{"time": 1795966737.2857444, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 728, "elapsed": 1.19, "error": ""}
+{"time": 1795966738.4575677, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 728, "elapsed": 1.17, "error": ""}
+{"time": 1795966739.624686, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 724, "elapsed": 1.17, "error": ""}
+{"time": 1795966740.246483, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 720, "elapsed": 0.62, "error": ""}
+{"time": 1795966741.4407208, "door": "gemini-3", "tag": "step", "status": "ok", "tokens": 721, "elapsed": 1.19, "error": ""}
+{"time": 1795966742.1271925, "door": "gemini-4", "tag": "step", "status": "ok", "tokens": 720, "elapsed": 0.69, "error": ""}
+{"time": 1795966742.7291515, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 725, "elapsed": 0.6, "error": ""}
+{"time": 1795966743.8590097, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 724, "elapsed": 1.13, "error": ""}
+{"time": 1795966744.6223066, "door": "gemini-7", "tag": "step", "status": "ok", "tokens": 730, "elapsed": 0.76, "error": ""}
+{"time": 1795966745.9384842, "door": "gemini-8", "tag": "step", "status": "ok", "tokens": 730, "elapsed": 1.32, "error": ""}
+{"time": 1795966746.67869, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 729, "elapsed": 0.74, "error": ""}
+{"time": 1795966747.7525978, "door": "gemini-1", "tag": "step", "status": "ok", "tokens": 731, "elapsed": 1.07, "error": ""}
+{"time": 1795966748.914675, "door": "gemini-2", "tag": "step", "status": "ok", "tokens": 723, "elapsed": 1.16, "error": ""}
+{"time": 1795966749.6410186, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966754.894792, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.25, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966760.136796, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.24, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966765.9053636, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 721, "elapsed": 0.77, "error": ""}
+{"time": 1795966766.172433, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966771.8723707, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 719, "elapsed": 0.7, "error": ""}
+{"time": 1795966777.3923903, "door": "gemini-5", "tag": "step", "status": "ok", "tokens": 718, "elapsed": 1.22, "error": ""}
+{"time": 1795966778.2500703, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 671, "elapsed": 0.85, "error": ""}
+{"time": 1795966778.5168896, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.27, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966783.777856, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966789.0398962, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966794.7697108, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.73, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966800.1741543, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.4, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966805.5819433, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.41, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966811.0396726, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.46, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966816.7572632, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.72, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966823.2858496, "door": "gemini-6", "tag": "step", "status": "ok", "tokens": 670, "elapsed": 1.53, "error": ""}
+{"time": 1795966824.2078104, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.92, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966830.168218, "door": "gemini-9", "tag": "step", "status": "ok", "tokens": 674, "elapsed": 0.96, "error": ""}
+{"time": 1795966834.3636737, "door": "gemini-9", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.16, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966840.2522552, "door": "gemini-1", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.89, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966845.6673205, "door": "gemini-2", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.41, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966851.707233, "door": "gemini-3", "tag": "step", "status": "error", "tokens": 0, "elapsed": 1.04, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966857.175496, "door": "gemini-4", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.47, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966862.4336061, "door": "gemini-5", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.26, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966867.6789258, "door": "gemini-6", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.24, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966873.0993836, "door": "gemini-7", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.42, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}
+{"time": 1795966878.3758357, "door": "gemini-8", "tag": "step", "status": "error", "tokens": 0, "elapsed": 0.28, "error": "429 rate limit: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}"}

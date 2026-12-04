@@ -1,0 +1,94 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "context": "moving into an impassable boundary",
+   "action_rule": "Walls will block your path if you try to walk through them.",
+   "quote": "A wall blocks you."
+  },
+  {
+   "source_id": "n2",
+   "context": "collecting the b key",
+   "action_rule": "Picking up keys allows you to unlock corresponding doors.",
+   "quote": "You picked up the b key."
+  },
+  {
+   "source_id": "n3",
+   "context": "collecting the r key",
+   "action_rule": "Different colored keys can be collected during exploration.",
+   "quote": "You picked up the r key."
+  },
+  {
+   "source_id": "n4",
+   "context": "reaching a locked door with the correct key",
+   "action_rule": "Having the correct key opens matching doors to let you pass.",
+   "quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n5",
+   "context": "finishing the level",
+   "action_rule": "Reaching the final destination completes the level.",
+   "quote": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "n6",
+   "context": "finding the shield orb",
+   "action_rule": "You can pick up a shield orb that feels warm-proof.",
+   "quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n7",
+   "context": "encountering ember heat with a shield",
+   "action_rule": "Your shield orb absorbs ember heat and keeps you safe.",
+   "quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n8",
+   "context": "stepping onto a portal",
+   "action_rule": "Stepping on certain tiles whisks you away to another place via a portal.",
+   "quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n9",
+   "context": "collecting a shining gem",
+   "action_rule": "You can pick up valuable items like a shining gem.",
+   "quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "fact1",
+   "fact_text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "fact_text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "fact_text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "fact_text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "fact_text": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "fact_text": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "fact_text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "fact_text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "fact_text": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

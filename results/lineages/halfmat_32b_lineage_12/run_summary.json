@@ -1,0 +1,236 @@
+{
+ "lineage": 12,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    2,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    3,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    4,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L1",
+    5,
+    false,
+    false,
+    -70
+   ],
+   [
+    "L2",
+    1,
+    true,
+    false,
+    93
+   ],
+   [
+    "L3",
+    1,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    2,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    3,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    4,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    5,
+    false,
+    false,
+    -75
+   ]
+  ],
+  "memory_store": {
+   "facts": 24,
+   "death_tiles": {}
+  },
+  "learning_prompts_captured": 4,
+  "memory_notes": 9,
+  "arm_A": [
+   [
+    "L1",
+    false,
+    false,
+    -70
+   ],
+   [
+    "L2",
+    true,
+    false,
+    95
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "memory_v2_entries": 17,
+  "arms_BCD": {
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -70
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 1,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "store_facts_carried": "24/24"
+   },
+   "complaint": ""
+  },
+  "shell_static": {
+   "passed": false,
+   "complaint": "passed the static check but FAILED the runtime smoke: TypeError: string indices must be integers, not 'str'\nCrash location (deepest frames of the traceback):\n  File \"828678892.py\", line 191, in shell_runtime_smoke: a = ag.act(GridWorld(\"L1\").observe())\n  File \"shell_v2.py\", line 14, in act: grid_rows, (x, y) = _parse_grid(obs[\"grid\"])\n  File \"agents.py\", line 26, in _parse_grid: rows = obs[\"grid\"].split(\"\\n\")",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": []
+  },
+  "smoke": {
+   "ran": false
+  },
+  "ablation": {
+   "ran": false
+  }
+ },
+ "self_advice": "Future Self,\n\nPlaying felt like a relentless cycle of trial and error, where every step was crucial yet often led to dead ends. What mattered most was recognizing patterns, understanding the environment, and remembering the consequences of my actions. I picked up keys and orbs, navigated through portals, and avoided walls and hazards. However, I lost track of the big picture and often repeated the same mistakes.\n\nYour new shell must help you with:\n\n1. **Pattern Recognition:** Remember and learn from previous attempts to avoid repeating the same errors.\n2. **Environment Mapping:** Build a mental map of the level to understand the layout and key items.\n3. **Goal Focus:** Keep the end goal in mind and prioritize actions that move you closer to it.\n4. **Adaptability:** Be ready to adjust strategies based on new information or changes in the environment.\n\nGood luck!",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": false,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   1,
+   -50
+  ],
+  "B_wins_score": [
+   0,
+   0
+  ],
+  "C_wins_score": [
+   0,
+   0
+  ],
+  "D_wins_score": [
+   0,
+   -230
+  ]
+ },
+ "protocol": "half-maturing v7 (the spec given to the model is the lineage-10 v7 text, word for word) + lineage-11 gate plumbing (traceback complaints, paired metrics, hashed manifest) + LINEAGE 12: the MIND is Qwen2.5-Coder-32B-Instruct (unsloth bnb-4bit) instead of the 14B - the only change is a stronger mind (STRONG_MIND_LIFE_PLAN, stop rule applies); results test the mind variable, not a new design.",
+ "paired_metrics": {
+  "arms": {
+   "D (human shell + migrated)": {
+    "n": 3,
+    "win_rate": 0.0,
+    "death_rate": 0.0,
+    "mean_score": -76.66666666666667,
+    "mean_steps": null,
+    "crashes": 0,
+    "model_calls": 240
+   }
+  },
+  "B_minus_C_score": {
+   "metric": "score",
+   "paired_n": 0,
+   "mean_B_minus_C": null,
+   "B_better_pairs": 0,
+   "ties": 0,
+   "C_better_pairs": 0
+  },
+  "B_minus_C_won": {
+   "metric": "won",
+   "paired_n": 0,
+   "mean_B_minus_C": null,
+   "B_better_pairs": 0,
+   "ties": 0,
+   "C_better_pairs": 0
+  }
+ }
+}

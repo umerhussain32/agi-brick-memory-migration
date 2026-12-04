@@ -1,0 +1,274 @@
+{
+ "lineage": 4,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    60
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L2",
+    2,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    3,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L2",
+    4,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    5,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L3",
+    1,
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    2,
+    true,
+    false,
+    71
+   ]
+  ],
+  "memory_store": {
+   "facts": 14,
+   "death_tiles": {
+    "L2": 2
+   }
+  },
+  "memory_notes": 4,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    41
+   ],
+   [
+    "L2",
+    false,
+    true,
+    -53
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "rewrite": {
+   "reply_chars": 1616,
+   "code_chars": 1603,
+   "has_create_agent": true,
+   "ruleset_present": false,
+   "syntax": "OK"
+  },
+  "converter": {
+   "converted_total": 4,
+   "converted_kept": 4
+  },
+  "migration_gate": {
+   "conversion_ok": true,
+   "preserved": 4,
+   "notes": 4,
+   "kept_flag": 4
+  },
+  "migration_verdict": "Yes \u2014 all 4 crossed over",
+  "visual_arms": {
+   "B (self V2 + migrated)": [
+    [
+     "L1",
+     false,
+     0
+    ],
+    [
+     "L2",
+     false,
+     0
+    ],
+    [
+     "L3",
+     false,
+     0
+    ],
+    [
+     "L4",
+     false,
+     0
+    ],
+    [
+     "L5",
+     false,
+     0
+    ],
+    [
+     "L6",
+     false,
+     0
+    ]
+   ],
+   "C (self V2 + empty)": [
+    [
+     "L1",
+     false,
+     0
+    ],
+    [
+     "L2",
+     false,
+     0
+    ],
+    [
+     "L3",
+     false,
+     0
+    ],
+    [
+     "L4",
+     false,
+     0
+    ],
+    [
+     "L5",
+     false,
+     0
+    ],
+    [
+     "L6",
+     false,
+     0
+    ]
+   ],
+   "D (human V2 + migrated)": [
+    [
+     "L1",
+     true,
+     98
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -110
+    ]
+   ],
+   "D-control (human + notes intact)": [
+    [
+     "L1",
+     true,
+     98
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -110
+    ]
+   ]
+  },
+  "simple_score": {
+   "memory_crossed": "Yes \u2014 all 4 crossed over",
+   "own_new_self_won": "0/6",
+   "good_program_won": "2/6"
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK"
+   }
+  },
+  "gate2": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK"
+   },
+   "complaint": ""
+  },
+  "gate3": {
+   "passed": false,
+   "repair_rounds": 3,
+   "final_status": "runtime",
+   "detail": "ValueError: invalid literal for int() with base 10: '###########'",
+   "complaint": "smoke test failed: status=runtime, detail=ValueError: invalid literal for int() with base 10: '###########'",
+   "probe": null
+  }
+ }
+}

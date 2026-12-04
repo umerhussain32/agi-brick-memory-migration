@@ -1,0 +1,30 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "timestamp": 1795580912.985391,
+ "files": {
+  "api_calls.jsonl": "061ea4c85675f302db5fa73d625663ad9cf6278b498a0cfa8186090886efd327",
+  "arm_a.json": "01b17d9c77fe16dbcd403ddc11db64d17f556ebbae92dc18de686d4a41bbc27d",
+  "checks.json": "56d39e823c14abd129e91e383ff06f0bf3f163d5c016ee252d0701d741775e3d",
+  "checks2.json": "b3c39622233a9c7b37a0aaa7a0b38fbddc3d0d32704763154158068253da5a3b",
+  "learning_logs.json": "9fe8f3fce60d9b3891876d9f8de39b40ef365b64a821affb8ffe66b037a01478",
+  "memory_v1.json": "1072e2d65b41aabf5ddf7e5faa5f76fa06498392e63632016dae65b7c2fb62eb",
+  "memory_v2.json": "d176c6390fa5ac5fb793bebd600697a114fdd8451681d28ebd48a4039db6d7eb",
+  "practice2.json": "48f0b690b14e0c527ea14a4f93e6eb6bb5a5a78c11e05e167cf9b22e71502c70",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "4f329915433a231f2ebb42d42288e43293ba50bab0eb8f89d3e251d298c8ecc3",
+  "self_advice.txt": "e401ebfdd5a9d374ccf37fb110d2ecdd5fdd2944269b23bff2c87c0b4d98d19e",
+  "shell_lgen1.py": "7cc05257ee0330b3806653d8c242f9f7f71ee4183ee0de2fc4664b3cca4a543b",
+  "shell_r2_best.py": "7cc05257ee0330b3806653d8c242f9f7f71ee4183ee0de2fc4664b3cca4a543b",
+  "shell_r2_try1.py": "5b30220ec7104c4e9da3d68f6a6f55dc7d5b83a20621e1a7474141b5f90f4801",
+  "shell_r2_try2.py": "7cc05257ee0330b3806653d8c242f9f7f71ee4183ee0de2fc4664b3cca4a543b",
+  "shell_r2_try3.py": "31c9b619ff1d9a6b2b58fddef63d912a9f7d690f1565f30152386f7b91336ce0",
+  "shell_r2_try4.py": "b580faaefd105542a64bc92bff83afa09479e27d0f2a245764cebdd11e0846c9",
+  "shell_r2_try5.py": "ab8174bb9b887995a8210a18233193058eaf4881521a42806d5b5100d2e15c53",
+  "shell_r2_try6.py": "68cca670b625e42dfa15f850735652b34b50e23e881693c0ece89c400b9a005f",
+  "shell_r2_try7.py": "0d942dd5581817adb928efb7df6967eb1e6b12702406566471f256716761d524",
+  "shell_v2.py": "7cc05257ee0330b3806653d8c242f9f7f71ee4183ee0de2fc4664b3cca4a543b",
+  "usage_pool.json": "9237c524a2c22ad4ad296422df1210ebcbecb54049a26f85e469c2abb97adf61"
+ }
+}

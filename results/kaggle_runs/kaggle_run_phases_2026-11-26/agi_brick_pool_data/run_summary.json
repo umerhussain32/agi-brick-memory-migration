@@ -1,0 +1,103 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 2,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 9,
+ "store_facts": 10,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": {
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try1.py\", line 124, in act: position = parsed.get(\"you\") or parsed.get(\"player\") or (0, 0)"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try2.py\", line 75, in act: self.position = parsed.get(\"you\") or parsed.get(\"player\") or self.position"
+   },
+   {
+    "attempt": 3,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'list' object has no attribute 'get' | Crash location: File \"shell_try3.py\", line 75, in act: self._update_position(obs) <- File \"shell_try3.py\", line 40, in _update_position: pos = parsed.get(\"you\") or parsed.get(\"player\")"
+   },
+   {
+    "attempt": 4,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -70,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try6.py\", line 38, in act: pos = parsed.get(\"player\")"
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    95,
+    88
+   ]
+  },
+  "B": {
+   "wins": 0,
+   "scores": [
+    -75,
+    -60,
+    -75
+   ]
+  },
+  "C": {
+   "wins": 1,
+   "scores": [
+    -70,
+    71,
+    -75
+   ]
+  },
+  "D": {
+   "wins": 1,
+   "scores": [
+    78,
+    -55,
+    -80
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {}
+}

@@ -1,0 +1,84 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+        self.episode_history = []
+
+    def act(self, obs):
+        self.episode_history.append(obs)
+        
+        # Extract relevant memory entries
+        relevant_memory = self.retrieve_relevant_memory(obs)
+        
+        # Construct the prompt
+        prompt = self.construct_prompt(obs, relevant_memory)
+        
+        # Call the model and get the response
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+        
+        # Extract the action from the response
+        action = self.extract_action(response)
+        
+        return action
+
+    def retrieve_relevant_memory(self, obs):
+        # Retrieve all memory entries
+        entries = self.memory.get("entries", [])
+        return entries
+
+    def construct_prompt(self, obs, relevant_memory):
+        # Parse the grid and get the player's position
+        grid_rows, (x, y) = _parse_grid(obs)
+        
+        # Format the grid for display
+        grid_str = "\n".join(grid_rows)
+        
+        # Format the inventory
+        inventory_str = ", ".join(obs["inventory"])
+        
+        # Format the episode history
+        history_str = "\n".join([json.dumps(step) for step in self.episode_history])
+        
+        # Format the memory entries
+        memory_str = "\n".join([f"{entry['statement']} (Evidence: {entry['evidence_quote']})" for entry in relevant_memory])
+        
+        # Construct the full prompt
+        prompt = (
+            f"Current Grid:\n{grid_str}\n\n"
+            f"Player Position: ({x}, {y})\n\n"
+            f"Inventory: {inventory_str}\n\n"
+            f"Episode History:\n{history_str}\n\n"
+            f"Memory Entries:\n{memory_str}\n\n"
+            "You are an AI agent trying to navigate through a grid-based game. "
+            "Your goal is to reach the exit. Use the memory entries to understand the rules and make informed decisions. "
+            "Choose one of the following actions: up, down, left, right, wait.\n\n"
+            "Action:"
+        )
+        
+        return prompt
+
+    def extract_action(self, response):
+        # Define the possible actions
+        actions = ["up", "down", "left", "right", "wait"]
+        
+        # Try to extract the action from the response
+        for _ in range(3):
+            match = re.search(r"\b(up|down|left|right|wait)\b", response, re.IGNORECASE)
+            if match:
+                return match.group(1).lower()
+            response = input("Invalid response. Please try again: ")
+        
+        # If no valid action is found, return "wait"
+        return "wait"
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

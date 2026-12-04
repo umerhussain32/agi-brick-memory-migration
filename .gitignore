@@ -1,0 +1,8 @@
+*keys*.json
+!*.keys.json.example
+!keys.json.example
+!gemini_keys.json.example
+*.env
+__pycache__/
+*.pyc
+.venv/

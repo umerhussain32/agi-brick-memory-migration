@@ -1,0 +1,33 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "timestamp": 1795794111.5400357,
+ "files": {
+  "api_calls.jsonl": "85f57145866281961d6c91692fc4239e5d7d477b29186d67265584a4decfb89b",
+  "arm_a.json": "6195c58d1ef4ec8dba06459394bb1d98012fa38d69c029b5fdad8be54e408b1b",
+  "arms.json": "0a4953e6d842b4ba38b0f982397a14d44a5e847958eccce21eeec33495ca53ad",
+  "checks.json": "56d39e823c14abd129e91e383ff06f0bf3f163d5c016ee252d0701d741775e3d",
+  "checks2.json": "5dc4d07a02dac6e3e594928a1f8b135a689bbff914b4026a23c3e0004ca1c119",
+  "learning_logs.json": "1c9b7bcbc8658d9a736fe01e166fe295626fef2558775e04d9cc8bb43a1e55fa",
+  "memory_v1.json": "3fe9876192ff23fc9a3fc3593ff0a05ce633acd1caa24346b1ff624bbafe9913",
+  "memory_v2.json": "48fa6b3ee00298c992c608d2fdeba856d0ccbc93010188b0f9931b127b04db38",
+  "practice2.json": "7e0999756821f62a3d74d154965ed55ac0da84a0a0404b875948414719341e47",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "10e9d269c5222a8b40079d6554a6e0b63c8a9921f8c0f42d5292b235e7589715",
+  "self_advice.txt": "ba4c792df25a905ff7cb398c5da377d32a8dfdd59f349994c6e1cffd6457fbf1",
+  "shell_lgen1.py": "6027272cf379d167340c22b06b2e250f4e75a40fd22173a8253bc922c8c0a1eb",
+  "shell_lgen2.py": "bc62a39bedb59c04dbe316018be65f117497ff9b29ea8e834340a3b1d9a0eca0",
+  "shell_lgen2_try1.py": "bc62a39bedb59c04dbe316018be65f117497ff9b29ea8e834340a3b1d9a0eca0",
+  "shell_lgen3.py": "d95a86542bfc38a49f678a64f75a5c400b93b65385497cf2c2ddeeeab31d5216",
+  "shell_lgen3_try2.py": "d95a86542bfc38a49f678a64f75a5c400b93b65385497cf2c2ddeeeab31d5216",
+  "shell_r2_best.py": "6027272cf379d167340c22b06b2e250f4e75a40fd22173a8253bc922c8c0a1eb",
+  "shell_r2_try1.py": "a5334a7c19d5f0dd55c96f90450025b11e6627277becb23c5151467acd23a8b0",
+  "shell_r2_try2.py": "b2b73adde0568aba492f6b9d902ef7b85f6695004bdb5d4dea71146338e8c54c",
+  "shell_r2_try3.py": "e7a60c85d4f14735ddb4213a040148713f1b66375c6a00e8cee3ea338a2f496a",
+  "shell_r2_try4.py": "390c66752e8ab2c486bfc07b339368c116608dd9295d0d78b5bd57add400f836",
+  "shell_r2_try5.py": "6027272cf379d167340c22b06b2e250f4e75a40fd22173a8253bc922c8c0a1eb",
+  "shell_v2.py": "bc62a39bedb59c04dbe316018be65f117497ff9b29ea8e834340a3b1d9a0eca0",
+  "usage_pool.json": "5149b6c0fe9dffbf397aae62d581a282040636d869a2435c980938720529dba8"
+ }
+}

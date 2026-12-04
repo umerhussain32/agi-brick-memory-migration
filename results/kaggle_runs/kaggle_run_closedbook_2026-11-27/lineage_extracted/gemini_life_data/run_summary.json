@@ -1,0 +1,100 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    95,
+    80
+   ]
+  },
+  "B": {
+   "wins": 3,
+   "scores": [
+    45,
+    73,
+    84
+   ]
+  },
+  "C": {
+   "wins": 3,
+   "scores": [
+    49,
+    87,
+    27
+   ]
+  },
+  "D": {
+   "wins": 2,
+   "scores": [
+    61,
+    97,
+    -80
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": true,
+  "probe2_tries": 5,
+  "probe2_best_score": 71,
+  "probe2_best_source": "round 2 try 5",
+  "probe2_decision": "probe won on try 5",
+  "probe2_final": {
+   "won": true,
+   "score": 41,
+   "steps": 69,
+   "shell": "ladder generation 2"
+  },
+  "ladder_bar_v1_total": 163,
+  "ladder_best_total": 157,
+  "ladder_best_generation": 2,
+  "ladder_passed_bar": false,
+  "ladder_decision": "practice token cap reached",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -143
+   },
+   {
+    "gen": 2,
+    "total": 157
+   },
+   {
+    "gen": 3,
+    "total": -35
+   }
+  ],
+  "check_plays": []
+ }
+}

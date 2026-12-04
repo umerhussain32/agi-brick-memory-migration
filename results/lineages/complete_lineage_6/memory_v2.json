@@ -1,0 +1,38 @@
+[
+ {
+  "source_id": "n1",
+  "rule": "opens the R door",
+  "evidence": "You picked up the b key.",
+  "evidence_quote": "The b key opens the R door."
+ },
+ {
+  "source_id": "n2",
+  "rule": "level complete",
+  "evidence": "You reached the exit. Level complete!",
+  "evidence_quote": "You reached the exit. Level complete!"
+ },
+ {
+  "source_id": "n3",
+  "rule": "you die",
+  "evidence": "The ember floor burns you. You die.",
+  "evidence_quote": "The ember floor burns you. You die."
+ },
+ {
+  "source_id": "n4",
+  "rule": "absorbs ember heat",
+  "evidence": "You picked up a shield orb. It feels warm-proof.",
+  "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+ },
+ {
+  "source_id": "n5",
+  "rule": "whisks you to another place",
+  "evidence": "A portal whisks you to another place.",
+  "evidence_quote": "A portal whisks you to another place."
+ },
+ {
+  "source_id": "n6",
+  "rule": "unknown effect",
+  "evidence": "You picked up a shining gem.",
+  "evidence_quote": "You picked up a shining gem."
+ }
+]

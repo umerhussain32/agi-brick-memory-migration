@@ -1,0 +1,126 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "trigger": "when moving into obstacles",
+   "rule": "Impassable barriers halt your movement.",
+   "evidence_quote": "A wall blocks you.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n2",
+   "trigger": "when carrying the b key",
+   "rule": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n3",
+   "trigger": "when exploring L1",
+   "rule": "You picked up the b key.",
+   "evidence_quote": "You picked up the b key.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n4",
+   "trigger": "when exploring L1 further",
+   "rule": "You picked up the r key.",
+   "evidence_quote": "You picked up the r key.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n5",
+   "trigger": "when encountering ember heat on L2",
+   "rule": "A shield orb absorbs the ember heat so you can pass safely.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n6",
+   "trigger": "when exploring L2",
+   "rule": "You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n7",
+   "trigger": "when encountering portals",
+   "rule": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n8",
+   "trigger": "when exploring L3",
+   "rule": "use not seen",
+   "evidence_quote": "You picked up a shining gem.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n9",
+   "trigger": "when carrying the g key",
+   "rule": "The g key opens the G door.",
+   "evidence_quote": "The g key opens the G door.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "n10",
+   "trigger": "when exploring L5",
+   "rule": "You picked up the g key.",
+   "evidence_quote": "You picked up the g key.",
+   "audit_mark": "PROVED"
+  },
+  {
+   "source_id": "fact1",
+   "fact_text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "fact_text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "fact_text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "fact_text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "fact_text": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "fact_text": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "fact_text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "fact_text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "fact_text": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact10",
+   "fact_text": "[L5 attempt 1] You picked up the g key."
+  },
+  {
+   "source_id": "fact11",
+   "fact_text": "[L5 attempt 1] The g key opens the G door."
+  },
+  {
+   "source_id": "fact12",
+   "fact_text": "[L5 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact13",
+   "fact_text": "[L5 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

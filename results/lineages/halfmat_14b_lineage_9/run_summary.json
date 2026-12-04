@@ -1,0 +1,230 @@
+{
+ "lineage": 9,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    77
+   ],
+   [
+    "L2",
+    1,
+    true,
+    false,
+    77
+   ],
+   [
+    "L3",
+    1,
+    false,
+    false,
+    -80
+   ],
+   [
+    "L3",
+    2,
+    true,
+    false,
+    75
+   ]
+  ],
+  "memory_store": {
+   "facts": 11,
+   "death_tiles": {}
+  },
+  "learning_prompts_captured": 6,
+  "memory_notes": 12,
+  "arm_A": [
+   [
+    "L1",
+    false,
+    false,
+    -70
+   ],
+   [
+    "L2",
+    true,
+    false,
+    93
+   ],
+   [
+    "L3",
+    true,
+    false,
+    86
+   ]
+  ],
+  "memory_v2_entries": 23,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 2,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK",
+    "store_facts_carried": "11/11"
+   },
+   "complaint": ""
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": "",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": [
+    {
+     "attempt": 1,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 3,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 4,
+     "won": false,
+     "score": -80,
+     "note": ""
+    }
+   ]
+  },
+  "smoke": {
+   "ran": true,
+   "first_action": "right",
+   "valid": true,
+   "model_calls": 1
+  },
+  "ablation": {
+   "ran": true,
+   "won": false,
+   "score": -40,
+   "valid_lineage": true,
+   "guard_timeouts": 0
+  }
+ },
+ "self_advice": "Dear Future Self,\n\nRemember, playing felt like navigating through a maze, where every step mattered. The information that mattered most was where I was, what I had collected, and where I needed to go. I lost track of time and the number of steps, often getting sidetracked by new discoveries or obstacles.\n\nYour new shell must help you keep track of these crucial details without overwhelming you. Focus on simplifying the interface to show your location, inventory, and objectives clearly. Also, consider adding a feature to review past steps or visualize the map to avoid getting lost. Lastly, ensure the shell adapts to your learning pace, offering hints or challenges as needed without being too restrictive.\n\nStay adaptive and keep improving!\n\nBest,\nYour Past Self",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": true,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   2,
+   109
+  ],
+  "B_wins_score": [
+   0,
+   -235
+  ],
+  "C_wins_score": [
+   0,
+   -235
+  ],
+  "D_wins_score": [
+   1,
+   -57
+  ]
+ },
+ "protocol": "half-maturing v6: V2-with-mind, shell-only redesign, weights frozen; v6 adds rule 13 (show every memory entry WHOLE - statement AND evidence quote, never the summary line alone), rule 14 (no made-up numbers: every claim in the prompt about the current episode must be counted from its own episode record), and rule 15 (thinking is REQUIRED: the prompt must ask for a few short thinking lines and take the action from the FINAL line of the reply, never the first action word; the one-word order is dead) - the runtime smoke now behaviour-tests rules 13 and 15 - on top of v5 (learned window + rule 12) + v4 (rule 11) + v3 (life record, self-advice, practice body) + v2 (rules 9-10); plumbing: explicit even split across both T4s + sliced/chunked prefill for prompts over 1500 tokens (the resume-5 plumbing that ran lineage 8 to a complete exam with zero OOM) + cache freed + practice-log squeeze - results NOT comparable to v1/v2/v3/v4/v5 lives"
+}

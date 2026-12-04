@@ -1,0 +1,268 @@
+{
+ "lineage": 6,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    53
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L2",
+    2,
+    true,
+    false,
+    93
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    55
+   ]
+  ],
+  "memory_store": {
+   "facts": 10,
+   "death_tiles": {
+    "L2": 1
+   }
+  },
+  "memory_notes": 6,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    64
+   ],
+   [
+    "L2",
+    true,
+    false,
+    94
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "rewrite": {
+   "reply_chars": 4637,
+   "code_chars": 4624,
+   "has_create_agent": true,
+   "ruleset_present": false,
+   "syntax": "OK"
+  },
+  "converter": {
+   "converted_total": 6,
+   "converted_kept": 6
+  },
+  "migration_gate": {
+   "conversion_ok": true,
+   "preserved": 6,
+   "notes": 6,
+   "kept_flag": 6
+  },
+  "migration_verdict": "Yes \u2014 all 6 crossed over",
+  "visual_arms": {
+   "B (self V2 + migrated)": [
+    [
+     "L1",
+     false,
+     -120
+    ],
+    [
+     "L2",
+     false,
+     -120
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -120
+    ],
+    [
+     "L5",
+     false,
+     -120
+    ],
+    [
+     "L6",
+     false,
+     -120
+    ]
+   ],
+   "C (self V2 + empty)": [
+    [
+     "L1",
+     false,
+     -120
+    ],
+    [
+     "L2",
+     false,
+     -120
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -120
+    ],
+    [
+     "L5",
+     false,
+     -120
+    ],
+    [
+     "L6",
+     false,
+     -120
+    ]
+   ],
+   "D (human V2 + migrated)": [
+    [
+     "L1",
+     false,
+     -115
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -115
+    ]
+   ],
+   "D-control (human + notes intact)": [
+    [
+     "L1",
+     true,
+     98
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -110
+    ]
+   ]
+  },
+  "simple_score": {
+   "memory_crossed": "Yes \u2014 all 6 crossed over",
+   "own_new_self_won": "0/6",
+   "good_program_won": "1/6"
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 1,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK"
+   }
+  },
+  "gate2": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK"
+   },
+   "complaint": ""
+  },
+  "gate3": {
+   "passed": false,
+   "repair_rounds": 3,
+   "final_status": "ok",
+   "detail": {
+    "ok": true,
+    "won": false,
+    "invalid": 0
+   },
+   "complaint": "your agent barely moved: in 120 steps it visited only 1 distinct cells (its most repeated action was 'wait', 100% of steps). Standing still or pacing a tiny loop is NOT playing \u2014 a 'safe fallback' of waiting is a failure. Write an agent that explores the grid, moves toward keys, doors and the exit, and only waits when there is truly nothing else to do.",
+   "probe": {
+    "won": false,
+    "died": false,
+    "steps": 120,
+    "distinct_positions": 1,
+    "pickups": 0,
+    "top_action": "wait",
+    "top_share": 1.0
+   },
+   "best_rank": [
+    2,
+    1,
+    0
+   ]
+  }
+ },
+ "protocol": "complete-2: reflex memory module + guided rewrite + Gate 3 competence probe + best-so-far repairs"
+}

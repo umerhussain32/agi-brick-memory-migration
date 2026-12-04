@@ -1,0 +1,30 @@
+{
+ "migration": "PASS",
+ "probe": {
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_try2.py\", line 16, in act: pos = grid_info.get(\"agent_pos\", (0, 0))"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": true,
+    "score": 89,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ }
+}

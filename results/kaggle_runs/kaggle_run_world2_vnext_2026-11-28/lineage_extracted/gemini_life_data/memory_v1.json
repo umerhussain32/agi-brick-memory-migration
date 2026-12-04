@@ -1,0 +1,177 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when moving normally around the grid",
+   "rule": "Basic movement allows you to walk freely across open tiles.",
+   "evidence_quote": "You move.",
+   "mark": "PROVED",
+   "proof": "You move.",
+   "against": "",
+   "falsifier": "Trying to move to an open tile results in an error or blocked action instead of 'You move.'",
+   "claim_if": "If you move normally around the grid, then basic movement allows you to walk freely across open tiles."
+  },
+  {
+   "id": "n2",
+   "trigger": "when encountering locked doors",
+   "rule": "Keys can be collected and used to open matching doors.",
+   "evidence_quote": "You picked up the b key.",
+   "mark": "PROVED",
+   "proof": "You picked up the b key.",
+   "against": "",
+   "falsifier": "Collecting a key does not allow you to open a matching door.",
+   "claim_if": "If you encounter locked doors, then keys can be collected and used to open matching doors."
+  },
+  {
+   "id": "n3",
+   "trigger": "when approaching a locked door with the correct key",
+   "rule": "Holding the corresponding key allows you to pass through doors.",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "PROVED",
+   "proof": "The b key opens the R door.",
+   "against": "",
+   "falsifier": "Holding the correct key still prevents you from passing through the door.",
+   "claim_if": "If you approach a locked door with the correct key, then holding the corresponding key allows you to pass through doors."
+  },
+  {
+   "id": "n4",
+   "trigger": "when reaching the level goal",
+   "rule": "Reaching the designated tile completes the level successfully.",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "PROVED",
+   "proof": "You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "Stepping on the exit tile fails to complete the level.",
+   "claim_if": "If you reach the level goal, then reaching the designated tile completes the level successfully."
+  },
+  {
+   "id": "n5",
+   "trigger": "when exploring dangerous warm or hot areas",
+   "rule": "Picking up a shield orb protects you from ember heat.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "mark": "PROVED",
+   "proof": "You picked up a shield orb. It feels warm-proof.",
+   "against": "",
+   "falsifier": "Picking up the shield orb still leaves you vulnerable to taking damage from heat.",
+   "claim_if": "If you explore dangerous warm or hot areas, then picking up a shield orb protects you from ember heat."
+  },
+  {
+   "id": "n6",
+   "trigger": "when walking through heated ember zones",
+   "rule": "The shield orb absorbs the dangerous heat and keeps you safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "PROVED",
+   "proof": "Your shield orb absorbs the ember heat. You are safe.",
+   "against": "",
+   "falsifier": "Walking into an ember zone with the shield orb causes you to take damage or fail.",
+   "claim_if": "If you walk through heated ember zones, then the shield orb absorbs the dangerous heat and keeps you safe."
+  },
+  {
+   "id": "n7",
+   "trigger": "when stepping onto mystical tiles",
+   "rule": "Stepping on a portal instantly teleports you to another location.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "Stepping onto a portal tile does nothing and keeps you in the same location.",
+   "claim_if": "If you step onto mystical tiles, then stepping on a portal instantly teleports you to another location."
+  },
+  {
+   "id": "n8",
+   "trigger": "when finding valuable collectibles",
+   "rule": "You can pick up shining gems during your exploration.",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "You picked up a shining gem.",
+   "against": "",
+   "falsifier": "Finding a shining gem makes it impossible to collect.",
+   "claim_if": "If you find valuable collectibles, then you can pick up shining gems during your exploration."
+  },
+  {
+   "id": "n9",
+   "trigger": "when encountering specific color-coded keys",
+   "rule": "Different keys like the g key can be picked up to unlock matching doors.",
+   "evidence_quote": "You picked up the g key.",
+   "mark": "PROVED",
+   "proof": "You picked up the g key.",
+   "against": "",
+   "falsifier": "The g key cannot be picked up when encountered.",
+   "claim_if": "If you encounter specific color-coded keys, then different keys like the g key can be picked up to unlock matching doors."
+  },
+  {
+   "id": "n10",
+   "trigger": "when opening specific color-coded doors",
+   "rule": "The g key opens the G door when you walk into it.",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "The g key opens the G door.",
+   "against": "",
+   "falsifier": "Walking into the G door with the g key fails to open it.",
+   "claim_if": "If you open specific color-coded doors, then the g key opens the G door when you walk into it."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The g key opens the G door.",
+   "[L5 attempt 1] You picked up a shining gem.",
+   "[L5 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 30,
+   "L3": 23,
+   "L5": 28
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 86
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 55
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 82
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 83
+   }
+  ]
+ },
+ "audit": {
+  "marked": 10,
+  "proved": 10,
+  "guessed": 0,
+  "unmarked": 0,
+  "contradictions_noted": 0
+ }
+}

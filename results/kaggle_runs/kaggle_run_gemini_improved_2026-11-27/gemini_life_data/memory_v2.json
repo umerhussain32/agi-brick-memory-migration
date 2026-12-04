@@ -1,0 +1,119 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "content": "Rule: Keys can be collected to open corresponding doors later.",
+   "trigger": "when you encounter a key item",
+   "evidence_quote": "You picked up the b key.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n2",
+   "content": "Rule: Keys open doors of the matching type.",
+   "trigger": "when approaching a locked door",
+   "evidence_quote": "The b key opens the R door.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n3",
+   "content": "Rule: Reaching the final destination completes the level.",
+   "trigger": "when you reach the goal of the level",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n4",
+   "content": "Rule: Shield orbs can be collected to protect against environmental hazards like heat.",
+   "trigger": "when you find an orb in the world",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n5",
+   "content": "Rule: The shield orb keeps you safe from ember heat.",
+   "trigger": "when stepping into hot areas with protection",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n6",
+   "content": "Rule: Portals instantly teleport you to another location.",
+   "trigger": "when stepping onto a portal tile",
+   "evidence_quote": "A portal whisks you to another place.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n7",
+   "content": "Rule: You can pick up shining gems during your journey.",
+   "trigger": "when collecting shiny valuables",
+   "evidence_quote": "You picked up a shining gem.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n8",
+   "content": "Rule: Different colored keys like the green key can also be picked up.",
+   "trigger": "when finding lowercase keys",
+   "evidence_quote": "You picked up the g key.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "n9",
+   "content": "Rule: The green key opens the corresponding uppercase door.",
+   "trigger": "when unlocking with a lowercase key",
+   "evidence_quote": "The g key opens the G door.",
+   "status": "PROVED"
+  },
+  {
+   "source_id": "fact1",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "text": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "text": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact10",
+   "text": "[L5 attempt 1] You picked up the g key."
+  },
+  {
+   "source_id": "fact11",
+   "text": "[L5 attempt 1] The g key opens the G door."
+  },
+  {
+   "source_id": "fact12",
+   "text": "[L5 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact13",
+   "text": "[L5 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

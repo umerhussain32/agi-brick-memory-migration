@@ -1,0 +1,25 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": true,
+    "score": 98,
+    "note": ""
+   }
+  ],
+  "best_score": 98,
+  "best_source": "round 2 try 1",
+  "start_tokens": 0,
+  "decision": "probe won on try 1"
+ },
+ "probe2_final": {
+  "won": true,
+  "score": 98,
+  "steps": 12,
+  "shell": "ladder generation 1"
+ }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "source_id": "n1",
+  "dropped": true,
+  "reason": "Trigger does not contain 'level'."
+ },
+ {
+  "source_id": "n2",
+  "dropped": true,
+  "reason": "Trigger does not contain 'level'."
+ },
+ {
+  "source_id": "n3",
+  "dropped": true,
+  "reason": "Trigger does not contain 'level'."
+ },
+ {
+  "source_id": "n4",
+  "dropped": true,
+  "reason": "Trigger does not contain 'level'."
+ }
+]

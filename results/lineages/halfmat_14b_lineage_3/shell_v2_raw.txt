@@ -1,0 +1,69 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        visible_tiles = self.get_visible_tiles(grid_rows, x, y)
+        inventory = obs["inventory"]
+        
+        prompt = self.construct_prompt(visible_tiles, inventory)
+        response = self.get_model_response(prompt)
+        action = self.parse_action(response)
+        
+        return action
+
+    def get_visible_tiles(self, grid_rows, x, y):
+        visible_tiles = []
+        for dx in range(-1, 2):
+            for dy in range(-1, 2):
+                nx, ny = x + dx, y + dy
+                if 0 <= nx < len(grid_rows[0]) and 0 <= ny < len(grid_rows):
+                    visible_tiles.append((nx, ny, grid_rows[ny][nx]))
+        return visible_tiles
+
+    def construct_prompt(self, visible_tiles, inventory):
+        prompt = "You are in a grid-based environment. Here is your current view:\n\n"
+        for tile in visible_tiles:
+            prompt += f"Tile ({tile[0]}, {tile[1]}): {tile[2]}\n"
+        
+        prompt += "\nYour inventory contains:\n"
+        for item in inventory:
+            prompt += f"- {item}\n"
+        
+        prompt += "\nRelevant memory entries:\n"
+        for entry in self.memory["entries"]:
+            prompt += f"Statement: {entry['statement']}\n"
+            prompt += f"Evidence Quote: {entry['evidence_quote']}\n\n"
+        
+        prompt += "What is your next action?"
+        return prompt
+
+    def get_model_response(self, prompt):
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+        return response
+
+    def parse_action(self, response):
+        actions = ["up", "down", "left", "right", "wait"]
+        attempts = 0
+        while attempts < 3:
+            match = re.search(r"\b(up|down|left|right|wait)\b", response, re.IGNORECASE)
+            if match:
+                return match.group(1).lower()
+            response = self.model_fn("Please provide a valid action: up, down, left, right, or wait.", max_new_tokens=8, temperature=0.1)
+            self.model_calls += 1
+            attempts += 1
+        return "wait"
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

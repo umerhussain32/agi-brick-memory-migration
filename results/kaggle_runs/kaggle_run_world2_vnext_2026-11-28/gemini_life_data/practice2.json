@@ -1,0 +1,194 @@
+{
+ "bar": {
+  "total": 194,
+  "levels": [
+   {
+    "level": "Q1",
+    "won": true,
+    "died": false,
+    "score": 80,
+    "steps": 25,
+    "pickups": 1,
+    "crash": null,
+    "loops": 2
+   },
+   {
+    "level": "Q2",
+    "won": true,
+    "died": false,
+    "score": 95,
+    "steps": 10,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   },
+   {
+    "level": "Q3",
+    "won": true,
+    "died": false,
+    "score": 73,
+    "steps": 27,
+    "pickups": 0,
+    "crash": null,
+    "loops": 5
+   },
+   {
+    "level": "Q4",
+    "won": false,
+    "died": true,
+    "score": -54,
+    "steps": 9,
+    "pickups": 1,
+    "crash": null,
+    "loops": 0
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "gen": 1,
+   "total": -145,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 34
+    },
+    {
+     "level": "Q2",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 18
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 26
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 29
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "total": -20,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": true,
+     "died": false,
+     "score": 95,
+     "steps": 10,
+     "pickups": 1,
+     "crash": null,
+     "loops": 1
+    },
+    {
+     "level": "Q2",
+     "won": false,
+     "died": false,
+     "score": -35,
+     "steps": 40,
+     "pickups": 1,
+     "crash": null,
+     "loops": 17
+    },
+    {
+     "level": "Q3",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 25
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 30
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "total": 222,
+   "levels": [
+    {
+     "level": "Q1",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 12,
+     "pickups": 1,
+     "crash": null,
+     "loops": 2
+    },
+    {
+     "level": "Q2",
+     "won": true,
+     "died": false,
+     "score": 76,
+     "steps": 29,
+     "pickups": 1,
+     "crash": null,
+     "loops": 11
+    },
+    {
+     "level": "Q3",
+     "won": true,
+     "died": false,
+     "score": 93,
+     "steps": 7,
+     "pickups": 0,
+     "crash": null,
+     "loops": 0
+    },
+    {
+     "level": "Q4",
+     "won": false,
+     "died": false,
+     "score": -40,
+     "steps": 40,
+     "pickups": 0,
+     "crash": null,
+     "loops": 31
+    }
+   ]
+  }
+ ],
+ "tries": 2,
+ "best_gen": 3,
+ "best_total": 222,
+ "done": true,
+ "decision": "the mind chose EXAM",
+ "start_tokens": 279000,
+ "passed_bar": true
+}

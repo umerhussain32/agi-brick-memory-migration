@@ -1,0 +1,98 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -40
+ },
+ "arms": {
+  "B": {
+   "wins": 2,
+   "scores": [
+    82,
+    97,
+    -40
+   ]
+  },
+  "C": {
+   "wins": 0,
+   "scores": [
+    -30,
+    -35,
+    -40
+   ]
+  },
+  "D": {
+   "wins": 2,
+   "scores": [
+    94,
+    97,
+    -40
+   ]
+  },
+  "E": {
+   "wins": 2,
+   "scores": [
+    88,
+    83,
+    -40
+   ]
+  }
+ },
+ "B_beats_C": true,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": true,
+  "probe2_tries": 6,
+  "probe2_best_score": 89,
+  "probe2_best_source": "round 2 try 6",
+  "probe2_decision": "probe won on try 6 (cross-mechanic gate passed)",
+  "probe2_final": null,
+  "ladder_bar_v1_total": null,
+  "ladder_best_total": null,
+  "ladder_best_generation": null,
+  "ladder_passed_bar": null,
+  "ladder_decision": null,
+  "ladder_generations": [],
+  "check_plays": [
+   {
+    "B": 2,
+    "C": 1,
+    "D": 0
+   },
+   {
+    "B": 2,
+    "C": 1,
+    "D": 2
+   }
+  ]
+ }
+}

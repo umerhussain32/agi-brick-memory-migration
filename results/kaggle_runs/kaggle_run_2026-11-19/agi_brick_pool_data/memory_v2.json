@@ -1,0 +1,124 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "type": "note",
+   "trigger": "when you have the b key and stand in front of the R door",
+   "rule": "the b key can be used to open the R door",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "source_id": "n2",
+   "type": "note",
+   "trigger": "when you step onto an ember floor without protection",
+   "rule": "ember floors burn you and cause death",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n3",
+   "type": "note",
+   "trigger": "when you pick up a shield orb before entering ember heat",
+   "rule": "the shield orb protects you from ember heat",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n4",
+   "type": "note",
+   "trigger": "when you step on a portal tile",
+   "rule": "portals instantly transport you to another location",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "source_id": "n5",
+   "type": "note",
+   "trigger": "when you move onto a tile containing a key",
+   "rule": "you automatically pick up the key on that tile",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "source_id": "n6",
+   "type": "note",
+   "trigger": "when you move onto a tile containing a shield orb",
+   "rule": "you automatically pick up the shield orb, gaining warm‑proof protection",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n7",
+   "type": "note",
+   "trigger": "when you move onto a tile containing a shining gem",
+   "rule": "you automatically collect the gem",
+   "evidence_quote": "You picked up a shining gem."
+  },
+  {
+   "source_id": "n8",
+   "type": "note",
+   "trigger": "when you reach the exit tile",
+   "rule": "the level ends successfully",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "n9",
+   "type": "note",
+   "trigger": "any time you issue a movement command that is allowed",
+   "rule": "the default response is that you move",
+   "evidence_quote": "You move."
+  },
+  {
+   "source_id": "n10",
+   "type": "note",
+   "trigger": "when you issue a wait command on a safe tile",
+   "rule": "waiting does not change position but still counts as a move",
+   "evidence_quote": "You move."
+  },
+  {
+   "source_id": "fact1",
+   "type": "fact",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "type": "fact",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "type": "fact",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "type": "fact",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "type": "fact",
+   "text": "[L2 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "fact6",
+   "type": "fact",
+   "text": "[L2 attempt 2] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact7",
+   "type": "fact",
+   "text": "[L2 attempt 2] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact8",
+   "type": "fact",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact9",
+   "type": "fact",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact10",
+   "type": "fact",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

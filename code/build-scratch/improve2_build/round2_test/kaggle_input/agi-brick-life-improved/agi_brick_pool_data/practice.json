@@ -1,0 +1,146 @@
+{
+ "bar": {
+  "total": 140,
+  "levels": [
+   {
+    "level": "L4",
+    "won": true,
+    "died": false,
+    "score": 96,
+    "steps": 19,
+    "pickups": 3,
+    "crash": null,
+    "loops": 2
+   },
+   {
+    "level": "L6",
+    "won": true,
+    "died": false,
+    "score": 41,
+    "steps": 79,
+    "pickups": 4,
+    "crash": null,
+    "loops": 35
+   },
+   {
+    "level": "P1",
+    "won": true,
+    "died": false,
+    "score": 78,
+    "steps": 37,
+    "pickups": 3,
+    "crash": null,
+    "loops": 12
+   },
+   {
+    "level": "P2",
+    "won": false,
+    "died": false,
+    "score": -75,
+    "steps": 80,
+    "pickups": 1,
+    "crash": null,
+    "loops": 59
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "gen": 1,
+   "total": -189,
+   "levels": [
+    {
+     "level": "L4",
+     "won": true,
+     "died": false,
+     "score": 43,
+     "steps": 72,
+     "pickups": 3,
+     "crash": null,
+     "loops": 48
+    },
+    {
+     "level": "L6",
+     "won": false,
+     "died": true,
+     "score": -84,
+     "steps": 44,
+     "pickups": 2,
+     "crash": null,
+     "loops": 35
+    },
+    {
+     "level": "P1",
+     "won": false,
+     "died": true,
+     "score": -60,
+     "steps": 15,
+     "pickups": 1,
+     "crash": null,
+     "loops": 6
+    },
+    {
+     "level": "P2",
+     "won": false,
+     "died": true,
+     "score": -88,
+     "steps": 43,
+     "pickups": 1,
+     "crash": null,
+     "loops": 26
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "total": -245,
+   "levels": [
+    {
+     "level": "L4",
+     "won": false,
+     "died": true,
+     "score": -55,
+     "steps": 5,
+     "pickups": 0,
+     "crash": null,
+     "loops": 2
+    },
+    {
+     "level": "L6",
+     "won": false,
+     "died": true,
+     "score": -56,
+     "steps": 16,
+     "pickups": 2,
+     "crash": null,
+     "loops": 7
+    },
+    {
+     "level": "P1",
+     "won": false,
+     "died": true,
+     "score": -62,
+     "steps": 17,
+     "pickups": 1,
+     "crash": null,
+     "loops": 10
+    },
+    {
+     "level": "P2",
+     "won": false,
+     "died": true,
+     "score": -72,
+     "steps": 22,
+     "pickups": 0,
+     "crash": null,
+     "loops": 12
+    }
+   ]
+  }
+ ],
+ "tries": 1,
+ "best_gen": 1,
+ "best_total": -189,
+ "done": false,
+ "decision": ""
+}

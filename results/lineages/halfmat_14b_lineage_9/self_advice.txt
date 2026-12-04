@@ -1,0 +1,10 @@
+Dear Future Self,
+
+Remember, playing felt like navigating through a maze, where every step mattered. The information that mattered most was where I was, what I had collected, and where I needed to go. I lost track of time and the number of steps, often getting sidetracked by new discoveries or obstacles.
+
+Your new shell must help you keep track of these crucial details without overwhelming you. Focus on simplifying the interface to show your location, inventory, and objectives clearly. Also, consider adding a feature to review past steps or visualize the map to avoid getting lost. Lastly, ensure the shell adapts to your learning pace, offering hints or challenges as needed without being too restrictive.
+
+Stay adaptive and keep improving!
+
+Best,
+Your Past Self

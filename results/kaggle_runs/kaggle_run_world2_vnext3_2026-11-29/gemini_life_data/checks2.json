@@ -1,0 +1,64 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 456, in shell_smoke: a1 = agent.act(obs) <- File \"shell_r2_try2.py\", line 16, in act: my_pos = parsed.get(\"player\", (0, 0))"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": true,
+    "score": 83,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": true,
+      "score": 79,
+      "crash": ""
+     },
+     "Q2": {
+      "won": true,
+      "score": 95,
+      "crash": ""
+     },
+     "Q3": {
+      "won": true,
+      "score": 92,
+      "crash": ""
+     },
+     "Q4": {
+      "won": false,
+      "score": -35,
+      "crash": ""
+     }
+    }
+   }
+  ],
+  "best_score": 83,
+  "best_source": "round 2 try 4",
+  "start_tokens": 304000,
+  "decision": "probe won on try 4 (cross-mechanic gate passed)"
+ },
+ "probe2_final": {
+  "won": true,
+  "score": 97,
+  "steps": 13,
+  "shell": "ladder generation 1"
+ }
+}

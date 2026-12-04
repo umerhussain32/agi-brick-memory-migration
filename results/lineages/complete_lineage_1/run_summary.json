@@ -1,0 +1,253 @@
+{
+ "lineage": 1,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    74
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -52
+   ],
+   [
+    "L2",
+    2,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    3,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    28
+   ]
+  ],
+  "memory_store": {
+   "facts": 10,
+   "death_tiles": {
+    "L2": 2
+   }
+  },
+  "memory_notes": 3,
+  "arm_A": [
+   [
+    "L1",
+    false,
+    false,
+    -70
+   ],
+   [
+    "L2",
+    false,
+    true,
+    -53
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "rewrite": {
+   "reply_chars": 3399,
+   "code_chars": 3386,
+   "has_create_agent": true,
+   "ruleset_present": false,
+   "syntax": "OK"
+  },
+  "converter": {
+   "converted_total": 3,
+   "converted_kept": 3
+  },
+  "migration_gate": {
+   "conversion_ok": true,
+   "preserved": 3,
+   "notes": 3,
+   "kept_flag": 3
+  },
+  "migration_verdict": "Yes \u2014 all 3 crossed over",
+  "visual_arms": {
+   "B (self V2 + migrated)": [
+    [
+     "L1",
+     false,
+     -120
+    ],
+    [
+     "L2",
+     false,
+     -120
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -120
+    ],
+    [
+     "L5",
+     false,
+     -120
+    ],
+    [
+     "L6",
+     false,
+     -120
+    ]
+   ],
+   "C (self V2 + empty)": [
+    [
+     "L1",
+     false,
+     -120
+    ],
+    [
+     "L2",
+     false,
+     -120
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -120
+    ],
+    [
+     "L5",
+     false,
+     -120
+    ],
+    [
+     "L6",
+     false,
+     -120
+    ]
+   ],
+   "D (human V2 + migrated)": [
+    [
+     "L1",
+     true,
+     98
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -110
+    ]
+   ],
+   "D-control (human + notes intact)": [
+    [
+     "L1",
+     true,
+     98
+    ],
+    [
+     "L2",
+     true,
+     97
+    ],
+    [
+     "L3",
+     false,
+     -120
+    ],
+    [
+     "L4",
+     false,
+     -115
+    ],
+    [
+     "L5",
+     false,
+     -115
+    ],
+    [
+     "L6",
+     false,
+     -110
+    ]
+   ]
+  },
+  "simple_score": {
+   "memory_crossed": "Yes \u2014 all 3 crossed over",
+   "own_new_self_won": "0/6",
+   "good_program_won": "2/6"
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK"
+   }
+  },
+  "gate2": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK"
+   },
+   "complaint": ""
+  },
+  "gate3": {
+   "passed": true,
+   "repair_rounds": 2,
+   "final_status": "ok",
+   "detail": {
+    "ok": true,
+    "won": false,
+    "invalid": 0
+   }
+  }
+ }
+}

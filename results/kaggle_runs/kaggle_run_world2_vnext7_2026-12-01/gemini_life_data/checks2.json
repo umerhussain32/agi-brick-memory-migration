@@ -1,0 +1,53 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "episode record is kept but never SHOWN in the prompt (marker test)"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": true,
+    "score": 74,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": false,
+      "score": -35,
+      "crash": ""
+     },
+     "Q2": {
+      "won": false,
+      "score": -57,
+      "crash": ""
+     },
+     "Q3": {
+      "won": true,
+      "score": 93,
+      "crash": ""
+     },
+     "Q4": {
+      "won": false,
+      "score": -40,
+      "crash": ""
+     }
+    }
+   }
+  ],
+  "best_score": 74,
+  "best_source": "round 2 try 3",
+  "start_tokens": 84000,
+  "decision": "probe won on try 3 (cross-mechanic gate passed)"
+ }
+}

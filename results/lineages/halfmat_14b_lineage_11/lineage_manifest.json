@@ -1,0 +1,66 @@
+{
+ "project": "AGI Brick",
+ "experiment": "half-maturing lineage",
+ "lineage_id": 11,
+ "timestamp_utc": "2026-11-11T09:18:19Z",
+ "model_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+ "weights_frozen": true,
+ "artifacts": {
+  "arm_a_logs.json": {
+   "sha256": "0d7d956edb1140e4c2f0d3d7e350a038fe05a5af1c45c428a8aae7fc8c4eb0d2",
+   "bytes": 6342
+  },
+  "arms_bcd.json": {
+   "sha256": "0b5cd06a4fe63193641f659cb45a736765302e423038ae30e629ddde8db1d16f",
+   "bytes": 462
+  },
+  "learning_prompts.json": {
+   "sha256": "36b6f1a4494a7f68bc4a70ed9d0790d07cc5d0b770a78d5ce3f993c5c7c432e3",
+   "bytes": 10345
+  },
+  "memory_raw.txt": {
+   "sha256": "ab4c0e9e6dce7f591593523f69f04cd9e84bd046a644f0c0c09bbe817bfed44e",
+   "bytes": 3185
+  },
+  "memory_store.json": {
+   "sha256": "f3c7216a74e92eeabfba4357486c45e65050db0394547d1e1292766cf90ea9d3",
+   "bytes": 927
+  },
+  "memory_v1.json": {
+   "sha256": "d3c52f4267de20bf41176550e596f8a89fcd1a5776d114cabb641220b57c198c",
+   "bytes": 2741
+  },
+  "memory_v1_package.json": {
+   "sha256": "3cbcec8b0fe94096fa564452048627233c7ba5edd3c57ae0fc66af8043678d76",
+   "bytes": 3666
+  },
+  "memory_v2.json": {
+   "sha256": "bbc17d28db09d7798b6e1681df1edfa124b7554d164dc8b367c609fbee68172e",
+   "bytes": 4655
+  },
+  "memory_v2_raw.txt": {
+   "sha256": "b6531de12b94afa33760848be2652a325db87744a06b2a415a69f13ea5bb03bb",
+   "bytes": 4796
+  },
+  "pilot_logs.json": {
+   "sha256": "e4e9909b493b6409561f9545961ac634257faf076ab02ecd8b224f883ae4a586",
+   "bytes": 6581
+  },
+  "run_summary.json": {
+   "sha256": "49df8227eef8145373a4fa66b5b475a17908d2ac83c627dc0437373af84543c3",
+   "bytes": 4271
+  },
+  "self_advice.txt": {
+   "sha256": "5154f9189d43824f30e2e1174de093507ec99db1e8c7a85ebf751d6deb0efa1b",
+   "bytes": 685
+  },
+  "shell_v2.py": {
+   "sha256": "160c07341613dbc25cd87f890c1468b2b3cb56960c95c237b4589e8c15f52ca8",
+   "bytes": 4194
+  },
+  "shell_v2_raw.txt": {
+   "sha256": "02d98755bb39735fe38d5d794ab1adc68d7bd174d5b866e2aaf4e6eaa358bf58",
+   "bytes": 4207
+  }
+ }
+}

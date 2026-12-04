@@ -1,0 +1,108 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "content": "Rule for locked doors. Evidence: The b key opens the R door. Status: PROVED."
+  },
+  {
+   "source_id": "n2",
+   "content": "Rule for picking up items. Evidence: You picked up the b key. Status: PROVED."
+  },
+  {
+   "source_id": "n3",
+   "content": "Rule for reaching goal. Evidence: You reached the exit. Level complete! Status: PROVED."
+  },
+  {
+   "source_id": "n4",
+   "content": "Rule for protective gear. Evidence: You picked up a shield orb. It feels warm-proof. Status: PROVED."
+  },
+  {
+   "source_id": "n5",
+   "content": "Rule for hazards with protection. Evidence: Your shield orb absorbs the ember heat. You are safe. Status: PROVED."
+  },
+  {
+   "source_id": "n6",
+   "content": "Rule for traversal tiles. Evidence: A portal whisks you to another place. Status: PROVED."
+  },
+  {
+   "source_id": "n7",
+   "content": "Rule for collectibles. Evidence: You picked up a shining gem. Status: PROVED."
+  },
+  {
+   "source_id": "n8",
+   "content": "Rule for dangerous terrain. Evidence: The ember floor burns you. You die. Status: PROVED."
+  },
+  {
+   "source_id": "n9",
+   "content": "Rule for impassable obstacles. Evidence: A wall blocks you. Status: PROVED."
+  },
+  {
+   "source_id": "n10",
+   "content": "Rule for gated doors. Evidence: The g key opens the G door. Status: PROVED."
+  },
+  {
+   "source_id": "fact1",
+   "text": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "text": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "text": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "text": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "text": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "text": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "text": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "text": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "text": "[L3 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact10",
+   "text": "[L5 attempt 1] You picked up the g key."
+  },
+  {
+   "source_id": "fact11",
+   "text": "[L5 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "fact12",
+   "text": "[L5 attempt 2] You picked up the g key."
+  },
+  {
+   "source_id": "fact13",
+   "text": "[L5 attempt 3] You picked up the g key."
+  },
+  {
+   "source_id": "fact14",
+   "text": "[L5 attempt 3] The g key opens the G door."
+  },
+  {
+   "source_id": "fact15",
+   "text": "[L5 attempt 3] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact16",
+   "text": "[L5 attempt 3] You reached the exit. Level complete!"
+  }
+ ]
+}

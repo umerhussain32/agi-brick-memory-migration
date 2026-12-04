@@ -1,0 +1,138 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when it matters",
+   "rule": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n2",
+   "trigger": "when it matters",
+   "rule": "The g key opens the G door.",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n3",
+   "trigger": "when it matters",
+   "rule": "Your shield orb absorbs the ember heat. You are safe.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n4",
+   "trigger": "when it matters",
+   "rule": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n5",
+   "trigger": "when it matters",
+   "rule": "You picked up the b key.",
+   "evidence_quote": "You picked up the b key.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n6",
+   "trigger": "when it matters",
+   "rule": "You picked up the r key.",
+   "evidence_quote": "You picked up the r key.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n7",
+   "trigger": "when it matters",
+   "rule": "You picked up a shield orb.",
+   "evidence_quote": "You picked up a shield orb.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n8",
+   "trigger": "when it matters",
+   "rule": "You picked up a shining gem.",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  },
+  {
+   "id": "n9",
+   "trigger": "when it matters",
+   "rule": "You picked up the g key.",
+   "evidence_quote": "You picked up the g key.",
+   "mark": "PROVED",
+   "proof": "at (1, 2) did down -> You move."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The g key opens the G door.",
+   "[L5 attempt 1] You picked up a shining gem.",
+   "[L5 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 13,
+   "L2": 9,
+   "L3": 10,
+   "L5": 14
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 97
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 94
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 97
+   }
+  ]
+ },
+ "audit": {
+  "marked": 9,
+  "proved": 9,
+  "guessed": 0,
+  "unmarked": 0
+ }
+}

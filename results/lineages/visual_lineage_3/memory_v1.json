@@ -1,0 +1,38 @@
+[
+ {
+  "id": "n1",
+  "trigger": "when moving in the grid",
+  "rule": "you can only move up, down, left, or right",
+  "evidence": "moving actions like 'up', 'down', 'left', 'right'"
+ },
+ {
+  "id": "n2",
+  "trigger": "finding keys",
+  "rule": "picking up keys allows you to open doors",
+  "evidence": "picking up keys ('r' and 'b') and opening doors ('R')"
+ },
+ {
+  "id": "n3",
+  "trigger": "portal movement",
+  "rule": "a portal moves you to another location in the grid",
+  "evidence": "movement through portals"
+ },
+ {
+  "id": "n4",
+  "trigger": "wall encounters",
+  "rule": "walls block movement and cannot be moved through",
+  "evidence": "blocking actions when hitting walls"
+ },
+ {
+  "id": "n5",
+  "trigger": "gem collection",
+  "rule": "collecting gems increases your score",
+  "evidence": "picking up a shining gem"
+ },
+ {
+  "id": "n6",
+  "trigger": "death from fire",
+  "rule": "contact with an ember floor results in death",
+  "evidence": "dying due to ember floor contact"
+ }
+]

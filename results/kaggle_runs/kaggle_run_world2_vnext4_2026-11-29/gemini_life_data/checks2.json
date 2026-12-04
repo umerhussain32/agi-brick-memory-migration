@@ -1,0 +1,48 @@
+{
+ "probe2": {
+  "finished": false,
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 456, in shell_smoke: a1 = agent.act(obs) <- File \"shell_r2_try1.py\", line 17, in act: current_pos = parsed.get(\"agent\", (0, 0))"
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 3,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   }
+  ],
+  "best_score": -35,
+  "best_source": "round 2 try 4",
+  "start_tokens": 155000,
+  "decision": ""
+ }
+}

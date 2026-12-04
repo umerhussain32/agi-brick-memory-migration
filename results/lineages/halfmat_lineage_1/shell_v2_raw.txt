@@ -1,0 +1,36 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.model_calls = 0
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        visible_tiles = [grid_rows[i][j] for i in range(len(grid_rows)) for j in range(len(grid_rows[0])) if abs(i - x) + abs(j - y) <= 2]
+        inventory = [entry["statement"] for entry in self.memory["entries"] if entry["kind"] == "fact" and "picked up" in entry["statement"]]
+        
+        prompt = f"Current position: {x}, {y}\nVisible tiles: {visible_tiles}\nInventory: {inventory}\n\nRules:\n"
+        for entry in self.memory["entries"]:
+            if entry["kind"] == "rule":
+                prompt += f"{entry['statement']}: {entry['evidence_quote']}\n"
+        
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+        
+        move = response.strip().lower()
+        if move not in ["up", "down", "left", "right", "wait"]:
+            move = "wait"  # Default to wait if invalid move is returned
+        
+        return move
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```
+
+This Python module defines an `Agent` class with an `act` method that takes an observation (`obs`) as input and returns one of the actions ("up", "down", "left", "right", "wait"). The `create_agent` function initializes and returns an instance of the `Agent` class. The agent uses the provided `model_fn` to generate its next action based on the current observation and the stored memory. The memory is structured as specified, containing rules, facts, deaths, and map events. The agent retrieves relevant information from the memory and constructs a prompt to pass to the model, which then generates the action.

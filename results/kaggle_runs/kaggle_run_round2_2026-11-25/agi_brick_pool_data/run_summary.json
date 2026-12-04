@@ -1,0 +1,63 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 2,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 10,
+ "store_facts": 15,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ },
+ "arms": {
+  "A": {
+   "wins": 2,
+   "scores": [
+    98,
+    97,
+    -75
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": false,
+  "probe2_tries": 7,
+  "probe2_best_score": -75,
+  "probe2_best_source": "round 2 try 2",
+  "probe2_decision": "shell token cap reached",
+  "probe2_final": null,
+  "ladder_bar_v1_total": 136,
+  "ladder_best_total": -315,
+  "ladder_best_generation": 1,
+  "ladder_passed_bar": false,
+  "ladder_decision": "practice token cap reached",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -315
+   }
+  ],
+  "check_plays": []
+ }
+}

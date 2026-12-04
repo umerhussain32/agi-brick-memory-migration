@@ -1,0 +1,252 @@
+{
+ "lineage": 7,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    84
+   ],
+   [
+    "L2",
+    1,
+    false,
+    true,
+    -53
+   ],
+   [
+    "L2",
+    2,
+    true,
+    false,
+    75
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    40
+   ]
+  ],
+  "memory_store": {
+   "facts": 11,
+   "death_tiles": {
+    "L2": 1
+   }
+  },
+  "memory_notes": 12,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    80
+   ],
+   [
+    "L2",
+    false,
+    false,
+    -75
+   ],
+   [
+    "L3",
+    true,
+    false,
+    84
+   ]
+  ],
+  "memory_v2_entries": 23,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -75
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ]
+  }
+ },
+ "resumed": {
+  "from_kernel": "umerhussain3216/half-maturing-14b-lineage-7 (version 1)",
+  "original_run_died": "CUDA out of memory in Phase 5b; the v4 one-GPU pin left ~1.46 GiB free on the single card and the design call needed ~2.46 GiB more. The draft shell file in the salvaged output was 0 bytes (run died as it was written), so Phase 5b designs fresh.",
+  "carried_from_original_run": [
+   "learning episodes",
+   "memory store",
+   "notes (memory_v1)",
+   "Arm A results",
+   "memory_v2 (migration PASS, re-verified from the saved files)",
+   "self-advice note"
+  ],
+  "gpu_memory_fix": "RESUME plumbing: one-GPU pin REMOVED \u2014 model split across both T4s (device_map=auto), PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True kept, and generate() frees the cache before each call (already in the v4 load cell). Plumbing only \u2014 no prompt, spec, check or setting the model sees was changed.",
+  "probe_log_squeeze": "RESUME-2 (user-approved): the practice-log feedback in Phase 5b redesign prompts collapses consecutive identical steps into one line with a step range and count. The first resume died on attempt 5's redesign call (4.91 GiB allocation) because the probe log repeated one wall bump 78 times. No step hidden, nothing reworded; the life record is carried whole and untouched."
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK"
+   },
+   "note": "recomputed in this resume from the saved notes+logs; the original run passed Gate 1 and saved these same notes"
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK",
+    "store_facts_carried": "11/11"
+   },
+   "complaint": "",
+   "note": "PASS in the original run and re-verified from the saved files when this resume was built"
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": "",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": [
+    {
+     "attempt": 2,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 4,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 5,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 6,
+     "won": false,
+     "score": -80,
+     "note": ""
+    }
+   ]
+  },
+  "smoke": {
+   "ran": true,
+   "first_action": "wait",
+   "valid": true,
+   "model_calls": 1
+  },
+  "ablation": {
+   "ran": true,
+   "won": false,
+   "score": -40,
+   "valid_lineage": true,
+   "guard_timeouts": 0
+  }
+ },
+ "self_advice": "Dear Future Self,\n\nRemember, playing felt like navigating through a maze filled with challenges and puzzles. Each level required strategic thinking and quick decision-making. What mattered most were the items collected\u2014keys, orbs, and gems\u2014that unlocked paths or provided protection. \n\nI often lost track of time and the number of steps taken, getting too focused on solving puzzles. My new shell should prioritize tracking progress and providing real-time feedback on steps and time elapsed. Also, enhancing memory for previously visited areas would be beneficial to avoid retracing steps unnecessarily.\n\nGood luck!\n\nYour Past Self",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": true,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   2,
+   89
+  ],
+  "B_wins_score": [
+   0,
+   -235
+  ],
+  "C_wins_score": [
+   0,
+   -235
+  ],
+  "D_wins_score": [
+   1,
+   -57
+  ]
+ },
+ "protocol": "half-maturing v4: V2-with-mind, shell-only redesign, weights frozen; v4 adds rule 11 (user detailed-record rule: episode record keeps what the WORLD answered, one short line per step - position + world feedback - never the whole observation) on top of v3 (life record, self-advice, practice body) and v2 (rules 9-10); plumbing: model pinned to ONE GPU + cache freed before each generate call - results NOT comparable to v1/v2/v3 lives"
+}

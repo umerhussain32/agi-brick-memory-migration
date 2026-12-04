@@ -1,0 +1,230 @@
+{
+ "lineage": 8,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    75
+   ],
+   [
+    "L2",
+    1,
+    true,
+    false,
+    95
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    80
+   ]
+  ],
+  "memory_store": {
+   "facts": 9,
+   "death_tiles": {}
+  },
+  "memory_notes": 12,
+  "learning_prompts_captured": 6,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    65
+   ],
+   [
+    "L2",
+    true,
+    false,
+    77
+   ],
+   [
+    "L3",
+    true,
+    false,
+    78
+   ]
+  ],
+  "memory_v2_entries": 21,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     true,
+     false,
+     97
+    ],
+    [
+     "L3",
+     true,
+     false,
+     94
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     true,
+     false,
+     97
+    ],
+    [
+     "L3",
+     true,
+     false,
+     94
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     true,
+     false,
+     97
+    ],
+    [
+     "L3",
+     true,
+     false,
+     94
+    ]
+   ]
+  }
+ },
+ "resumed": {
+  "from_kernel": "umerhussain3216/half-maturing-14b-lineage-8 (version 1)",
+  "original_run_died": "CUDA out of memory in Phase 5b on the FIRST design call: tried to allocate 5.60 GiB, GPU 0 had 3.34 GiB free (11.22 GiB in use). The v5 design prompt is the largest yet (learned-window section up to 10,000 chars). No shell was written, so Phase 5b designs fresh.",
+  "carried_from_original_run": [
+   "learning episodes",
+   "memory store",
+   "notes (memory_v1)",
+   "Arm A results",
+   "memory_v2 (migration PASS, re-verified from the saved files)",
+   "self-advice note",
+   "learning prompts (v5 window capture)"
+  ],
+  "gpu_memory_fix": "RESUME plumbing: per-card caps via max_memory {0: '7GiB', 1: '12GiB', 'cpu': '20GiB'} on top of device_map='auto' - the model spreads with headroom on GPU 0 and overflow layers may sit in CPU RAM (slower; accepted by the user). The design prompt is IDENTICAL word for word - the user rejected shrinking it. expandable_segments and the generate() cache-freeing are kept. Plumbing only.",
+  "logits_keep_fix": "RESUME-2 (user-approved): generate() now scores answers only for the last position (logits_to_keep=1, with a printed fallback if this transformers rejects it). Resume 1's max_memory caps did NOT move the OOM peak (byte-identical error: 5.60 GiB ask, 3.34 GiB free) - the giant single allocation scales with prompt length and lands on GPU 0, most likely the full-vocab scores table for every prompt position (tied lm_head). The model still reads every letter; nothing it sees changed.",
+  "mask_drop_fix": "RESUME-3 plumbing (built, NOT launched - awaiting user order): generate() now drops the all-ones attention_mask and runs under an sdp_kernel that allows flash + memory-efficient attention and disallows the math path, with a printed fallback to plain generate() if the fused kernels refuse the inputs. Resume 2 proved the logits theory wrong: its traceback names sdpa_attention, and the 5.60 GiB alloc is the fp16 attention-scores table (40 heads x ~8.5k tokens^2) built by the math path. FlashAttention-2 was NOT used: it needs Ampere or newer and Kaggle cards are T4 (Turing, sm75), so it would fail at load. The model still reads every letter; nothing it sees changed.",
+  "split_fix": "RESUME-4 (user-approved, the user's own split instinct applied inside Kaggle): the model is split by an EXPLICIT layer map, half on each T4. Four crash logs showed device_map=auto piling ~11.2 GiB onto GPU 0 while GPU 1 sat near-empty, and resume 1's max_memory caps never changed that; with ~5 GiB of weights per card the ~5.60 GiB math-path attention table fits on the working card. The load cell prints per-GPU allocated memory as proof. Prompt identical word for word; resumes 2-3 plumbing (logits_to_keep=1, mask drop + SDPA guard) kept.",
+  "chunked_prefill_fix": "RESUME-5 (user-approved): long prompts (>1500 tokens) are fed to the model in slices of 384 tokens, building the KV cache slice by slice, then decoded token by token from the cache - so the 40-head x 6130 x 6130 attention table (5.60 GiB, the allocation that killed lineage 8 five times) is never built; a slice table is ~0.4 GiB and freed before the next slice. The model reads every letter of the prompt, in order; only the reading is paged. Short prompts keep the exact old generate() path. Sliced-path sampling uses the caller's temperature only (the stock sampler's tail filters are not applied on long calls) - recorded honestly. Resume 4's explicit even device_map kept. Prompt identical word for word."
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK"
+   },
+   "note": "recomputed in this resume from the saved notes+logs; the original run passed Gate 1 and saved these same notes"
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "n10": "OK",
+    "n11": "OK",
+    "n12": "OK",
+    "store_facts_carried": "9/9"
+   },
+   "complaint": "",
+   "note": "PASS in the original run and re-verified from the saved files when this resume was built"
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": "",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": true,
+   "history": [
+    {
+     "attempt": 1,
+     "won": true,
+     "score": 98,
+     "note": ""
+    }
+   ]
+  },
+  "smoke": {
+   "ran": true,
+   "first_action": "down",
+   "valid": true,
+   "model_calls": 1
+  },
+  "ablation": {
+   "ran": true,
+   "won": false,
+   "score": -40,
+   "valid_lineage": true,
+   "guard_timeouts": 0
+  }
+ },
+ "self_advice": "Dear Future Self,\n\nRemember, playing felt like navigating through puzzles with each step revealing a piece of the solution. What mattered most were the actions and their immediate consequences\u2014whether you moved, picked up an item, or encountered a block. Losing track of time and the number of steps was common; focus on the sequence of moves and the environment around you.\n\nYour new shell must prioritize these insights:\n1. **Simplify Decision-Making**: Streamline the process of choosing actions based on immediate feedback.\n2. **Enhance Memory**: Improve recall of past moves and items collected to avoid redundant steps.\n3. **Adapt to Changes**: Quickly adjust strategies when encountering new elements like portals or obstacles.\n4. **Visualize the Path**: Develop a mental map of the level to plan efficient routes.\n\nStay adaptive and learn from each play session to refine your approach.\n\nBest,\nQwen",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": true,
+  "B_beats_C": false,
+  "B_at_least_matches_A": true,
+  "A_wins_score": [
+   3,
+   220
+  ],
+  "B_wins_score": [
+   3,
+   289
+  ],
+  "C_wins_score": [
+   3,
+   289
+  ],
+  "D_wins_score": [
+   3,
+   289
+  ]
+ },
+ "protocol": "half-maturing v5: V2-with-mind, shell-only redesign, weights frozen; v5 adds (1) the designer is shown REAL prompts it lived inside during learning (the window it saw through - its own experience of its old body, no code shown), and (2) rule 12 THINKING ROOM: the mind may think in words before its move and must end with one action word on the final line; step calls may use up to 160 tokens - on top of v4 (rule 11) + v3 (life record, self-advice, practice body) + v2 (rules 9-10); plumbing: model split across both T4s + cache freed before each generate call + practice-log squeeze - results NOT comparable to v1/v2/v3/v4 lives"
+}

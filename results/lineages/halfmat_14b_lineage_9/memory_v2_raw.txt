@@ -1,0 +1,168 @@
+```json
+{
+  "format_notes": "This memory format organizes information into entries with a consistent structure. Each entry includes a source ID, kind, statement, evidence quote, and tags. The 'source_id' links back to the original V1 note or fact. The 'kind' categorizes the entry as a rule, fact, death, or map. The 'statement' rephrases the memory in a standardized format. The 'evidence_quote' is copied verbatim from the original source. Tags provide additional context or categorization. Future self should use this format to quickly access and understand past experiences and facts.",
+  "entries": [
+    {
+      "source_id": "n1",
+      "kind": "rule",
+      "statement": "The b key opens the R door",
+      "evidence_quote": "The b key opens the R door.",
+      "tags": ["key", "door"]
+    },
+    {
+      "source_id": "n2",
+      "kind": "rule",
+      "statement": "The r key opens the R door",
+      "evidence_quote": "The b key opens the R door.",
+      "tags": ["key", "door"]
+    },
+    {
+      "source_id": "n3",
+      "kind": "rule",
+      "statement": "The shield orb protects you from heat",
+      "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+      "tags": ["shield", "heat"]
+    },
+    {
+      "source_id": "n4",
+      "kind": "rule",
+      "statement": "Portals transport you to different locations",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["portal", "location"]
+    },
+    {
+      "source_id": "n5",
+      "kind": "rule",
+      "statement": "A shining gem can unlock the gem-shaped lock",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["gem", "lock"]
+    },
+    {
+      "source_id": "n6",
+      "kind": "rule",
+      "statement": "A shining gem can unlock the gem-shaped lock",
+      "evidence_quote": "You reached the exit.",
+      "tags": ["gem", "exit"]
+    },
+    {
+      "source_id": "n7",
+      "kind": "rule",
+      "statement": "The b key opens the R door",
+      "evidence_quote": "You picked up the b key.",
+      "tags": ["key", "door"]
+    },
+    {
+      "source_id": "n8",
+      "kind": "rule",
+      "statement": "The r key opens the R door",
+      "evidence_quote": "You picked up the r key.",
+      "tags": ["key", "door"]
+    },
+    {
+      "source_id": "n9",
+      "kind": "rule",
+      "statement": "The shield orb protects you from heat",
+      "evidence_quote": "It feels warm-proof.",
+      "tags": ["shield", "heat"]
+    },
+    {
+      "source_id": "n10",
+      "kind": "rule",
+      "statement": "Portals transport you to different locations",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["portal", "location"]
+    },
+    {
+      "source_id": "n11",
+      "kind": "rule",
+      "statement": "A shining gem can unlock the gem-shaped lock",
+      "evidence_quote": "The exit is sealed by a gem-shaped lock.",
+      "tags": ["gem", "lock"]
+    },
+    {
+      "source_id": "n12",
+      "kind": "rule",
+      "statement": "A shining gem can unlock the gem-shaped lock",
+      "evidence_quote": "You reached the exit.",
+      "tags": ["gem", "exit"]
+    },
+    {
+      "source_id": "fact-1",
+      "kind": "fact",
+      "statement": "You picked up the b key",
+      "evidence_quote": "You picked up the b key.",
+      "tags": ["key", "pickup"]
+    },
+    {
+      "source_id": "fact-2",
+      "kind": "fact",
+      "statement": "You picked up the r key",
+      "evidence_quote": "You picked up the r key.",
+      "tags": ["key", "pickup"]
+    },
+    {
+      "source_id": "fact-3",
+      "kind": "fact",
+      "statement": "The b key opens the R door",
+      "evidence_quote": "The b key opens the R door.",
+      "tags": ["key", "door"]
+    },
+    {
+      "source_id": "fact-4",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["exit", "level"]
+    },
+    {
+      "source_id": "fact-5",
+      "kind": "fact",
+      "statement": "You picked up a shield orb. It feels warm-proof.",
+      "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+      "tags": ["shield", "pickup"]
+    },
+    {
+      "source_id": "fact-6",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["exit", "level"]
+    },
+    {
+      "source_id": "fact-7",
+      "kind": "fact",
+      "statement": "A portal whisks you to another place.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["portal", "location"]
+    },
+    {
+      "source_id": "fact-8",
+      "kind": "fact",
+      "statement": "The exit is sealed by a gem-shaped lock.",
+      "evidence_quote": "The exit is sealed by a gem-shaped lock.",
+      "tags": ["gem", "lock"]
+    },
+    {
+      "source_id": "fact-9",
+      "kind": "fact",
+      "statement": "A portal whisks you to another place.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["portal", "location"]
+    },
+    {
+      "source_id": "fact-10",
+      "kind": "fact",
+      "statement": "You picked up a shining gem.",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["gem", "pickup"]
+    },
+    {
+      "source_id": "fact-11",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["exit", "level"]
+    }
+  ]
+}
+```

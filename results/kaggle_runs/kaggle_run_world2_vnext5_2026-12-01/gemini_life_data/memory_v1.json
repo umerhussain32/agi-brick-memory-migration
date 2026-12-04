@@ -1,0 +1,173 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when encountering locked doors",
+   "rule": "Keys can be collected to open matching doors.",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "PROVED",
+   "proof": "The b key opens the R door.",
+   "against": "",
+   "falsifier": "A key fails to open its matching door.",
+   "falsifier_found": "",
+   "closest_line": "The b key opens the R door.",
+   "claim_if": "If you encounter a locked door, then keys can be collected to open matching doors."
+  },
+  {
+   "id": "n2",
+   "trigger": "when facing hot hazards like ember heat",
+   "rule": "A shield orb protects you from heat.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "PROVED",
+   "proof": "Your shield orb absorbs the ember heat. You are safe.",
+   "against": "",
+   "falsifier": "A shield orb fails to protect you from ember heat.",
+   "falsifier_found": "",
+   "closest_line": "Your shield orb absorbs the ember heat. You are safe.",
+   "claim_if": "If you face hot hazards like ember heat, then a shield orb protects you from heat."
+  },
+  {
+   "id": "n3",
+   "trigger": "when stepping onto mysterious tiles",
+   "rule": "Portals instantly teleport you to another location.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "A portal fails to teleport you when stepped on.",
+   "falsifier_found": "",
+   "closest_line": "A portal whisks you to another place.",
+   "claim_if": "If you step onto mysterious tiles, then portals instantly teleport you to another location."
+  },
+  {
+   "id": "n4",
+   "trigger": "when exploring levels",
+   "rule": "You can pick up glowing gems during your journey.",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "You picked up a shining gem.",
+   "against": "",
+   "falsifier": "A shining gem cannot be picked up when encountered.",
+   "falsifier_found": "",
+   "closest_line": "You picked up a shining gem.",
+   "claim_if": "If you explore levels, then you can pick up glowing gems during your journey."
+  },
+  {
+   "id": "n5",
+   "trigger": "when picking up protective equipment",
+   "rule": "Shield orbs feel warm-proof when acquired.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "mark": "PROVED",
+   "proof": "You picked up a shield orb. It feels warm-proof.",
+   "against": "",
+   "falsifier": "A shield orb feels cold when acquired.",
+   "falsifier_found": "",
+   "closest_line": "You picked up a shield orb. It feels warm-proof.",
+   "claim_if": "If you pick up protective equipment, then shield orbs feel warm-proof when acquired."
+  },
+  {
+   "id": "n6",
+   "trigger": "when collecting specific colored keys",
+   "rule": "You can pick up the lowercase letter keys like the g key.",
+   "evidence_quote": "You picked up the g key.",
+   "mark": "PROVED",
+   "proof": "You picked up the g key.",
+   "against": "",
+   "falsifier": "A lowercase letter key cannot be picked up.",
+   "falsifier_found": "",
+   "closest_line": "You picked up the g key.",
+   "claim_if": "If you collect specific colored keys, then you can pick up the lowercase letter keys like the g key."
+  },
+  {
+   "id": "n7",
+   "trigger": "when reaching doors requiring specific keys",
+   "rule": "The g key opens corresponding uppercase or matching gates.",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "The g key opens the G door.",
+   "against": "",
+   "falsifier": "The g key fails to open the G door.",
+   "falsifier_found": "",
+   "closest_line": "The g key opens the G door.",
+   "claim_if": "If you reach doors requiring specific keys, then the g key opens corresponding uppercase or matching gates."
+  },
+  {
+   "id": "n8",
+   "trigger": "when completing your objective",
+   "rule": "Reaching the final destination completes the level successfully.",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "PROVED",
+   "proof": "You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "You reach the exit but the level fails to complete.",
+   "falsifier_found": "",
+   "closest_line": "You reached the exit. Level complete!",
+   "claim_if": "If you complete your objective, then reaching the final destination completes the level successfully."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The g key opens the G door.",
+   "[L5 attempt 1] You picked up a shining gem.",
+   "[L5 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 22,
+   "L3": 22,
+   "L5": 38
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 86
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 83
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 72
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 63
+   }
+  ]
+ },
+ "audit": {
+  "marked": 8,
+  "proved": 8,
+  "guessed": 0,
+  "unmarked": 0,
+  "contradictions_noted": 0,
+  "falsifiers_found": 0,
+  "closest_shown": 8
+ }
+}

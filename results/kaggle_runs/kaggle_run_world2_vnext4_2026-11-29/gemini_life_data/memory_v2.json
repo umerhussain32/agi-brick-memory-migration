@@ -1,0 +1,72 @@
+{
+ "entries": [
+  {
+   "source_id": "n1",
+   "content": "Rule: Picking up the b key allows me to interact with objects. Evidence: You picked up the b key. Mark: GUESSED"
+  },
+  {
+   "source_id": "n2",
+   "content": "Rule: Picking up the r key is possible in the world. Evidence: You picked up the r key. Mark: GUESSED"
+  },
+  {
+   "source_id": "n3",
+   "content": "Rule: The b key can open the R door. Evidence: The b key opens the R door. Mark: GUESSED"
+  },
+  {
+   "source_id": "n4",
+   "content": "Rule: Reaching the exit completes the level successfully. Evidence: You reached the exit. Level complete! Mark: GUESSED"
+  },
+  {
+   "source_id": "n5",
+   "content": "Rule: Picking up a shield orb makes me feel warm-proof. Evidence: You picked up a shield orb. It feels warm-proof. Mark: GUESSED"
+  },
+  {
+   "source_id": "n6",
+   "content": "Rule: The shield orb absorbs the ember heat and keeps me safe. Evidence: Your shield orb absorbs the ember heat. You are safe. Mark: GUESSED"
+  },
+  {
+   "source_id": "n7",
+   "content": "Rule: A portal whisks me to another place. Evidence: A portal whisks you to another place. Mark: GUESSED"
+  },
+  {
+   "source_id": "n8",
+   "content": "Rule: I can pick up a shining gem during my journey. Evidence: You picked up a shining gem. Mark: GUESSED"
+  },
+  {
+   "source_id": "fact1",
+   "content": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "fact2",
+   "content": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "fact3",
+   "content": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "fact4",
+   "content": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact5",
+   "content": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "fact6",
+   "content": "[L2 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "fact7",
+   "content": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "fact8",
+   "content": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "fact9",
+   "content": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

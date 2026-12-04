@@ -1,0 +1,77 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "smoke",
+    "note": "visited count did not change after real movement (made-up number)"
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 7,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 8,
+    "stage": "smoke",
+    "note": "create_agent is missing"
+   },
+   {
+    "attempt": 9,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   }
+  ],
+  "best_score": -30,
+  "best_source": "round 2 try 1",
+  "start_tokens": 269830,
+  "decision": "shell token cap reached"
+ },
+ "probe2_final": {
+  "won": false,
+  "score": -30,
+  "steps": 40,
+  "shell": "ladder generation 1"
+ }
+}

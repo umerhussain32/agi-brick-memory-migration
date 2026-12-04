@@ -1,0 +1,76 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": true,
+    "score": 89,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": true,
+      "score": 93,
+      "crash": ""
+     },
+     "Q2": {
+      "won": true,
+      "score": 97,
+      "crash": ""
+     },
+     "Q3": {
+      "won": true,
+      "score": 93,
+      "crash": ""
+     },
+     "Q4": {
+      "won": false,
+      "score": -40,
+      "crash": ""
+     }
+    }
+   }
+  ],
+  "best_score": 89,
+  "best_source": "round 2 try 6",
+  "start_tokens": 115000,
+  "decision": "probe won on try 6 (cross-mechanic gate passed)"
+ }
+}

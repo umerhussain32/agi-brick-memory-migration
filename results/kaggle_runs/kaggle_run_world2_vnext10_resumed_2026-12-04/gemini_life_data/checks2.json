@@ -1,0 +1,101 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: NameError: name 'json' is not defined | Crash location: File \"shell_r2_try2.py\", line 2, in <module>: json_mod = json"
+   },
+   {
+    "attempt": 3,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 7,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 8,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 9,
+    "stage": "probe",
+    "won": false,
+    "score": -35,
+    "note": ""
+   },
+   {
+    "attempt": 10,
+    "stage": "probe",
+    "won": true,
+    "score": 90,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": false,
+      "score": -35,
+      "crash": "",
+      "max_still": 9
+     }
+    }
+   },
+   {
+    "attempt": 11,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   }
+  ],
+  "best_score": 90,
+  "best_source": "round 2 try 10",
+  "start_tokens": 688000,
+  "decision": "shell token cap reached"
+ },
+ "probe2_final": {
+  "won": false,
+  "score": -30,
+  "steps": 40,
+  "shell": "ladder generation 2"
+ }
+}

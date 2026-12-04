@@ -1,0 +1,50 @@
+[
+ {
+  "id": "n1",
+  "trigger": "When moving through the grid",
+  "rule": "You can only move in four directions: up, down, left, right.",
+  "evidence": "The player moved in all four directions."
+ },
+ {
+  "id": "n2",
+  "trigger": "Picking up items",
+  "rule": "Certain keys can be picked up and used later.",
+  "evidence": "The player picked up 'b' and 'r' keys."
+ },
+ {
+  "id": "n3",
+  "trigger": "Opening doors",
+  "rule": "Keys can open specific doors.",
+  "evidence": "The 'b' key opened the 'R' door."
+ },
+ {
+  "id": "n4",
+  "trigger": "Encountering walls",
+  "rule": "Walls block movement in any direction.",
+  "evidence": "The player encountered multiple walls while moving."
+ },
+ {
+  "id": "n5",
+  "trigger": "Exiting the level",
+  "rule": "Reach the designated exit to win the level.",
+  "evidence": "The player reached the exit in some levels."
+ },
+ {
+  "id": "n6",
+  "trigger": "Losing a life",
+  "rule": "Death occurs when encountering certain hazards.",
+  "evidence": "The player died due to an ember floor in Level L2."
+ },
+ {
+  "id": "n7",
+  "trigger": "Portals",
+  "rule": "Portals transport the player to another location.",
+  "evidence": "The player was transported to another place after moving right."
+ },
+ {
+  "id": "n8",
+  "trigger": "Collecting gems",
+  "rule": "Gems can be collected for points.",
+  "evidence": "The player collected a shining gem in Level L3."
+ }
+]

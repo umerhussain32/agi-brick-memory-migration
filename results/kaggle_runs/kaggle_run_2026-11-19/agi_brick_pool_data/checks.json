@@ -1,0 +1,51 @@
+{
+ "migration": "PASS",
+ "probe": {
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"shell_try2.py\", line 118, in act: self._update_state(obs) <- File \"shell_try2.py\", line 43, in _update_state: self.position = parsed.get(\"player\") or self.position"
+   },
+   {
+    "attempt": 3,
+    "stage": "smoke",
+    "note": "episode record is kept but never SHOWN in the prompt (marker test)"
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -70,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "probe",
+    "won": false,
+    "score": -70,
+    "note": ""
+   }
+  ]
+ },
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -80
+ }
+}

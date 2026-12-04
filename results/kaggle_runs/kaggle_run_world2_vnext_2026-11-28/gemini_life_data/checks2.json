@@ -1,0 +1,42 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "banned reference to the world or its hidden rules"
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "smoke",
+    "note": "visited count did not change after real movement (made-up number)"
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": true,
+    "score": 81,
+    "note": ""
+   }
+  ],
+  "best_score": 81,
+  "best_source": "round 2 try 4",
+  "start_tokens": 210000,
+  "decision": "probe won on try 4"
+ },
+ "probe2_final": {
+  "won": true,
+  "score": 94,
+  "steps": 16,
+  "shell": "ladder generation 3"
+ }
+}

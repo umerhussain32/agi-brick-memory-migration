@@ -1,0 +1,95 @@
+{
+ "format_notes": "This format organizes memories into entries with a unique source ID, kind, statement, evidence quote, and tags. Each entry corresponds to either a rule from a V1 note, a store fact, a death event, or a map event. The future self should use this format to efficiently recall and manage their memories.",
+ "entries": [
+  {
+   "source_id": "n1",
+   "kind": "rule",
+   "statement": "opens the R door",
+   "evidence_quote": "right -> The b key opens the R door."
+  },
+  {
+   "source_id": "n2",
+   "kind": "rule",
+   "statement": "burns you and causes death",
+   "evidence_quote": "down -> The ember floor burns you. You die."
+  },
+  {
+   "source_id": "n3",
+   "kind": "rule",
+   "statement": "provides warmth protection",
+   "evidence_quote": "up -> You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "n4",
+   "kind": "rule",
+   "statement": "absorbs the ember heat and prevents damage",
+   "evidence_quote": "down -> Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "source_id": "n5",
+   "kind": "rule",
+   "statement": "whisks you to another place",
+   "evidence_quote": "right -> A portal whisks you to another place."
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up the b key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the b key."
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up the r key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the r key."
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "The b key opens the R door.",
+   "evidence_quote": "[L1 attempt 1] The b key opens the R door."
+  },
+  {
+   "source_id": "L1 attempt 1",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "[L1 attempt 1] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "L2 attempt 1",
+   "kind": "fact",
+   "statement": "The ember floor burns you. You die.",
+   "evidence_quote": "[L2 attempt 1] The ember floor burns you. You die."
+  },
+  {
+   "source_id": "L2 attempt 2",
+   "kind": "fact",
+   "statement": "You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "[L2 attempt 2] You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "source_id": "L2 attempt 2",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "[L2 attempt 2] You reached the exit. Level complete!"
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "fact",
+   "statement": "A portal whisks you to another place.",
+   "evidence_quote": "[L3 attempt 1] A portal whisks you to another place."
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "fact",
+   "statement": "You picked up a shining gem.",
+   "evidence_quote": "[L3 attempt 1] You picked up a shining gem."
+  },
+  {
+   "source_id": "L3 attempt 1",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "[L3 attempt 1] You reached the exit. Level complete!"
+  }
+ ]
+}

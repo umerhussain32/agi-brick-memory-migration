@@ -1,0 +1,50 @@
+[
+ {
+  "source_id": "n1",
+  "trigger": "when moving down",
+  "rule": "moves the character downwards",
+  "evidence": "moving down in multiple levels"
+ },
+ {
+  "source_id": "n2",
+  "trigger": "when moving up",
+  "rule": "moves the character upwards",
+  "evidence": "moving up in multiple levels"
+ },
+ {
+  "source_id": "n3",
+  "trigger": "when moving right",
+  "rule": "moves the character to the right",
+  "evidence": "moving right in multiple levels"
+ },
+ {
+  "source_id": "n4",
+  "trigger": "when moving left",
+  "rule": "moves the character to the left",
+  "evidence": "moving left in multiple levels"
+ },
+ {
+  "source_id": "n5",
+  "trigger": "picking up the 'r' key",
+  "rule": "opens the 'R' door",
+  "evidence": "using 'r' key to open 'R' door in Level L1"
+ },
+ {
+  "source_id": "n6",
+  "trigger": "walking on an 'ember' floor",
+  "rule": "causes death",
+  "evidence": "dying in Level L2 due to ember floor"
+ },
+ {
+  "source_id": "n7",
+  "trigger": "walking through a 'portal'",
+  "rule": "whisks the character to another location",
+  "evidence": "being whisked away by a portal in Level L3"
+ },
+ {
+  "source_id": "n8",
+  "trigger": "picking up a 'shining gem'",
+  "rule": "increases score",
+  "evidence": "observed increase in score after picking up gems in Level L3"
+ }
+]

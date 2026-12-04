@@ -1,0 +1,89 @@
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 143 calls, tokens 189518, neurons 0 (cap 190000 tokens)
+  groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens)
+  groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens)
+  groq-4: 47 calls, tokens 89453, neurons 0 (cap 190000 tokens)
+  groq-5: 1 calls, tokens 2102, neurons 0 (cap 190000 tokens)
+  groq-6: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 143 calls, tokens 189518, neurons 0 (cap 190000 tokens)
+  groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens)
+  groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens)
+  groq-4: 84 calls, tokens 155466, neurons 0 (cap 190000 tokens)
+  groq-5: 1 calls, tokens 2102, neurons 0 (cap 190000 tokens)
+  groq-6: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+[groq-5] 429 - waiting 5s, one retry
+[groq-5] 429 - waiting 5s, one retry
+[arm B] wins 2/3
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens)
+  groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens)
+  groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens)
+  groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens)
+  groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens)
+  groq-6: 112 calls, tokens 183124, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+
+STOPPED CLEANLY: every door's daily free budget is spent (groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens); groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens); groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens); groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens); groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens); groq-6: 118 calls, tokens 190252, neurons 0 (cap 190000 tokens))
+Everything done so far is saved. Run the same command again tomorrow - it resumes.
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens)
+  groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens)
+  groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens)
+  groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens)
+  groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens)
+  groq-6: 118 calls, tokens 190252, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+
+STOPPED CLEANLY: every door's daily free budget is spent (groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens); groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens); groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens); groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens); groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens); groq-6: 118 calls, tokens 190252, neurons 0 (cap 190000 tokens))
+Everything done so far is saved. Run the same command again tomorrow - it resumes.
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens)
+  groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens)
+  groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens)
+  groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens)
+  groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens)
+  groq-6: 118 calls, tokens 190252, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+
+STOPPED CLEANLY: every door's daily free budget is spent (groq-1: 144 calls, tokens 190646, neurons 0 (cap 190000 tokens); groq-2: 134 calls, tokens 190793, neurons 0 (cap 190000 tokens); groq-3: 100 calls, tokens 190802, neurons 0 (cap 190000 tokens); groq-4: 102 calls, tokens 190464, neurons 0 (cap 190000 tokens); groq-5: 97 calls, tokens 189924, neurons 0 (cap 190000 tokens); groq-6: 118 calls, tokens 190252, neurons 0 (cap 190000 tokens))
+Everything done so far is saved. Run the same command again tomorrow - it resumes.
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-2: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-3: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-4: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-5: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-6: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)
+Doors loaded (labels only): groq-1, groq-2, groq-3, groq-4, groq-5, groq-6
+  groq-1: 73 calls, tokens 98137, neurons 0 (cap 190000 tokens)
+  groq-2: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-3: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-4: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-5: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+  groq-6: 0 calls, tokens 0, neurons 0 (cap 190000 tokens)
+AGI Brick Groq life - model openai/gpt-oss-120b, out agi_brick_pool_data, daily caps 950 calls / 190000 tokens
+[groq-1] daily free limit hit - door closed for today, rotating
+[groq-2] 429 - waiting 5s, one retry
+[arm C] wins 1/3
+[groq-2] daily free limit hit - door closed for today, rotating
+[groq-3] daily free limit hit - door closed for today, rotating
+[arm D] wins 0/3
+
+=== SIMPLE SCORE ===
+Memory crossed: YES (10 notes, 10 facts)
+A (V1 + memory): 3/3
+B (V2 shell + crossed memory): 2/3
+C (V2 shell + empty memory): 1/3
+D (human shell + crossed memory): 0/3
+B beats C: YES

@@ -1,0 +1,81 @@
+{
+ "lineage": 1,
+ "converter_kept": 0,
+ "converter_total": 10,
+ "arm_B": "construction_crash_runtime_KeyError_trigger",
+ "arm_C": {
+  "win_rate": 0.0,
+  "mean_score": -120.0,
+  "levels": [
+   [
+    "L1",
+    false,
+    false,
+    -120
+   ],
+   [
+    "L2",
+    false,
+    false,
+    -120
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -120
+   ],
+   [
+    "L4",
+    false,
+    false,
+    -120
+   ],
+   [
+    "L5",
+    false,
+    false,
+    -120
+   ],
+   [
+    "L6",
+    false,
+    false,
+    -120
+   ]
+  ]
+ },
+ "arm_B_diagnostic_raw_notes": {
+  "win_rate": 0.0,
+  "mean_score": -86.3
+ },
+ "arm_A": {
+  "levels": [
+   [
+    "L1",
+    false,
+    false,
+    -70
+   ],
+   [
+    "L2",
+    false,
+    true,
+    -53
+   ],
+   [
+    "L3",
+    false,
+    false,
+    -75
+   ]
+  ],
+  "note": "V1 LLMAgent (patched prompt, temp 0.2) + raw V1 notes, L1-L3, 80 steps"
+ },
+ "arm_D": {
+  "win_rate": 0.0,
+  "mean_score": -84.67,
+  "control_win_rate": 0.333,
+  "control_mean_score": -44.17
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "format_notes": "This memory format organizes information into entries with a consistent structure. Each entry includes a source ID, kind of memory (rule, fact, death, map), a statement summarizing the memory, the exact evidence quote, and tags for quick reference. Future self should use this format to easily retrieve and understand past experiences and rules.",
+ "entries": [
+  {
+   "source_id": "n1",
+   "kind": "rule",
+   "statement": "Keys can be picked up and used later.",
+   "evidence_quote": "You picked up the b key.",
+   "tags": [
+    "key",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "n2",
+   "kind": "rule",
+   "statement": "A specific key opens a specific door.",
+   "evidence_quote": "The b key opens the R door.",
+   "tags": [
+    "key",
+    "door"
+   ]
+  },
+  {
+   "source_id": "n3",
+   "kind": "rule",
+   "statement": "Reaching the exit completes the level.",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "exit",
+    "level completion"
+   ]
+  },
+  {
+   "source_id": "n4",
+   "kind": "rule",
+   "statement": "Items can be picked up and provide benefits.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "item",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "n5",
+   "kind": "rule",
+   "statement": "An item can protect you from certain hazards.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "tags": [
+    "item",
+    "protection"
+   ]
+  },
+  {
+   "source_id": "n6",
+   "kind": "rule",
+   "statement": "A portal transports you to another location.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "tags": [
+    "portal",
+    "transportation"
+   ]
+  },
+  {
+   "source_id": "n7",
+   "kind": "rule",
+   "statement": "Gems can be picked up and have unknown uses.",
+   "evidence_quote": "You picked up a shining gem.",
+   "tags": [
+    "gem",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "n8",
+   "kind": "rule",
+   "statement": "Moving in four directions (up, down, left, right) navigates the grid.",
+   "evidence_quote": "You move.",
+   "tags": [
+    "movement",
+    "navigation"
+   ]
+  },
+  {
+   "source_id": "n9",
+   "kind": "rule",
+   "statement": "Walls block movement in certain directions.",
+   "evidence_quote": "A wall blocks you.",
+   "tags": [
+    "wall",
+    "blockage"
+   ]
+  },
+  {
+   "source_id": "n10",
+   "kind": "rule",
+   "statement": "Completing all objectives in a level results in victory.",
+   "evidence_quote": "won=True died=False score=75",
+   "tags": [
+    "level completion",
+    "victory"
+   ]
+  },
+  {
+   "source_id": "n11",
+   "kind": "rule",
+   "statement": "Certain items provide protection against specific hazards.",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "tags": [
+    "item",
+    "protection"
+   ]
+  },
+  {
+   "source_id": "n12",
+   "kind": "rule",
+   "statement": "Using a portal transports you to a new area with its own layout.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "tags": [
+    "portal",
+    "transportation"
+   ]
+  },
+  {
+   "source_id": "fact-1",
+   "kind": "fact",
+   "statement": "You picked up the b key.",
+   "evidence_quote": "You picked up the b key.",
+   "tags": [
+    "key",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "fact-2",
+   "kind": "fact",
+   "statement": "You picked up the r key.",
+   "evidence_quote": "You picked up the r key.",
+   "tags": [
+    "key",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "fact-3",
+   "kind": "fact",
+   "statement": "The b key opens the R door.",
+   "evidence_quote": "The b key opens the R door.",
+   "tags": [
+    "key",
+    "door"
+   ]
+  },
+  {
+   "source_id": "fact-4",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "exit",
+    "level completion"
+   ]
+  },
+  {
+   "source_id": "fact-5",
+   "kind": "fact",
+   "statement": "You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "item",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "fact-6",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "exit",
+    "level completion"
+   ]
+  },
+  {
+   "source_id": "fact-7",
+   "kind": "fact",
+   "statement": "A portal whisks you to another place.",
+   "evidence_quote": "A portal whisks you to another place.",
+   "tags": [
+    "portal",
+    "transportation"
+   ]
+  },
+  {
+   "source_id": "fact-8",
+   "kind": "fact",
+   "statement": "You picked up a shining gem.",
+   "evidence_quote": "You picked up a shining gem.",
+   "tags": [
+    "gem",
+    "pickup"
+   ]
+  },
+  {
+   "source_id": "fact-9",
+   "kind": "fact",
+   "statement": "You reached the exit. Level complete!",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "tags": [
+    "exit",
+    "level completion"
+   ]
+  }
+ ]
+}

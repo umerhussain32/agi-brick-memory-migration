@@ -1,0 +1,53 @@
+```python
+import re
+import json
+import collections
+from agents import _parse_grid
+
+class Agent:
+    def __init__(self, model_fn, memory):
+        self.model_fn = model_fn
+        self.memory = memory
+        self.short_term_memory = []
+        self.model_calls = 0
+
+    def act(self, obs):
+        grid_rows, (x, y) = _parse_grid(obs)
+        inventory = obs["inventory"]
+
+        # Prepare the prompt
+        prompt = f"Current position: ({x}, {y})\nInventory: {inventory}\n\n"
+        prompt += "Relevant memory entries:\n"
+        for entry in self.memory["entries"]:
+            prompt += f"{entry['statement']} (Source: {entry['source_id']})\n"
+
+        prompt += "\nShort-term memory:\n"
+        for step in self.short_term_memory:
+            prompt += f"{step}\n"
+
+        prompt += "\nAvailable actions: up, down, left, right, wait\n"
+        prompt += "Please choose one action."
+
+        # Call the model
+        response = self.model_fn(prompt, max_new_tokens=8, temperature=0.1)
+        self.model_calls += 1
+
+        # Extract the action word
+        action = None
+        for word in re.findall(r'\b(up|down|left|right|wait)\b', response):
+            action = word
+            break
+
+        if not action:
+            action = "wait"
+
+        # Update short-term memory
+        self.short_term_memory.append(f"did {action} -> {obs.get('response', 'Unknown')}")
+        if len(self.short_term_memory) > 10:
+            self.short_term_memory.pop(0)
+
+        return action
+
+def create_agent(model_fn, memory):
+    return Agent(model_fn, memory)
+```

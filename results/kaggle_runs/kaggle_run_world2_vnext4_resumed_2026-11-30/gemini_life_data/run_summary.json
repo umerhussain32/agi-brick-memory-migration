@@ -1,0 +1,123 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 8,
+ "store_facts": 9,
+ "memory_crossed": true,
+ "migration": "PASS (saved)",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -40
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    97,
+    78
+   ]
+  },
+  "B": {
+   "wins": 1,
+   "scores": [
+    -30,
+    85,
+    -40
+   ]
+  },
+  "C": {
+   "wins": 2,
+   "scores": [
+    82,
+    -55,
+    75
+   ]
+  },
+  "D": {
+   "wins": 0,
+   "scores": [
+    -35,
+    -54,
+    -40
+   ]
+  },
+  "E": {
+   "wins": 1,
+   "scores": [
+    71,
+    -35,
+    -40
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": false,
+  "probe2_tries": 10,
+  "probe2_best_score": -30,
+  "probe2_best_source": "round 2 try 9",
+  "probe2_decision": "shell token cap reached",
+  "probe2_final": {
+   "won": false,
+   "score": -35,
+   "steps": 40,
+   "shell": "ladder generation 3"
+  },
+  "ladder_bar_v1_total": 193,
+  "ladder_best_total": 97,
+  "ladder_best_generation": 3,
+  "ladder_passed_bar": false,
+  "ladder_decision": "practice token cap reached",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -150
+   },
+   {
+    "gen": 2,
+    "total": -12
+   },
+   {
+    "gen": 3,
+    "total": 97
+   },
+   {
+    "gen": 4,
+    "total": -195
+   }
+  ],
+  "check_plays": [
+   {
+    "B": 2,
+    "C": 1,
+    "D": 1
+   }
+  ]
+ }
+}

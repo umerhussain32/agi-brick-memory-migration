@@ -1,0 +1,55 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": false,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"shell_r2_try1.py\", line 121, in act: pos = self._current_position(obs) <- File \"shell_r2_try1.py\", line 40, in _current_position: return parsed.get(\"player\", (None, None))"
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   },
+   {
+    "attempt": 3,
+    "stage": "smoke",
+    "note": "runtime smoke: AttributeError: 'tuple' object has no attribute 'get' | Crash location: File \"agi_brick_groq.py\", line 439, in shell_smoke: a1 = agent.act(obs) <- File \"shell_r2_try3.py\", line 82, in act: player = parsed.get(\"player\")                 # (row, col) 1‑based"
+   },
+   {
+    "attempt": 4,
+    "stage": "probe",
+    "won": false,
+    "score": -80,
+    "note": ""
+   },
+   {
+    "attempt": 5,
+    "stage": "probe",
+    "won": false,
+    "score": -80,
+    "note": ""
+   },
+   {
+    "attempt": 6,
+    "stage": "smoke",
+    "note": "visited count did not change after real movement (made-up number)"
+   },
+   {
+    "attempt": 7,
+    "stage": "probe",
+    "won": false,
+    "score": -75,
+    "note": ""
+   }
+  ],
+  "best_score": -75,
+  "best_source": "round 2 try 2",
+  "start_tokens": 317528,
+  "decision": "shell token cap reached"
+ }
+}

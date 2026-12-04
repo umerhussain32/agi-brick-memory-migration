@@ -1,0 +1,62 @@
+[
+ {
+  "id": "n1",
+  "trigger": "moving down",
+  "rule": "moves the character downward",
+  "evidence": "down -> You move."
+ },
+ {
+  "id": "n2",
+  "trigger": "moving right",
+  "rule": "moves the character to the right",
+  "evidence": "right -> You move."
+ },
+ {
+  "id": "n3",
+  "trigger": "moving up",
+  "rule": "moves the character upward",
+  "evidence": "up -> You move."
+ },
+ {
+  "id": "n4",
+  "trigger": "picking up an item",
+  "rule": "item is collected and disappears from the map",
+  "evidence": "up -> You picked up the r key.\nup -> You picked up the b key.\nup -> You picked up a shining gem."
+ },
+ {
+  "id": "n5",
+  "trigger": "reaching the exit",
+  "rule": "game ends successfully",
+  "evidence": "right -> You reached the exit. Level complete!"
+ },
+ {
+  "id": "n6",
+  "trigger": "hitting a wall",
+  "rule": "character stops moving",
+  "evidence": "up -> A wall blocks you.\ndown -> A wall blocks you."
+ },
+ {
+  "id": "n7",
+  "trigger": "walking on an ember floor",
+  "rule": "player dies",
+  "evidence": "down -> The ember floor burns you. You die."
+ },
+ {
+  "id": "n8",
+  "trigger": "using the 'r' key",
+  "rule": "opens the R door",
+  "evidence": "right -> The b key opens the R door."
+ },
+ {
+  "id": "n9",
+  "trigger": "using the 'b' key",
+  "rule": "opens the B door",
+  "evidence": "right -> The b key opens the R door."
+ },
+ {
+  "id": "n10",
+  "trigger": "using the portal",
+  "rule": "teleports the player to another location",
+  "evidence": "right -> A portal whisks you to another place."
+ }
+]

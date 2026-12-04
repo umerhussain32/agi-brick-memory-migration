@@ -1,0 +1,167 @@
+{
+ "format_notes": "stub format: one entry per note and per fact, evidence verbatim",
+ "entries": [
+  {
+   "source_id": "n1",
+   "kind": "rule",
+   "statement": "[L1 attempt 1] You picked up the b key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the b key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n2",
+   "kind": "rule",
+   "statement": "[L1 attempt 1] You picked up the r key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the r key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n3",
+   "kind": "rule",
+   "statement": "[L1 attempt 1] The b key opens the R door.",
+   "evidence_quote": "[L1 attempt 1] The b key opens the R door.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n4",
+   "kind": "rule",
+   "statement": "[L1 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L1 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n5",
+   "kind": "rule",
+   "statement": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n6",
+   "kind": "rule",
+   "statement": "[L2 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L2 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n7",
+   "kind": "rule",
+   "statement": "[L3 attempt 1] A portal whisks you to another place.",
+   "evidence_quote": "[L3 attempt 1] A portal whisks you to another place.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n8",
+   "kind": "rule",
+   "statement": "[L3 attempt 1] You picked up a shining gem.",
+   "evidence_quote": "[L3 attempt 1] You picked up a shining gem.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "n9",
+   "kind": "rule",
+   "statement": "[L3 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L3 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-1",
+   "kind": "fact",
+   "statement": "[L1 attempt 1] You picked up the b key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the b key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-2",
+   "kind": "fact",
+   "statement": "[L1 attempt 1] You picked up the r key.",
+   "evidence_quote": "[L1 attempt 1] You picked up the r key.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-3",
+   "kind": "fact",
+   "statement": "[L1 attempt 1] The b key opens the R door.",
+   "evidence_quote": "[L1 attempt 1] The b key opens the R door.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-4",
+   "kind": "fact",
+   "statement": "[L1 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L1 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-5",
+   "kind": "fact",
+   "statement": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "evidence_quote": "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-6",
+   "kind": "fact",
+   "statement": "[L2 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L2 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-7",
+   "kind": "fact",
+   "statement": "[L3 attempt 1] A portal whisks you to another place.",
+   "evidence_quote": "[L3 attempt 1] A portal whisks you to another place.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-8",
+   "kind": "fact",
+   "statement": "[L3 attempt 1] You picked up a shining gem.",
+   "evidence_quote": "[L3 attempt 1] You picked up a shining gem.",
+   "tags": [
+    "short"
+   ]
+  },
+  {
+   "source_id": "fact-9",
+   "kind": "fact",
+   "statement": "[L3 attempt 1] You reached the exit. Level complete!",
+   "evidence_quote": "[L3 attempt 1] You reached the exit. Level complete!",
+   "tags": [
+    "short"
+   ]
+  }
+ ]
+}

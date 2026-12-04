@@ -1,0 +1,234 @@
+{
+ "lineage": 6,
+ "phases": {
+  "learning": [
+   [
+    "L1",
+    1,
+    true,
+    false,
+    98
+   ],
+   [
+    "L2",
+    1,
+    true,
+    false,
+    97
+   ],
+   [
+    "L3",
+    1,
+    true,
+    false,
+    94
+   ]
+  ],
+  "memory_store": {
+   "facts": 9,
+   "death_tiles": {}
+  },
+  "memory_notes": 9,
+  "arm_A": [
+   [
+    "L1",
+    true,
+    false,
+    98
+   ],
+   [
+    "L2",
+    true,
+    false,
+    97
+   ],
+   [
+    "L3",
+    true,
+    false,
+    94
+   ]
+  ],
+  "memory_v2_entries": 18,
+  "arms_BCD": {
+   "B (self shell + migrated)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "C (self shell + empty)": [
+    [
+     "L1",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L2",
+     false,
+     false,
+     -80
+    ],
+    [
+     "L3",
+     false,
+     false,
+     -80
+    ]
+   ],
+   "D (human shell + migrated)": [
+    [
+     "L1",
+     true,
+     false,
+     98
+    ],
+    [
+     "L2",
+     true,
+     false,
+     97
+    ],
+    [
+     "L3",
+     true,
+     false,
+     94
+    ]
+   ]
+  }
+ },
+ "gates": {
+  "gate1": {
+   "passed": true,
+   "repair_rounds": 0,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK"
+   }
+  }
+ },
+ "checks": {
+  "migration": {
+   "passed": true,
+   "report": {
+    "n1": "OK",
+    "n2": "OK",
+    "n3": "OK",
+    "n4": "OK",
+    "n5": "OK",
+    "n6": "OK",
+    "n7": "OK",
+    "n8": "OK",
+    "n9": "OK",
+    "store_facts_carried": "9/9"
+   },
+   "complaint": ""
+  },
+  "shell_static": {
+   "passed": true,
+   "complaint": "",
+   "factory_appended": false
+  },
+  "shell_probe": {
+   "passed": false,
+   "history": [
+    {
+     "attempt": 1,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 2,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 3,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 4,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 5,
+     "won": false,
+     "score": -80,
+     "note": ""
+    },
+    {
+     "attempt": 6,
+     "won": false,
+     "score": -80,
+     "note": ""
+    }
+   ]
+  },
+  "smoke": {
+   "ran": true,
+   "first_action": "wait",
+   "valid": true,
+   "model_calls": 1
+  },
+  "ablation": {
+   "ran": true,
+   "won": false,
+   "score": -40,
+   "valid_lineage": true,
+   "guard_timeouts": 0
+  }
+ },
+ "self_advice": "wait",
+ "simple_score": {
+  "memory_crossed_and_checked": true,
+  "ablation_valid": true,
+  "B_beats_C": false,
+  "B_at_least_matches_A": false,
+  "A_wins_score": [
+   3,
+   289
+  ],
+  "B_wins_score": [
+   0,
+   -240
+  ],
+  "C_wins_score": [
+   0,
+   -240
+  ],
+  "D_wins_score": [
+   3,
+   289
+  ]
+ },
+ "protocol": "half-maturing v3: V2-with-mind, shell-only redesign, weights frozen; v3 adds (1) designer reads its own learning record before designing, (2) self-advice note written after learning and given to the designer, (3) practice body \u2014 a failed probe attempt returns the model's own probe play log for the redesign; on top of v2 (answer-format plumbing rule 9, model-designed episode memory rule 10) \u2014 results NOT comparable to v1/v2 lives"
+}

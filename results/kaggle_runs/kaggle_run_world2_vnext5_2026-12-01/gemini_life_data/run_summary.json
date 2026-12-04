@@ -1,0 +1,117 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "learning": [
+  {
+   "level": "L1",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L2",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L3",
+   "attempts": 1,
+   "won": true
+  },
+  {
+   "level": "L5",
+   "attempts": 1,
+   "won": true
+  }
+ ],
+ "notes": 8,
+ "store_facts": 13,
+ "memory_crossed": true,
+ "migration": "PASS",
+ "probe": null,
+ "ablation": {
+  "ran": true,
+  "valid": true,
+  "score": -40
+ },
+ "arms": {
+  "A": {
+   "wins": 3,
+   "scores": [
+    98,
+    95,
+    66
+   ]
+  },
+  "B": {
+   "wins": 2,
+   "scores": [
+    75,
+    86,
+    -40
+   ]
+  },
+  "C": {
+   "wins": 2,
+   "scores": [
+    70,
+    87,
+    -40
+   ]
+  },
+  "D": {
+   "wins": 1,
+   "scores": [
+    -35,
+    93,
+    -40
+   ]
+  },
+  "E": {
+   "wins": 2,
+   "scores": [
+    -30,
+    86,
+    69
+   ]
+  }
+ },
+ "B_beats_C": false,
+ "usage": {},
+ "improvement_round2": {
+  "probe2_passed": true,
+  "probe2_tries": 2,
+  "probe2_best_score": 81,
+  "probe2_best_source": "round 2 try 2",
+  "probe2_decision": "probe won on try 2 (cross-mechanic gate passed)",
+  "probe2_final": {
+   "won": true,
+   "score": 77,
+   "steps": 33,
+   "shell": "ladder generation 4"
+  },
+  "ladder_bar_v1_total": 93,
+  "ladder_best_total": 58,
+  "ladder_best_generation": 4,
+  "ladder_passed_bar": false,
+  "ladder_decision": "practice token cap reached",
+  "ladder_generations": [
+   {
+    "gen": 1,
+    "total": -31
+   },
+   {
+    "gen": 2,
+    "total": -35
+   },
+   {
+    "gen": 3,
+    "total": -145
+   },
+   {
+    "gen": 4,
+    "total": 58
+   }
+  ],
+  "check_plays": []
+ }
+}

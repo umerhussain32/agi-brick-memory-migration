@@ -1,0 +1,221 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when encountering a locked door and needing to open it",
+   "rule": "Keys open corresponding doors (e.g. lowercase b opens R door)",
+   "evidence_quote": "The b key opens the R door.",
+   "mark": "PROVED",
+   "proof": "The b key opens the R door.",
+   "against": "",
+   "falsifier": "Using a key on a corresponding door fails to open it.",
+   "falsifier_found": "",
+   "claim_if": "If you encounter a locked door, then keys open corresponding doors."
+  },
+  {
+   "id": "n2",
+   "trigger": "when picking up an item in the world",
+   "rule": "Items like keys can be collected",
+   "evidence_quote": "You picked up the b key.",
+   "mark": "PROVED",
+   "proof": "You picked up the b key.",
+   "against": "",
+   "falsifier": "Touching a collectible item fails to add it to your inventory or give pickup text.",
+   "falsifier_found": "",
+   "claim_if": "If you touch an item in the world, then items like keys can be collected."
+  },
+  {
+   "id": "n3",
+   "trigger": "when reaching the goal at the end of a level",
+   "rule": "Reaching the exit completes the level",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "PROVED",
+   "proof": "You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "Reaching the exit tile fails to complete the level.",
+   "falsifier_found": "",
+   "claim_if": "If you reach the final destination, then reaching the exit completes the level."
+  },
+  {
+   "id": "n4",
+   "trigger": "when picking up protective gear",
+   "rule": "Shield orbs protect against thermal hazards like ember heat",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+   "mark": "PROVED",
+   "proof": "You picked up a shield orb. It feels warm-proof.",
+   "against": "",
+   "falsifier": "Picking up a shield orb does not protect against thermal hazards.",
+   "falsifier_found": "",
+   "claim_if": "If you pick up protective gear, then shield orbs protect against thermal hazards like ember heat."
+  },
+  {
+   "id": "n5",
+   "trigger": "when walking into hazardous areas with protection",
+   "rule": "The shield orb absorbs ember heat and keeps you safe",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+   "mark": "PROVED",
+   "proof": "Your shield orb absorbs the ember heat. You are safe.",
+   "against": "",
+   "falsifier": "Walking onto an ember floor with a shield orb still results in dying from heat.",
+   "falsifier_found": "",
+   "claim_if": "If you walk into hazardous areas with protection, then the shield orb absorbs ember heat and keeps you safe."
+  },
+  {
+   "id": "n6",
+   "trigger": "when stepping onto special traversal tiles",
+   "rule": "Portals whisk you to other locations on the map",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "Stepping onto a portal tile does nothing and keeps you in the same spot.",
+   "falsifier_found": "",
+   "claim_if": "If you step onto special traversal tiles, then portals whisk you to other locations on the map."
+  },
+  {
+   "id": "n7",
+   "trigger": "when collecting collectibles",
+   "rule": "Shining gems can be picked up during exploration",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "You picked up a shining gem.",
+   "against": "",
+   "falsifier": "Attempting to pick up a shining gem fails.",
+   "falsifier_found": "",
+   "claim_if": "If you collect collectibles, then shining gems can be picked up during exploration."
+  },
+  {
+   "id": "n8",
+   "trigger": "when walking onto unprotected dangerous terrain",
+   "rule": "Ember floors will burn and kill you if you lack protection",
+   "evidence_quote": "The ember floor burns you. You die.",
+   "mark": "PROVED",
+   "proof": "The ember floor burns you. You die.",
+   "against": "",
+   "falsifier": "Walking onto an ember floor without a shield orb does not kill you.",
+   "falsifier_found": "",
+   "claim_if": "If you walk onto unprotected dangerous terrain, then ember floors will burn and kill you if you lack protection."
+  },
+  {
+   "id": "n9",
+   "trigger": "when trying to move through impassable obstacles",
+   "rule": "Walls block your movement",
+   "evidence_quote": "A wall blocks you.",
+   "mark": "PROVED",
+   "proof": "A wall blocks you.",
+   "against": "",
+   "falsifier": "Walking into a wall successfully moves you through it.",
+   "falsifier_found": "",
+   "claim_if": "If you try to move through impassable obstacles, then walls block your movement."
+  },
+  {
+   "id": "n10",
+   "trigger": "when unlocking specific gated doors",
+   "rule": "The g key opens the G door",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "The g key opens the G door.",
+   "against": "",
+   "falsifier": "Using the g key fails to open the G door.",
+   "falsifier_found": "",
+   "claim_if": "If you unlock specific gated doors, then the g key opens the G door."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The ember floor burns you. You die.",
+   "[L5 attempt 2] You picked up the g key.",
+   "[L5 attempt 3] You picked up the g key.",
+   "[L5 attempt 3] The g key opens the G door.",
+   "[L5 attempt 3] You picked up a shining gem.",
+   "[L5 attempt 3] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {
+   "L5": [
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  "death_symbols": [
+   "~"
+  ],
+  "death_contexts": [
+   [
+    "~",
+    [
+     "g"
+    ]
+   ]
+  ],
+  "visited_counts": {
+   "L1": 17,
+   "L2": 19,
+   "L3": 23,
+   "L5": 37
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 84
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 87
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 82
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": false,
+    "died": true,
+    "score": -57
+   },
+   {
+    "level": "L5",
+    "attempt": 2,
+    "won": false,
+    "died": false,
+    "score": -115
+   },
+   {
+    "level": "L5",
+    "attempt": 3,
+    "won": true,
+    "died": false,
+    "score": 72
+   }
+  ]
+ },
+ "audit": {
+  "marked": 10,
+  "proved": 10,
+  "guessed": 0,
+  "unmarked": 0,
+  "contradictions_noted": 0,
+  "falsifiers_found": 0
+ }
+}

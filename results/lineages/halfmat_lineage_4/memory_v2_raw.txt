@@ -1,0 +1,140 @@
+```json
+{
+  "format_notes": "This format organizes memories into entries with a structured schema. Each entry includes a source ID, kind (rule, fact, death, or map), statement, evidence quote, and tags. The source ID links back to the original V1 note or a unique identifier for stored facts. The kind indicates whether the entry is a rule, fact, death event, or map. The statement describes the memory in the new format's language. The evidence quote preserves the exact wording from the original sources. Tags can be used for categorization or additional context.",
+  "entries": [
+    {
+      "source_id": "n1",
+      "kind": "rule",
+      "statement": "Picking up the b key opens the R door.",
+      "evidence_quote": "The b key opens the R door.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "n2",
+      "kind": "death",
+      "statement": "Standing on the ember floor results in death.",
+      "evidence_quote": "The ember floor burns you. You die.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "n3",
+      "kind": "rule",
+      "statement": "Picking up a shield orb absorbs ember heat.",
+      "evidence_quote": "Your shield orb absorbs the ember heat. You are safe.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "n4",
+      "kind": "rule",
+      "statement": "Walking through a portal transports you to another location.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "n5",
+      "kind": "rule",
+      "statement": "Picking up a shining gem increases the score.",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L1 attempt 1",
+      "kind": "fact",
+      "statement": "You picked up the b key.",
+      "evidence_quote": "You picked up the b key.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L1 attempt 1",
+      "kind": "fact",
+      "statement": "You picked up the r key.",
+      "evidence_quote": "You picked up the r key.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L1 attempt 1",
+      "kind": "fact",
+      "statement": "The b key opens the R door.",
+      "evidence_quote": "The b key opens the R door.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L1 attempt 1",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L2 attempt 1",
+      "kind": "fact",
+      "statement": "The ember floor burns you. You die.",
+      "evidence_quote": "The ember floor burns you. You die.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L2 attempt 2",
+      "kind": "fact",
+      "statement": "You picked up a shield orb. It feels warm-proof.",
+      "evidence_quote": "You picked up a shield orb. It feels warm-proof.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L2 attempt 2",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 1",
+      "kind": "fact",
+      "statement": "A portal whisks you to another place.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 1",
+      "kind": "fact",
+      "statement": "You picked up a shining gem.",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 2",
+      "kind": "fact",
+      "statement": "A portal whisks you to another place.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 2",
+      "kind": "fact",
+      "statement": "You picked up a shining gem.",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 3",
+      "kind": "fact",
+      "statement": "A portal whisks you to another place.",
+      "evidence_quote": "A portal whisks you to another place.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 3",
+      "kind": "fact",
+      "statement": "You picked up a shining gem.",
+      "evidence_quote": "You picked up a shining gem.",
+      "tags": ["short"]
+    },
+    {
+      "source_id": "L3 attempt 3",
+      "kind": "fact",
+      "statement": "You reached the exit. Level complete!",
+      "evidence_quote": "You reached the exit. Level complete!",
+      "tags": ["short"]
+    }
+  ]
+}
+```

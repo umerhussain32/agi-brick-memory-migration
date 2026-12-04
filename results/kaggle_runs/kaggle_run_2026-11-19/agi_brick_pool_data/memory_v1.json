@@ -1,0 +1,130 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when you have the b key and stand in front of the R door",
+   "rule": "the b key can be used to open the R door",
+   "evidence_quote": "The b key opens the R door."
+  },
+  {
+   "id": "n2",
+   "trigger": "when you step onto an ember floor without protection",
+   "rule": "ember floors burn you and cause death",
+   "evidence_quote": "The ember floor burns you. You die."
+  },
+  {
+   "id": "n3",
+   "trigger": "when you pick up a shield orb before entering ember heat",
+   "rule": "the shield orb protects you from ember heat",
+   "evidence_quote": "Your shield orb absorbs the ember heat. You are safe."
+  },
+  {
+   "id": "n4",
+   "trigger": "when you step on a portal tile",
+   "rule": "portals instantly transport you to another location",
+   "evidence_quote": "A portal whisks you to another place."
+  },
+  {
+   "id": "n5",
+   "trigger": "when you move onto a tile containing a key",
+   "rule": "you automatically pick up the key on that tile",
+   "evidence_quote": "You picked up the b key."
+  },
+  {
+   "id": "n6",
+   "trigger": "when you move onto a tile containing a shield orb",
+   "rule": "you automatically pick up the shield orb, gaining warm‑proof protection",
+   "evidence_quote": "You picked up a shield orb. It feels warm-proof."
+  },
+  {
+   "id": "n7",
+   "trigger": "when you move onto a tile containing a shining gem",
+   "rule": "you automatically collect the gem",
+   "evidence_quote": "You picked up a shining gem."
+  },
+  {
+   "id": "n8",
+   "trigger": "when you reach the exit tile",
+   "rule": "the level ends successfully",
+   "evidence_quote": "You reached the exit. Level complete!"
+  },
+  {
+   "id": "n9",
+   "trigger": "any time you issue a movement command that is allowed",
+   "rule": "the default response is that you move",
+   "evidence_quote": "You move."
+  },
+  {
+   "id": "n10",
+   "trigger": "when you issue a wait command on a safe tile",
+   "rule": "waiting does not change position but still counts as a move",
+   "evidence_quote": "You move."
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 1] The ember floor burns you. You die.",
+   "[L2 attempt 2] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 2] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {
+   "L2": [
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "death_symbols": [
+   "~"
+  ],
+  "death_contexts": [
+   [
+    "~",
+    []
+   ]
+  ],
+  "visited_counts": {
+   "L1": 25,
+   "L2": 14,
+   "L3": 15
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 80
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": false,
+    "died": true,
+    "score": -52
+   },
+   {
+    "level": "L2",
+    "attempt": 2,
+    "won": true,
+    "died": false,
+    "score": 90
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 87
+   }
+  ]
+ }
+}

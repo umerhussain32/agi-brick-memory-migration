@@ -1,0 +1,29 @@
+[
+ {
+  "level": "L1",
+  "won": true,
+  "died": false,
+  "score": 94,
+  "steps": 16,
+  "pickups": 2,
+  "crash": null
+ },
+ {
+  "level": "L2",
+  "won": true,
+  "died": false,
+  "score": 95,
+  "steps": 10,
+  "pickups": 1,
+  "crash": null
+ },
+ {
+  "level": "L3",
+  "won": true,
+  "died": false,
+  "score": 48,
+  "steps": 57,
+  "pickups": 1,
+  "crash": null
+ }
+]

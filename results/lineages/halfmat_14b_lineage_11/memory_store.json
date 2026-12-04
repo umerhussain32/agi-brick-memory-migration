@@ -1,0 +1,44 @@
+{
+ "facts": [
+  "[L1 attempt 1] You picked up the b key.",
+  "[L1 attempt 1] You picked up the r key.",
+  "[L1 attempt 1] The b key opens the R door.",
+  "[L1 attempt 1] You reached the exit. Level complete!",
+  "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+  "[L2 attempt 1] You reached the exit. Level complete!",
+  "[L3 attempt 1] A portal whisks you to another place.",
+  "[L3 attempt 1] You picked up a shining gem.",
+  "[L3 attempt 1] You reached the exit. Level complete!"
+ ],
+ "death_tiles": {},
+ "death_symbols": [],
+ "death_contexts": [],
+ "visited_counts": {
+  "L1": 28,
+  "L2": 25,
+  "L3": 26
+ },
+ "attempts": [
+  {
+   "level": "L1",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 69
+  },
+  {
+   "level": "L2",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 81
+  },
+  {
+   "level": "L3",
+   "attempt": 1,
+   "won": true,
+   "died": false,
+   "score": 74
+  }
+ ]
+}
