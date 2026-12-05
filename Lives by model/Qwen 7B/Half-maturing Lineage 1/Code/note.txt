@@ -1,0 +1,1 @@
+Shared book: this book (the Colab copy and the Kaggle copy of the half-maturing book) ran the 7B half-maturing lineages. The same books are in each lineage's Code folder. This folder also holds the Protocol V2 book of the same days.

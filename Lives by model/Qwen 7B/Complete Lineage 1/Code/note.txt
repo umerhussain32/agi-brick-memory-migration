@@ -1,0 +1,1 @@
+Shared book: these books (the Colab copy and the Kaggle copy of the complete book) ran Complete Lineages 1 to 6. The same books are in each lineage's Code folder.

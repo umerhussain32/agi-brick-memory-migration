@@ -1,0 +1,1 @@
+Life 10 was run by hand (interactive) with this same IMPROVED book that ran Life 9.

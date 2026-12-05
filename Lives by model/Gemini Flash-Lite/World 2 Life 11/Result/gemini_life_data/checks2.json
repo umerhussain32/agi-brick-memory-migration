@@ -1,0 +1,58 @@
+{
+ "probe2": {
+  "finished": true,
+  "passed": true,
+  "history": [
+   {
+    "attempt": 1,
+    "stage": "probe",
+    "won": false,
+    "score": -30,
+    "note": ""
+   },
+   {
+    "attempt": 2,
+    "stage": "probe",
+    "won": true,
+    "score": 75,
+    "note": "",
+    "q_gate": {
+     "Q1": {
+      "won": false,
+      "score": -35,
+      "crash": "",
+      "max_still": 1
+     },
+     "Q2": {
+      "won": true,
+      "score": 72,
+      "crash": "",
+      "max_still": 1
+     },
+     "Q3": {
+      "won": false,
+      "score": -40,
+      "crash": "",
+      "max_still": 1
+     },
+     "Q4": {
+      "won": false,
+      "score": -40,
+      "crash": "",
+      "max_still": 1
+     }
+    }
+   }
+  ],
+  "best_score": 75,
+  "best_source": "round 2 try 2",
+  "start_tokens": 504000,
+  "decision": "probe won on try 2 (cross-mechanic gate passed)"
+ },
+ "probe2_final": {
+  "won": false,
+  "score": -30,
+  "steps": 40,
+  "shell": "ladder generation 4"
+ }
+}

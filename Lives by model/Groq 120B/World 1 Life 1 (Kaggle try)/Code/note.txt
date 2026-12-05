@@ -1,0 +1,1 @@
+Same book as World 1 Life 1. Life 1 ran on the local machine; this folder is the Kaggle try of the same life (16 Nov 2026).

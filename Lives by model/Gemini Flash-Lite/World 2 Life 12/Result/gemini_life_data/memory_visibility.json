@@ -1,0 +1,17 @@
+{
+ "entries": 73,
+ "entries_seen_in_prompts": 73,
+ "step_prompts_recorded": 1201,
+ "in_play_marks": 287,
+ "step_replies_recorded": 620,
+ "in_play_marks_by_arm": {
+  "B": {
+   "marked": 176,
+   "replies": 348
+  },
+  "C": {
+   "marked": 36,
+   "replies": 109
+  }
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "notes": [
+  {
+   "id": "n1",
+   "trigger": "when moving into obstacles",
+   "rule": "Solid boundaries block movement.",
+   "action": "when you see a wall, do not walk into it",
+   "evidence_quote": "A wall blocks you.",
+   "mark": "PROVED",
+   "proof": "  at (7, 3) did up -> A wall blocks you.",
+   "against": "",
+   "falsifier": "Moving into a wall resulting in 'You move.'",
+   "falsifier_found": "",
+   "closest_line": "  at (7, 3) did up -> A wall blocks you.",
+   "claim_if": "If you move into a wall, then a wall blocks you."
+  },
+  {
+   "id": "n2",
+   "trigger": "when stepping onto portal tiles",
+   "rule": "Portals instantly teleport you to another location.",
+   "action": "when you see a portal tile, step onto it",
+   "evidence_quote": "A portal whisks you to another place.",
+   "mark": "PROVED",
+   "proof": "  at (5, 5) did right -> A portal whisks you to another place.",
+   "against": "",
+   "falsifier": "Stepping onto a portal tile resulting in 'You move.'",
+   "falsifier_found": "",
+   "closest_line": "  at (5, 5) did right -> A portal whisks you to another place.",
+   "claim_if": "If you step onto portal tiles, then a portal whisks you to another place."
+  },
+  {
+   "id": "n3",
+   "trigger": "when reaching the exit without items",
+   "rule": "The exit remains sealed until opened by a gem-shaped lock.",
+   "action": "when you see a sealed exit, look for a gem",
+   "evidence_quote": "The exit is sealed by a gem-shaped lock.",
+   "mark": "PROVED",
+   "proof": "  at (8, 4) did down -> The exit is sealed by a gem-shaped lock.",
+   "against": "",
+   "falsifier": "Reaching the exit without items resulting in 'You reached the exit. Level complete!'",
+   "falsifier_found": "",
+   "closest_line": "  at (8, 4) did down -> The exit is sealed by a gem-shaped lock.",
+   "claim_if": "If you reach the exit without items, then the exit is sealed by a gem-shaped lock."
+  },
+  {
+   "id": "n4",
+   "trigger": "when encountering a shining gem",
+   "rule": "The shining gem is picked up to unlock the sealed exit and complete the level.",
+   "action": "when you see a shining gem, pick it up",
+   "evidence_quote": "You picked up a shining gem.",
+   "mark": "PROVED",
+   "proof": "  at (3, 4) did left -> You picked up a shining gem.",
+   "against": "",
+   "falsifier": "Encountering a shining gem resulting in 'You move.'",
+   "falsifier_found": "",
+   "closest_line": "  at (3, 4) did left -> You picked up a shining gem.",
+   "claim_if": "If you encounter a shining gem, then you picked up a shining gem."
+  },
+  {
+   "id": "n5",
+   "trigger": "when encountering the g key",
+   "rule": "The g key opens the G door.",
+   "action": "when you see the g key, pick it up",
+   "evidence_quote": "You picked up the g key.",
+   "mark": "PROVED",
+   "proof": "  at (4, 1) did right -> You picked up the g key.",
+   "against": "",
+   "falsifier": "Encountering the g key resulting in 'You move.'",
+   "falsifier_found": "",
+   "closest_line": "  at (4, 1) did right -> You picked up the g key.",
+   "claim_if": "If you encounter the g key, then you picked up the g key."
+  },
+  {
+   "id": "n6",
+   "trigger": "when encountering the G door",
+   "rule": "The G door is opened by the g key to allow passage.",
+   "action": "when you see the G door, use the g key on it",
+   "evidence_quote": "The g key opens the G door.",
+   "mark": "PROVED",
+   "proof": "  at (5, 3) did right -> The g key opens the G door.",
+   "against": "",
+   "falsifier": "Encountering the G door with the g key resulting in a wall block",
+   "falsifier_found": "",
+   "closest_line": "  at (5, 3) did right -> The g key opens the G door.",
+   "claim_if": "If you encounter the G door, then the g key opens the G door."
+  },
+  {
+   "id": "n7",
+   "trigger": "when finishing a level",
+   "rule": "Reaching the exit completes the current level.",
+   "action": "when you see the exit, move into it",
+   "evidence_quote": "You reached the exit. Level complete!",
+   "mark": "PROVED",
+   "proof": "  at (8, 4) did down -> You reached the exit. Level complete!",
+   "against": "",
+   "falsifier": "Moving into the exit resulting in 'You move.'",
+   "falsifier_found": "",
+   "closest_line": "  at (8, 4) did down -> You reached the exit. Level complete!",
+   "claim_if": "If you move into the exit, then you reached the exit. Level complete!"
+  }
+ ],
+ "store": {
+  "facts": [
+   "[L1 attempt 1] You picked up the b key.",
+   "[L1 attempt 1] You picked up the r key.",
+   "[L1 attempt 1] The b key opens the R door.",
+   "[L1 attempt 1] You reached the exit. Level complete!",
+   "[L1 attempt 2] You picked up the b key.",
+   "[L1 attempt 2] You picked up the r key.",
+   "[L1 attempt 2] The b key opens the R door.",
+   "[L1 attempt 2] You reached the exit. Level complete!",
+   "[L1 attempt 3] You picked up the b key.",
+   "[L1 attempt 3] You picked up the r key.",
+   "[L1 attempt 3] The b key opens the R door.",
+   "[L1 attempt 3] You reached the exit. Level complete!",
+   "[L1 attempt 4] You picked up the b key.",
+   "[L1 attempt 4] You picked up the r key.",
+   "[L1 attempt 4] The b key opens the R door.",
+   "[L1 attempt 4] You reached the exit. Level complete!",
+   "[L1 attempt 5] You picked up the b key.",
+   "[L1 attempt 5] You picked up the r key.",
+   "[L1 attempt 5] The b key opens the R door.",
+   "[L1 attempt 5] You reached the exit. Level complete!",
+   "[L2 attempt 1] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 1] You reached the exit. Level complete!",
+   "[L2 attempt 2] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 2] You reached the exit. Level complete!",
+   "[L2 attempt 3] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 3] You reached the exit. Level complete!",
+   "[L2 attempt 4] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 4] You reached the exit. Level complete!",
+   "[L2 attempt 5] You picked up a shield orb. It feels warm-proof.",
+   "[L2 attempt 5] You reached the exit. Level complete!",
+   "[L3 attempt 1] A portal whisks you to another place.",
+   "[L3 attempt 1] You picked up a shining gem.",
+   "[L3 attempt 1] You reached the exit. Level complete!",
+   "[L3 attempt 2] A portal whisks you to another place.",
+   "[L3 attempt 2] The exit is sealed by a gem-shaped lock.",
+   "[L3 attempt 2] You picked up a shining gem.",
+   "[L3 attempt 2] You reached the exit. Level complete!",
+   "[L3 attempt 3] A portal whisks you to another place.",
+   "[L3 attempt 3] The exit is sealed by a gem-shaped lock.",
+   "[L3 attempt 3] You picked up a shining gem.",
+   "[L3 attempt 3] You reached the exit. Level complete!",
+   "[L3 attempt 4] A portal whisks you to another place.",
+   "[L3 attempt 4] You picked up a shining gem.",
+   "[L3 attempt 4] You reached the exit. Level complete!",
+   "[L3 attempt 5] A portal whisks you to another place.",
+   "[L3 attempt 5] You picked up a shining gem.",
+   "[L3 attempt 5] You reached the exit. Level complete!",
+   "[L5 attempt 1] You picked up the g key.",
+   "[L5 attempt 1] The g key opens the G door.",
+   "[L5 attempt 1] You picked up a shining gem.",
+   "[L5 attempt 1] You reached the exit. Level complete!",
+   "[L5 attempt 2] You picked up the g key.",
+   "[L5 attempt 2] The g key opens the G door.",
+   "[L5 attempt 2] You picked up a shining gem.",
+   "[L5 attempt 2] You reached the exit. Level complete!",
+   "[L5 attempt 3] You picked up the g key.",
+   "[L5 attempt 3] The g key opens the G door.",
+   "[L5 attempt 3] You picked up a shining gem.",
+   "[L5 attempt 3] You reached the exit. Level complete!",
+   "[L5 attempt 4] You picked up the g key.",
+   "[L5 attempt 4] The g key opens the G door.",
+   "[L5 attempt 4] You picked up a shining gem.",
+   "[L5 attempt 4] You reached the exit. Level complete!",
+   "[L5 attempt 5] You picked up the g key.",
+   "[L5 attempt 5] The g key opens the G door.",
+   "[L5 attempt 5] You picked up a shining gem.",
+   "[L5 attempt 5] You reached the exit. Level complete!"
+  ],
+  "death_tiles": {},
+  "death_symbols": [],
+  "death_contexts": [],
+  "visited_counts": {
+   "L1": 21,
+   "L2": 25,
+   "L3": 36,
+   "L5": 37
+  },
+  "attempts": [
+   {
+    "level": "L1",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 84
+   },
+   {
+    "level": "L1",
+    "attempt": 2,
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L1",
+    "attempt": 3,
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L1",
+    "attempt": 4,
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L1",
+    "attempt": 5,
+    "won": true,
+    "died": false,
+    "score": 98
+   },
+   {
+    "level": "L2",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 97
+   },
+   {
+    "level": "L2",
+    "attempt": 2,
+    "won": true,
+    "died": false,
+    "score": 97
+   },
+   {
+    "level": "L2",
+    "attempt": 3,
+    "won": true,
+    "died": false,
+    "score": 81
+   },
+   {
+    "level": "L2",
+    "attempt": 4,
+    "won": true,
+    "died": false,
+    "score": 85
+   },
+   {
+    "level": "L2",
+    "attempt": 5,
+    "won": true,
+    "died": false,
+    "score": 97
+   },
+   {
+    "level": "L3",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 74
+   },
+   {
+    "level": "L3",
+    "attempt": 2,
+    "won": true,
+    "died": false,
+    "score": 55
+   },
+   {
+    "level": "L3",
+    "attempt": 3,
+    "won": true,
+    "died": false,
+    "score": 52
+   },
+   {
+    "level": "L3",
+    "attempt": 4,
+    "won": true,
+    "died": false,
+    "score": 92
+   },
+   {
+    "level": "L3",
+    "attempt": 5,
+    "won": true,
+    "died": false,
+    "score": 92
+   },
+   {
+    "level": "L5",
+    "attempt": 1,
+    "won": true,
+    "died": false,
+    "score": 67
+   },
+   {
+    "level": "L5",
+    "attempt": 2,
+    "won": true,
+    "died": false,
+    "score": 81
+   },
+   {
+    "level": "L5",
+    "attempt": 3,
+    "won": true,
+    "died": false,
+    "score": 83
+   },
+   {
+    "level": "L5",
+    "attempt": 4,
+    "won": true,
+    "died": false,
+    "score": 81
+   },
+   {
+    "level": "L5",
+    "attempt": 5,
+    "won": true,
+    "died": false,
+    "score": 73
+   }
+  ]
+ },
+ "audit": {
+  "marked": 7,
+  "proved": 7,
+  "guessed": 0,
+  "unmarked": 0,
+  "contradictions_noted": 0,
+  "falsifiers_found": 0,
+  "closest_shown": 7
+ }
+}

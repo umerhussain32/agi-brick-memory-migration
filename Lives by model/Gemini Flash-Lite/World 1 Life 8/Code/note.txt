@@ -1,0 +1,1 @@
+World 1 Life 8 ran this same book on a second Kaggle kernel (agi-brick-gemini-life-b). This is the closest saved book.

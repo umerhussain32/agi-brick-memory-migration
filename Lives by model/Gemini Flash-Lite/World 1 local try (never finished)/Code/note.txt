@@ -1,0 +1,1 @@
+This local try used this GEMINI book on the author's machine. It never finished (learning logs only, 33 calls, 2026-11-26).

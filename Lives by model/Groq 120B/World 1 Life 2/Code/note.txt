@@ -1,0 +1,1 @@
+Shared book: this book (the PHASES book) ran World 1 Lives 2, 3 and 4 on Groq 120B. The same book is in each life's Code folder. The EXPLAINED book in this folder is the same PHASES book with comments added; it never ran a life.
