@@ -103,7 +103,7 @@ Every life has two folders:
 - Life 66 — 2026-12-04 — Gemini Flash-Lite — World 2 Life 10 (resume) — memory crossed YES; B won 3 of 9, C won 7 of 9 — B did not beat C
 - Life 67 — 2026-12-04 — Gemini Flash-Lite — World 2 Life 11 — memory crossed YES; B won 4 of 9, C won 3 of 9 — B beat C (and B won L3 twice — a first)
 - Life 68 — 2026-12-05 — Gemini Flash-Lite — World 2 Life 12 — memory crossed YES; the exam was cut at the budget wall (C never finished) — not counted
-- Life 69 — 2026-12-06 — Gemini Flash-Lite — World 2 Life 12 (resume) — memory crossed YES (7 notes, 66 facts, 73 entries); A 2 of 3, B 2 of 9, C 2 of 9, D 2 of 3, E 2 of 3 — B did not beat C (2–2 tie); ablation valid; Step 3 carry 7 of 7 (resume with the pool-retry fix, kernel v17, 9 doors)
+- Life 69 — 2026-12-06 — Gemini Flash-Lite — World 2 Life 12 (resume) — memory crossed YES (7 notes, 66 facts, 73 entries); A 2 of 3, B 2 of 9, C 2 of 9, D 2 of 3, E 2 of 3 — B did not beat C (2–2 tie); ablation valid; Step 3 carry 7 of 7 (resume with the retry fix, kernel v17)
 
 From World 2 Life 8 on (Life 62 here), B and C play each level 3 times,
 so their wins are of 9. A, D and E still play once per level (of 3).

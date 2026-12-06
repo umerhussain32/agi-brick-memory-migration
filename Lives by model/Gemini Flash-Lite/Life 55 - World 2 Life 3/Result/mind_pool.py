@@ -1,20 +1,18 @@
-"""PoolMind - the same mind (gpt-oss-120b) behind many free doors.
+"""PoolMind - the same mind (gpt-oss-120b) behind one free key.
 
-One life, ONE model: openai/gpt-oss-120b, served by Groq (per-key free
+One life, ONE model: openai/gpt-oss-120b, served by Groq (free
 tier) and by Cloudflare Workers AI (@cf/openai/gpt-oss-120b, free daily
-Neurons). Same open weights on both hosts - the hosts are just doors.
-Keys rotate ONLY when a door's daily free budget is spent; rotation is
-checked before every call, usage is persisted per key per UTC day in
-usage_pool.json, and when every door is spent the pool raises
+Neurons). Same open weights on both hosts.
+The key is used until its daily free budget is spent; usage is persisted per UTC day, and when the budget is spent the pool raises
 BudgetExhausted so the life stops cleanly and resumes tomorrow.
 
 Keys file (keys.json next to this file, or $AGI_BRICK_KEYS_FILE):
-    {"groq_keys": ["gsk_...", "..."],
+    {"groq_keys": ["gsk_..."],
      "cloudflare": {"account_id": "...", "api_token": "..."}}
 Env fallbacks: GROQ_API_KEY (single key), CF_ACCOUNT_ID + CF_API_TOKEN.
 Key VALUES are never logged or written anywhere except keys.json itself.
 
-Budgets (a little under the reported free tiers, per key, per UTC day):
+Budgets (a little under the reported free tiers, per UTC day):
 - Groq:       950 calls and 190,000 tokens   (reported: 1,000 req / 200K tok)
 - Cloudflare: 9,500 Neurons                  (free allocation: 10,000/day)
   Neurons for gpt-oss-120b (Cloudflare pricing page, Nov 2026):
@@ -56,8 +54,8 @@ def load_keys():
     groq = [k for k in data.get("groq_keys", []) if k and not k.startswith("PUT-")]
     if not groq and os.getenv("GROQ_API_KEY"):
         groq = [os.environ["GROQ_API_KEY"]]
-    for i, k in enumerate(groq, 1):
-        doors.append((f"groq-{i}", "groq", {"api_key": k}))
+    for k in groq:
+        doors.append(("groq", "groq", {"api_key": k}))
     cf = data.get("cloudflare") or {}
     account_id = cf.get("account_id") or os.getenv("CF_ACCOUNT_ID", "")
     api_token = cf.get("api_token") or os.getenv("CF_API_TOKEN", "")
@@ -80,7 +78,7 @@ class PoolMind:
         self.transport = transport or self._real_transport
         self.calls = 0
         self.default_tag = "step"
-        self._last = {}   # label -> last call time (per-door pacing)
+        self._last = {}   # label -> last call time (per-key pacing)
         self.usage_file = self.out / "usage_pool.json"
         self.usage = json.loads(self.usage_file.read_text()) if self.usage_file.exists() else {}
 
@@ -166,11 +164,7 @@ class PoolMind:
 
     # ------------------------------------------------------------ the ask
     def _door_order(self):
-        """Door preference order for the next call. Default: file order -
-        doors are drained one at a time (the Groq pool's shape). A subclass
-        may override to spread calls across doors (GeminiPool does: its
-        free tier caps requests per MINUTE per project, so rotation is
-        what lifts the run's effective RPM)."""
+        """Key order for the next call. Default: file order."""
         return list(self.doors)
 
     def ask(self, prompt, tag="step", max_tokens=160, temperature=0.1):
@@ -184,7 +178,7 @@ class PoolMind:
                     break
             if door is None:
                 self._save_usage()
-                raise BudgetExhausted("every door's daily free budget is spent "
+                raise BudgetExhausted("the daily free budget is spent "
                                       f"({'; '.join(self.pool_status())})")
             label, provider, secret = door
             wait = MIN_INTERVAL - (time.time() - self._last.get(label, 0.0))

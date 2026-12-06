@@ -1,9 +1,8 @@
-"""Run one full AGI Brick life on the API key pool (gpt-oss-120b).
+"""Run one full AGI Brick life on the free API tier (gpt-oss-120b).
 
 Same life as agi_brick_groq.py - every phase is reused unchanged - but the
-mind is PoolMind: the same model behind 7 Groq keys + 1 Cloudflare account,
-rotating only when a door's daily free budget is spent, stopping cleanly
-when all doors are spent, and resuming on rerun.
+mind is PoolMind: the same model behind one Groq key,
+stopping cleanly when the daily free budget is spent, and resuming on rerun.
 
 Setup:  cp keys.json.example keys.json   (fill in the real keys)
         pip install -r requirements.txt
@@ -24,8 +23,8 @@ def main():
     if "--out" in sys.argv:
         out = sys.argv[sys.argv.index("--out") + 1]
     pool = PoolMind(Path(out))
-    print("AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare doors)")
-    print("Doors loaded (labels only):", ", ".join(d[0] for d in pool.doors))
+    print("AGI Brick API life - mind: gpt-oss-120b (Groq + Cloudflare)")
+    print("Key loaded:", ", ".join(d[0] for d in pool.doors))
     for row in pool.pool_status():
         print(" ", row)
     ab.GroqMind = lambda o: pool

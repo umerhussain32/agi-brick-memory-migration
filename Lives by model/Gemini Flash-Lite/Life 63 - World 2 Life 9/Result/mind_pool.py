@@ -1,20 +1,18 @@
-"""PoolMind - the same mind (gpt-oss-120b) behind many free doors.
+"""PoolMind - the same mind (gpt-oss-120b) behind one free key.
 
-One life, ONE model: openai/gpt-oss-120b, served by Groq (per-key free
+One life, ONE model: openai/gpt-oss-120b, served by Groq (free
 tier) and by Cloudflare Workers AI (@cf/openai/gpt-oss-120b, free daily
-Neurons). Same open weights on both hosts - the hosts are just doors.
-Keys rotate ONLY when a door's daily free budget is spent; rotation is
-checked before every call, usage is persisted per key per UTC day in
-usage_pool.json, and when every door is spent the pool raises
+Neurons). Same open weights on both hosts.
+The key is used until its daily free budget is spent; usage is persisted per UTC day, and when the budget is spent the pool raises
 BudgetExhausted so the life stops cleanly and resumes tomorrow.
 
 Keys file (keys.json next to this file, or $AGI_BRICK_KEYS_FILE):
-    {"groq_keys": ["gsk_...", "..."],
+    {"groq_keys": ["gsk_..."],
      "cloudflare": {"account_id": "...", "api_token": "..."}}
 Env fallbacks: GROQ_API_KEY (single key), CF_ACCOUNT_ID + CF_API_TOKEN.
 Key VALUES are never logged or written anywhere except keys.json itself.
 
-Budgets (a little under the reported free tiers, per key, per UTC day):
+Budgets (a little under the reported free tiers, per UTC day):
 - Groq:       950 calls and 190,000 tokens   (reported: 1,000 req / 200K tok)
 - Cloudflare: 9,500 Neurons                  (free allocation: 10,000/day)
   Neurons for gpt-oss-120b (Cloudflare pricing page, Nov 2026):
@@ -56,8 +54,8 @@ def load_keys():
     groq = [k for k in data.get("groq_keys", []) if k and not k.startswith("PUT-")]
     if not groq and os.getenv("GROQ_API_KEY"):
         groq = [os.environ["GROQ_API_KEY"]]
-    for i, k in enumerate(groq, 1):
-        doors.append((f"groq-{i}", "groq", {"api_key": k}))
+    for k in groq:
+        doors.append(("groq", "groq", {"api_key": k}))
     cf = data.get("cloudflare") or {}
     account_id = cf.get("account_id") or os.getenv("CF_ACCOUNT_ID", "")
     api_token = cf.get("api_token") or os.getenv("CF_API_TOKEN", "")
@@ -81,7 +79,7 @@ class PoolMind:
         self.calls = 0
         self.default_tag = "step"
         self.max_rest_wait = 900   # seconds one ask may spend waiting out door rests
-        self._last = {}   # label -> last call time (per-door pacing)
+        self._last = {}   # label -> last call time (per-key pacing)
         self.usage_file = self.out / "usage_pool.json"
         self.usage = json.loads(self.usage_file.read_text()) if self.usage_file.exists() else {}
 
@@ -167,16 +165,12 @@ class PoolMind:
 
     # ------------------------------------------------------------ the ask
     def _door_order(self):
-        """Door preference order for the next call. Default: file order -
-        doors are drained one at a time (the Groq pool's shape). A subclass
-        may override to spread calls across doors (GeminiPool does: its
-        free tier caps requests per MINUTE per project, so rotation is
-        what lifts the run's effective RPM)."""
+        """Key order for the next call. Default: file order."""
         return list(self.doors)
 
     def _rest_until(self, label):
-        """Epoch when a temporarily rested door may be tried again, or
-        None. Base pools never rest a door (a daily limit closes it for
+        """Epoch when a temporarily rested key may be tried again, or
+        None. Base pools never rest a key (a daily limit closes it for
         the day in _exhaust); GeminiPool overrides this."""
         return None
 
@@ -191,9 +185,9 @@ class PoolMind:
                     door = (label, provider, secret)
                     break
             if door is None:
-                # No door fits right now. If some doors are only RESTING
+                # No key fits right now. If the key is only RESTING
                 # (a short set-aside, see GeminiPool._exhaust), wait for
-                # the earliest rest to end and try again - bounded, so a
+                # the rest to end and try again - bounded, so a
                 # truly spent day still stops the run cleanly.
                 now = time.time()
                 rests = [t for t in (self._rest_until(l) for l, _, _ in self.doors)
@@ -202,10 +196,10 @@ class PoolMind:
                     nap = min(rests) - now + 1.0
                     waited += nap
                     time.sleep(nap)
-                    tried.clear()   # the rested doors are the tried ones
+                    tried.clear()   # the rested key is the tried one
                     continue
                 self._save_usage()
-                raise BudgetExhausted("every door's daily free budget is spent "
+                raise BudgetExhausted("the daily free budget is spent "
                                       f"({'; '.join(self.pool_status())})")
             label, provider, secret = door
             wait = MIN_INTERVAL - (time.time() - self._last.get(label, 0.0))
@@ -236,7 +230,7 @@ class PoolMind:
                 msg = str(e).lower()
                 if any(w in msg for w in DAILY_WORDS) and ("429" in msg or "rate" in msg
                                                            or "3036" in msg or "limit" in msg):
-                    print(f"[{label}] daily-wording limit hit - door set aside, rotating")
+                    print(f"[{label}] daily-wording limit hit - key set aside")
                     self._exhaust(label, provider)
                     tried.add(label)
                     continue

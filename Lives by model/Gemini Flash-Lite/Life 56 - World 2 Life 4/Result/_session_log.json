@@ -107,52 +107,12 @@
  {
   "stream_name": "stdout",
   "time": 15.456015012,
-  "data": "Doors loaded (labels only): gemini-1, gemini-2, gemini-3, gemini-4, gemini-5, gemini-6, gemini-7, gemini-8, gemini-9\n"
+  "data": "Key loaded: gemini\n"
  },
  {
   "stream_name": "stdout",
   "time": 15.456047619,
-  "data": "  gemini-1: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456052406,
-  "data": "  gemini-2: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456055916,
-  "data": "  gemini-3: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456059609,
-  "data": "  gemini-4: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456063455,
-  "data": "  gemini-5: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456067511,
-  "data": "  gemini-6: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456071209,
-  "data": "  gemini-7: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.456074984,
-  "data": "  gemini-8: 0 calls (cap 480/day), tokens 0\n"
- },
- {
-  "stream_name": "stdout",
-  "time": 15.4560785,
-  "data": "  gemini-9: 0 calls (cap 480/day), tokens 0\n"
+  "data": "  gemini: 0 calls (cap 480/day), tokens 0\n"
  },
  {
   "stream_name": "stdout",
@@ -207,7 +167,7 @@
  {
   "stream_name": "stdout",
   "time": 64.18764642,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -217,212 +177,212 @@
  {
   "stream_name": "stdout",
   "time": 86.885662215,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 98.661350178,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 104.403230278,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 110.145862046,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 115.866489187,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 121.595699699,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 127.331677306,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 136.785956682,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 142.521970418,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 148.251092446,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 154.187171181,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 160.2159101,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 165.48209465,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 172.628388415,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 183.382830306,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 189.317680923,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 195.028853405,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 200.270628033,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 207.091473981,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 217.69502444,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 228.293223595,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 234.168329926,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 240.105098849,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 247.164332838,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 253.098682485,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 260.040519115,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 265.979548376,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 273.222927305,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 279.104979984,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 284.833529566,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 290.705429903,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 297.280550621,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 307.585061542,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 313.484500603,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 319.390924702,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 325.28639573,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 331.026015729,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 338.028904921,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 343.303775117,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 349.038697497,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 354.754127642,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 360.477349047,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -432,182 +392,182 @@
  {
   "stream_name": "stdout",
   "time": 392.426657676,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 398.166832683,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 403.888272626,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 411.533599123,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 425.561735806,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 436.188393544,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 441.92457006,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 447.187810131,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 453.064860491,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 458.791772334,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 464.537037988,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 471.122658393,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 476.851310343,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 483.169557893,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 493.941131838,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 499.874240572,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 506.247378799,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 516.579653717,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 522.302512411,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 529.310460295,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 535.211093519,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 541.125564451,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 546.595475331,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 552.003651768,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 557.727126426,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 563.613436236,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 569.555701902,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 576.255624659,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 581.987597884,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 587.46556038,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 593.195392752,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 598.917380978,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 604.653733504,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 610.105593324,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 616.012721602,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 621.895825489,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -617,7 +577,7 @@
  {
   "stream_name": "stdout",
   "time": 626.696957026,
-  "data": "STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 9 calls (cap 480/day), tokens 4120; gemini-2: 10 calls (cap 480/day), tokens 4617; gemini-3: 10 calls (cap 480/day), tokens 4710; gemini-4: 15 calls (cap 480/day), tokens 7280; gemini-5: 14 calls (cap 480/day), tokens 6927; gemini-6: 12 calls (cap 480/day), tokens 5727; gemini-7: 12 calls (cap 480/day), tokens 5821; gemini-8: 11 calls (cap 480/day), tokens 5335; gemini-9: 12 calls (cap 480/day), tokens 5896)\n"
+  "data": "STOPPED CLEANLY: the daily free budget is spent (gemini: 9 calls (cap 480/day), tokens 4120)\n"
  },
  {
   "stream_name": "stdout",
@@ -652,17 +612,17 @@
  {
   "stream_name": "stdout",
   "time": 633.239230946,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 643.85569479,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 654.491402206,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -677,62 +637,62 @@
  {
   "stream_name": "stdout",
   "time": 690.524778527,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 707.989092997,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 713.712306028,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 720.178995659,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 725.445354403,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 742.903191124,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 748.63699512,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 753.902734448,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 759.171733211,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 764.477415664,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 770.196290758,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 776.601180348,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -777,7 +737,7 @@
  {
   "stream_name": "stdout",
   "time": 896.129218151,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -787,7 +747,7 @@
  {
   "stream_name": "stdout",
   "time": 976.071777213,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -797,147 +757,147 @@
  {
   "stream_name": "stdout",
   "time": 1020.589586927,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1030.765189008,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1043.825550038,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1049.549395356,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1059.702198377,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1064.970142084,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1072.147993767,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1077.880167628,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1083.329152711,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1089.075461336,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1095.881585178,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1101.122270965,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1107.035588434,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1112.9513275690001,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1118.824017603,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1125.769652346,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1131.48639176,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1137.220066118,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1143.08285225,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1148.789204158,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1155.478475446,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1160.735575843,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1166.456600962,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1172.176988161,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1178.298532306,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1184.231832597,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1189.701873391,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1195.15888286,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1200.877613861,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -947,7 +907,7 @@
  {
   "stream_name": "stdout",
   "time": 1205.691631783,
-  "data": "STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 36 calls (cap 480/day), tokens 30463; gemini-2: 32 calls (cap 480/day), tokens 28205; gemini-3: 33 calls (cap 480/day), tokens 30997; gemini-4: 41 calls (cap 480/day), tokens 41054; gemini-5: 37 calls (cap 480/day), tokens 31770; gemini-6: 36 calls (cap 480/day), tokens 32949; gemini-7: 36 calls (cap 480/day), tokens 34226; gemini-8: 33 calls (cap 480/day), tokens 34274; gemini-9: 33 calls (cap 480/day), tokens 26873)\n"
+  "data": "STOPPED CLEANLY: the daily free budget is spent (gemini: 36 calls (cap 480/day), tokens 30463)\n"
  },
  {
   "stream_name": "stdout",
@@ -957,112 +917,112 @@
  {
   "stream_name": "stdout",
   "time": 1248.73319536,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1253.987069478,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1259.229191439,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1265.264944426,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1277.609138884,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1282.87004606,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1288.132163493,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1293.861785162,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1299.266590458,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1304.686721215,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1310.131849107,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1315.849467114,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1323.300109058,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1333.456121074,
-  "data": "[gemini-9] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1339.357338738,
-  "data": "[gemini-1] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1344.759546383,
-  "data": "[gemini-2] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1350.799388622,
-  "data": "[gemini-3] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1356.267983546,
-  "data": "[gemini-4] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1361.525949582,
-  "data": "[gemini-5] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1366.771166762,
-  "data": "[gemini-6] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1372.204544253,
-  "data": "[gemini-7] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
   "time": 1377.468332481,
-  "data": "[gemini-8] 429 - waiting 5s, one retry\n"
+  "data": "[gemini] 429 - waiting 5s, one retry\n"
  },
  {
   "stream_name": "stdout",
@@ -1072,7 +1032,7 @@
  {
   "stream_name": "stdout",
   "time": 1382.269590534,
-  "data": "STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 41 calls (cap 480/day), tokens 34003; gemini-2: 37 calls (cap 480/day), tokens 31766; gemini-3: 38 calls (cap 480/day), tokens 34508; gemini-4: 46 calls (cap 480/day), tokens 44517; gemini-5: 44 calls (cap 480/day), tokens 36620; gemini-6: 44 calls (cap 480/day), tokens 38449; gemini-7: 41 calls (cap 480/day), tokens 37687; gemini-8: 38 calls (cap 480/day), tokens 37795; gemini-9: 39 calls (cap 480/day), tokens 31067)\n"
+  "data": "STOPPED CLEANLY: the daily free budget is spent (gemini: 41 calls (cap 480/day), tokens 34003)\n"
  },
  {
   "stream_name": "stdout",

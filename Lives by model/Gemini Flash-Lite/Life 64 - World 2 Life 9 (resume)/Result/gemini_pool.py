@@ -4,7 +4,7 @@ A DIFFERENT mind from the Groq lives: gemini-3.5-flash-lite, served by
 Google AI Studio's free tier. Transport is the official google-genai
 SDK. Checked 2026-11-26 the hard way: raw HTTPS calls to the native
 endpoint with the x-goog-api-key header were refused 403
-PERMISSION_DENIED for EVERY key (five keys, two networks), while the
+PERMISSION_DENIED for the key, while the
 very same key answered at once through the SDK - from Umer's Colab and
 from this machine. So the pool speaks through the SDK, never raw HTTP.
 Everything else - the world, the phases, the gates, the shell spec - is
@@ -14,13 +14,11 @@ Free-tier shape (checked 2026-11-25, two independent readings + Umer's
 own AI Studio page): 500 requests per day PER PROJECT, no daily token
 cap, 10-15 RPM, resets at midnight Pacific (= 1:00 PM PKT). So the
 binding budget here is CALLS, counted per door per PACIFIC day. A life
-needs ~650-1,050 calls, so one project runs it in 2-3 daily slices and
-two projects in 1-2. When every door's calls are spent, the pool raises
-BudgetExhausted: the life stops cleanly and the same command resumes it
+needs ~650-1,050 calls, so it runs in 2-3 daily slices. When the day's calls are spent, BudgetExhausted is raised: the life stops cleanly and the same command resumes it
 after the next reset - the phases skip finished work by their files.
 
 Keys file (gemini_keys.json next to this file, or $AGI_BRICK_GEMINI_KEYS_FILE):
-    {"gemini_keys": ["AIza...", "..."]}
+    {"gemini_keys": ["AIza..."]}
 Env fallback: GEMINI_API_KEY (single key).
 Key VALUES are never logged or written anywhere except that file itself.
 
@@ -51,7 +49,7 @@ def load_gemini_keys():
     keys = [k for k in data.get("gemini_keys", []) if k and not k.startswith("PUT-")]
     if not keys and os.getenv("GEMINI_API_KEY"):
         keys = [os.environ["GEMINI_API_KEY"]]
-    return [(f"gemini-{i}", "gemini", {"api_key": k}) for i, k in enumerate(keys, 1)]
+    return [("gemini", "gemini", {"api_key": k}) for k in keys]
 
 
 class GeminiPool(PoolMind):
@@ -66,14 +64,11 @@ class GeminiPool(PoolMind):
 
     # ------------------------------------------------------------ rotation
     def _door_order(self):
-        # Round-robin: every call starts from the next door. The free tier
-        # caps RPM per PROJECT (10-15), so draining one door at a time pins
-        # the whole run to one project's low RPM and its 480/day cap.
-        # Rotation spreads calls over all doors: the run's pace becomes the
-        # model's own answer speed, each door rests between its calls (the
-        # per-door 5s pacing in PoolMind.ask almost never binds), and the
-        # daily caps fill evenly. If several keys share one project, the
-        # daily-429 door closing still protects that project's cap.
+        # Each call goes through the key. The free tier caps RPM per
+        # PROJECT (10-15); the run's pace becomes the model's own answer
+        # speed, the key rests between its calls (the per-key 5s pacing in
+        # PoolMind.ask almost never binds), and the daily cap fills evenly.
+        # The daily-429 closing still protects the project's cap.
         if not self.doors:
             return []
         start = self.calls % len(self.doors)

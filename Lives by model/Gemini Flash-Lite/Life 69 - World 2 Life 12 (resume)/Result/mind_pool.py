@@ -1,20 +1,18 @@
-"""PoolMind - the same mind (gpt-oss-120b) behind many free doors.
+"""PoolMind - the same mind (gpt-oss-120b) behind one free key.
 
-One life, ONE model: openai/gpt-oss-120b, served by Groq (per-key free
+One life, ONE model: openai/gpt-oss-120b, served by Groq (free
 tier) and by Cloudflare Workers AI (@cf/openai/gpt-oss-120b, free daily
-Neurons). Same open weights on both hosts - the hosts are just doors.
-Keys rotate ONLY when a door's daily free budget is spent; rotation is
-checked before every call, usage is persisted per key per UTC day in
-usage_pool.json, and when every door is spent the pool raises
+Neurons). Same open weights on both hosts.
+The key is used until its daily free budget is spent; usage is persisted per UTC day, and when the budget is spent the pool raises
 BudgetExhausted so the life stops cleanly and resumes tomorrow.
 
 Keys file (keys.json next to this file, or $AGI_BRICK_KEYS_FILE):
-    {"groq_keys": ["gsk_...", "..."],
+    {"groq_keys": ["gsk_..."],
      "cloudflare": {"account_id": "...", "api_token": "..."}}
 Env fallbacks: GROQ_API_KEY (single key), CF_ACCOUNT_ID + CF_API_TOKEN.
 Key VALUES are never logged or written anywhere except keys.json itself.
 
-Budgets (a little under the reported free tiers, per key, per UTC day):
+Budgets (a little under the reported free tiers, per UTC day):
 - Groq:       950 calls and 190,000 tokens   (reported: 1,000 req / 200K tok)
 - Cloudflare: 9,500 Neurons                  (free allocation: 10,000/day)
   Neurons for gpt-oss-120b (Cloudflare pricing page, Nov 2026):
@@ -56,8 +54,8 @@ def load_keys():
     groq = [k for k in data.get("groq_keys", []) if k and not k.startswith("PUT-")]
     if not groq and os.getenv("GROQ_API_KEY"):
         groq = [os.environ["GROQ_API_KEY"]]
-    for i, k in enumerate(groq, 1):
-        doors.append((f"groq-{i}", "groq", {"api_key": k}))
+    for k in groq:
+        doors.append(("groq", "groq", {"api_key": k}))
     cf = data.get("cloudflare") or {}
     account_id = cf.get("account_id") or os.getenv("CF_ACCOUNT_ID", "")
     api_token = cf.get("api_token") or os.getenv("CF_API_TOKEN", "")
@@ -81,7 +79,7 @@ class PoolMind:
         self.calls = 0
         self.default_tag = "step"
         self.max_rest_wait = 900   # seconds one ask may spend waiting out door rests
-        self._last = {}   # label -> last call time (per-door pacing)
+        self._last = {}   # label -> last call time (per-key pacing)
         self.usage_file = self.out / "usage_pool.json"
         self.usage = json.loads(self.usage_file.read_text()) if self.usage_file.exists() else {}
 
@@ -167,35 +165,31 @@ class PoolMind:
 
     # ------------------------------------------------------------ the ask
     def _door_order(self):
-        """Door preference order for the next call. Default: file order -
-        doors are drained one at a time (the Groq pool's shape). A subclass
-        may override to spread calls across doors (GeminiPool does: its
-        free tier caps requests per MINUTE per project, so rotation is
-        what lifts the run's effective RPM)."""
+        """Key order for the next call. Default: file order."""
         return list(self.doors)
 
     def _rest_until(self, label):
-        """Epoch when a temporarily rested door may be tried again, or
-        None. Base pools never rest a door (a daily limit closes it for
+        """Epoch when a temporarily rested key may be tried again, or
+        None. Base pools never rest a key (a daily limit closes it for
         the day in _exhaust); GeminiPool overrides this."""
         return None
 
     def _budget_message(self, saw_daily, last_error):
         """The honest stop message for a dead ask. 'Daily budget spent'
-        is only said when the evidence says so: a door actually hit
-        daily wording inside this ask, or every door's recorded use is
-        at its cap. Otherwise the run stopped because the doors would
+        is only said when the evidence says so: the key actually hit
+        daily wording inside this ask, or the key's recorded use is
+        at its cap. Otherwise the run stopped because the key would
         not answer after retries - a rate limit, not a spent day.
         (2026-12-06: Life 12's resume printed 'daily budget spent'
-        after 42 calls with 2 doors loaded; the doors had used 9-19
-        of their 480 calls. The message blamed the wrong thing.)"""
+        after 42 calls; the key had used only a few
+        of its 480 calls. The message blamed the wrong thing.)"""
         status = "; ".join(self.pool_status())
         if saw_daily:
-            return ("every door's daily free budget is spent "
+            return ("the daily free budget is spent "
                     f"({status})")
-        # A door is spent when it no longer fits even a zero-token ask
+        # The key is spent when it no longer fits even a zero-token ask
         # and is not merely resting. Only claim the day is spent when
-        # EVERY door is spent that way.
+        # the key is spent that way.
         spent = []
         for label, provider, _ in self.doors:
             if self._rest_until(label):
@@ -203,9 +197,9 @@ class PoolMind:
             else:
                 spent.append(not self._fits(label, provider, 0, 0))
         if spent and all(spent):
-            return ("every door's daily free budget is spent "
+            return ("the daily free budget is spent "
                     f"({status})")
-        return ("no door could answer this ask after retries "
+        return ("no key could answer this ask after retries "
                 f"(last errors were rate limits, not the daily cap; "
                 f"last error: {last_error[:120]}; {status})")
 
@@ -213,7 +207,7 @@ class PoolMind:
         est = len(prompt) // 4 + max_tokens
         tried = set()
         waited = 0.0
-        rounds = 0       # full retry rounds after every door errored once
+        rounds = 0       # full retry rounds after the key errored once
         errors = {}      # label -> 429 count inside this ask
         saw_daily = False  # a door hit daily wording inside this ask
         last_error = ""  # the last error's wording, for an honest stop message
@@ -224,9 +218,9 @@ class PoolMind:
                     door = (label, provider, secret)
                     break
             if door is None:
-                # No door fits right now. If some doors are only RESTING
+                # No key fits right now. If the key is only RESTING
                 # (a short set-aside, see GeminiPool._exhaust), wait for
-                # the earliest rest to end and try again - bounded, so a
+                # the rest to end and try again - bounded, so a
                 # truly spent day still stops the run cleanly.
                 now = time.time()
                 rests = [t for t in (self._rest_until(l) for l, _, _ in self.doors)
@@ -235,11 +229,11 @@ class PoolMind:
                     nap = min(rests) - now + 1.0
                     waited += nap
                     time.sleep(nap)
-                    tried.clear()   # the rested doors are the tried ones
+                    tried.clear()   # the rested key is the tried one
                     continue
-                # Every door errored once in this ask on a RATE limit
-                # (not daily wording): the doors are only burst-limited
-                # for a minute, not spent for the day. Rest them briefly
+                # The key errored in this ask on a RATE limit
+                # (not daily wording): it is only burst-limited
+                # for a minute, not spent for the day. Rest it briefly
                 # and retry the whole ask - at most 2 rounds - before
                 # giving up. (2026-12-06: Life 12's resume died here
                 # after 42 calls with 2 doors; the old code raised at
@@ -247,7 +241,7 @@ class PoolMind:
                 if errors and rounds < 2:
                     rounds += 1
                     nap = 30.0
-                    print(f"[pool] all doors rate-limited in this ask - "
+                    print(f"[pool] rate-limited in this ask - "
                           f"resting {nap:.0f}s and retrying (round {rounds}/2)")
                     time.sleep(nap)
                     tried.clear()
@@ -284,7 +278,7 @@ class PoolMind:
                 msg = str(e).lower()
                 if any(w in msg for w in DAILY_WORDS) and ("429" in msg or "rate" in msg
                                                            or "3036" in msg or "limit" in msg):
-                    print(f"[{label}] daily-wording limit hit - door set aside, rotating")
+                    print(f"[{label}] daily-wording limit hit - key set aside")
                     saw_daily = True
                     last_error = str(e)[:200]
                     self._exhaust(label, provider)
@@ -293,11 +287,10 @@ class PoolMind:
                 if "429" in msg or "rate limit" in msg or "rate_limit" in msg:
                     last_error = str(e)[:200]
                     if errors.get(label, 0) == 0:
-                        # First 429 on this door inside this ask: wait the
+                        # First 429 on the key inside this ask: wait the
                         # short burst delay, then RETRY THE SAME DOOR.
                         # The old code marked it tried here, so the retry
-                        # the comment promised never happened - with 2
-                        # doors loaded, two 429s killed the whole ask.
+                        # the comment promised never happened - with the key only partly loaded, two 429s killed the whole ask.
                         delay = 5.0
                         m = re.search(r"retry[- ]after[: ]+([0-9.]+)", msg)
                         if m:
@@ -306,10 +299,10 @@ class PoolMind:
                         time.sleep(delay)
                         errors[label] = 1
                         continue
-                    # Second 429 on this door inside one ask: set it
-                    # aside and rotate; the door-is-None branch retries
+                    # Second 429 on the key inside one ask: set it
+                    # aside; the no-key-fits branch retries
                     # the whole ask after a rest, up to 2 rounds.
-                    print(f"[{label}] 429 again - rotating to another door")
+                    print(f"[{label}] 429 again - key set aside")
                     tried.add(label)
                     continue
                 raise

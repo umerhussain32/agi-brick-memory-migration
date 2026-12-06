@@ -19,16 +19,8 @@
 ,{"stream_name":"stdout","time":15.497986292,"data":"Writing improve2.py\n"}
 ,{"stream_name":"stdout","time":15.526112825,"data":"Writing test_stub_run.py\n"}
 ,{"stream_name":"stdout","time":15.551539807,"data":"Writing run_gemini_life.py\n"}
-,{"stream_name":"stdout","time":15.884988965,"data":"Doors loaded (labels only): gemini-1, gemini-2, gemini-3, gemini-4, gemini-5, gemini-6, gemini-7, gemini-8, gemini-9\n"}
-,{"stream_name":"stdout","time":15.88502465,"data":"  gemini-1: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885038868,"data":"  gemini-2: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885041928,"data":"  gemini-3: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885044455,"data":"  gemini-4: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885046927,"data":"  gemini-5: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885049407,"data":"  gemini-6: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885051944,"data":"  gemini-7: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.88505433,"data":"  gemini-8: 0 calls (cap 480/day), tokens 0\n"}
-,{"stream_name":"stdout","time":15.885056684,"data":"  gemini-9: 0 calls (cap 480/day), tokens 0\n"}
+,{"stream_name":"stdout","time":15.884988965,"data":"Key loaded: gemini\n"}
+,{"stream_name":"stdout","time":15.88502465,"data":"  gemini: 0 calls (cap 480/day), tokens 0\n"}
 ,{"stream_name":"stdout","time":15.885059119,"data":"Improvement files loaded: learning set ['L1', 'L2', 'L3', 'L5'] | ladder ['Q1', 'Q2', 'Q3', 'Q4'] | probe tries 12\n"}
 ,{"stream_name":"stdout","time":15.885113642,"data":"Phase caps in calls: shell 400 | practice ladder 600\n"}
 ,{"stream_name":"stdout","time":15.885119142,"data":"World 2 regime: the world's own feedback in Phases 1 and 5b (nothing added); SILENT in Phases 3, 5, 6, 6g (the exam).\n"}
@@ -49,17 +41,17 @@
 ,{"stream_name":"stdout","time":156.335872818,"data":"[learn] L2 attempt 4: WON (97)\n"}
 ,{"stream_name":"stdout","time":166.736000766,"data":"[learn] L2 attempt 5: WON (97)\n"}
 ,{"stream_name":"stdout","time":195.931536534,"data":"[learn] L3 attempt 1: WON (76)\n"}
-,{"stream_name":"stdout","time":312.773553269,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":312.773553269,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":328.063043573,"data":"[learn] L3 attempt 2: time out (-115)\n"}
 ,{"stream_name":"stdout","time":335.092329864,"data":"[learn] L3 attempt 3: WON (92)\n"}
 ,{"stream_name":"stdout","time":350.271544981,"data":"[learn] L3 attempt 4: WON (78)\n"}
 ,{"stream_name":"stdout","time":357.443018296,"data":"[learn] L3 attempt 5: WON (92)\n"}
-,{"stream_name":"stdout","time":358.898372367,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":373.938612239,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":358.898372367,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":373.938612239,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":397.667770171,"data":"[learn] L5 attempt 1: WON (75)\n"}
 ,{"stream_name":"stdout","time":421.223092433,"data":"[learn] L5 attempt 2: WON (69)\n"}
-,{"stream_name":"stdout","time":428.105477295,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":433.156700147,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":428.105477295,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":433.156700147,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":451.290769396,"data":"[learn] L5 attempt 3: WON (81)\n"}
 ,{"stream_name":"stdout","time":463.546496826,"data":"[learn] L5 attempt 4: WON (91)\n"}
 ,{"stream_name":"stdout","time":479.631848863,"data":"[learn] L5 attempt 5: WON (87)\n"}
@@ -69,7 +61,7 @@
 ,{"stream_name":"stdout","time":484.245576601,"data":"[audit2] round 1: marked 7 of 7 notes, 0 marks dropped (a named line was not an exact copy)\n"}
 ,{"stream_name":"stdout","time":484.245609835,"data":"[audit2] done: {'marked': 7, 'proved': 7, 'guessed': 0, 'unmarked': 0, 'contradictions_noted': 0, 'falsifiers_found': 0, 'closest_shown': 7}\n"}
 ,{"stream_name":"stdout","time":484.245616691,"data":"Phase 2b done: audit 7 PROVED, 0 GUESSED, 0 unmarked.\n"}
-,{"stream_name":"stdout","time":490.301495864,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":490.301495864,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":503.849694034,"data":"[arm A] L1: WON (98)\n"}
 ,{"stream_name":"stdout","time":512.04243223,"data":"[arm A] L2: WON (95)\n"}
 ,{"stream_name":"stdout","time":560.646148543,"data":"[arm A] L3: lost (-35)\n"}
@@ -79,56 +71,56 @@
 ,{"stream_name":"stdout","time":688.287893358,"data":"[shell2] attempt 1: probe WON (74)\n"}
 ,{"stream_name":"stdout","time":907.763340142,"data":"[shell2] PROBE WON on try 1 - that shell is shell_v2.py\n"}
 ,{"stream_name":"stdout","time":907.763385974,"data":"Phase 5 done: probe PASSED - probe won on try 1 (cross-mechanic gate passed) - shell_v2.py holds the best shell.\n"}
-,{"stream_name":"stdout","time":944.692537204,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":957.838682239,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":970.178280091,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":994.61516053,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1005.368979515,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1015.510188368,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1020.581622757,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1025.632187003,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1030.693788782,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1035.776330333,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1040.839128185,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1045.912271893,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1051.068119018,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1056.131147877,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":944.692537204,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":957.838682239,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":970.178280091,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":994.61516053,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1005.368979515,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1015.510188368,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1020.581622757,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1025.632187003,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1030.693788782,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1035.776330333,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1040.839128185,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1045.912271893,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1051.068119018,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1056.131147877,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":1060.932268612,"data":"\n"}
-,{"stream_name":"stdout","time":1060.932311823,"data":"STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 86 calls (cap 480/day), tokens 86927; gemini-2: 83 calls (cap 480/day), tokens 90877; gemini-3: 85 calls (cap 480/day), tokens 81095; gemini-4: 82 calls (cap 480/day), tokens 87451; gemini-5: 83 calls (cap 480/day), tokens 80976; gemini-6: 82 calls (cap 480/day), tokens 79158; gemini-7: 84 calls (cap 480/day), tokens 80317; gemini-8: 84 calls (cap 480/day), tokens 80536; gemini-9: 80 calls (cap 480/day), tokens 77995)\n"}
+,{"stream_name":"stdout","time":1060.932311823,"data":"STOPPED CLEANLY: the daily free budget is spent (gemini: 86 calls (cap 480/day), tokens 86927)\n"}
 ,{"stream_name":"stdout","time":1060.932336086,"data":"Everything done so far is saved. After the next 1:00 PM PKT reset, re-run the Setup cell, then THIS phase cell - it resumes.\n"}
 ,{"stream_name":"stdout","time":1061.13443374,"data":"[ablation] nonsense mind did not win - VALID\n"}
 ,{"stream_name":"stdout","time":1531.420932679,"data":"[arm B] wins 2/9 (3 plays per level)\n"}
-,{"stream_name":"stdout","time":1711.654547309,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1724.006010852,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1729.083527382,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1734.141312465,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1751.773029427,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1756.845623229,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1769.482570221,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1774.555154354,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1780.317220387,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1785.460455239,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1790.523808821,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1795.600659159,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1800.675045315,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1805.753368131,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1810.81820716,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1815.966357588,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1821.039669569,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1711.654547309,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1724.006010852,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1729.083527382,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1734.141312465,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1751.773029427,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1756.845623229,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1769.482570221,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1774.555154354,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1780.317220387,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1785.460455239,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1790.523808821,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1795.600659159,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1800.675045315,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1805.753368131,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1810.81820716,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1815.966357588,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1821.039669569,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":1825.852171184,"data":"\n"}
-,{"stream_name":"stdout","time":1825.85220645,"data":"STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 136 calls (cap 480/day), tokens 170019; gemini-2: 134 calls (cap 480/day), tokens 174694; gemini-3: 135 calls (cap 480/day), tokens 165944; gemini-4: 133 calls (cap 480/day), tokens 172668; gemini-5: 135 calls (cap 480/day), tokens 166241; gemini-6: 132 calls (cap 480/day), tokens 164056; gemini-7: 135 calls (cap 480/day), tokens 163504; gemini-8: 133 calls (cap 480/day), tokens 163234; gemini-9: 131 calls (cap 480/day), tokens 161509)\n"}
+,{"stream_name":"stdout","time":1825.85220645,"data":"STOPPED CLEANLY: the daily free budget is spent (gemini: 136 calls (cap 480/day), tokens 170019)\n"}
 ,{"stream_name":"stdout","time":1825.852219939,"data":"Everything done so far is saved. After the next 1:00 PM PKT reset, re-run the Setup cell, then THIS phase cell - it resumes.\n"}
-,{"stream_name":"stdout","time":1827.209046259,"data":"[gemini-1] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1832.378245905,"data":"[gemini-2] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1837.697398172,"data":"[gemini-3] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1842.870515646,"data":"[gemini-4] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1848.020365479,"data":"[gemini-5] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1853.16923635,"data":"[gemini-6] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1858.330949459,"data":"[gemini-7] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1863.581888368,"data":"[gemini-8] 429 - waiting 5s, one retry\n"}
-,{"stream_name":"stdout","time":1868.753509377,"data":"[gemini-9] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1827.209046259,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1832.378245905,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1837.697398172,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1842.870515646,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1848.020365479,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1853.16923635,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1858.330949459,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1863.581888368,"data":"[gemini] 429 - waiting 5s, one retry\n"}
+,{"stream_name":"stdout","time":1868.753509377,"data":"[gemini] 429 - waiting 5s, one retry\n"}
 ,{"stream_name":"stdout","time":1873.55412926,"data":"\n"}
-,{"stream_name":"stdout","time":1873.554160996,"data":"STOPPED CLEANLY: every door's daily free budget is spent (gemini-1: 136 calls (cap 480/day), tokens 170019; gemini-2: 134 calls (cap 480/day), tokens 174694; gemini-3: 135 calls (cap 480/day), tokens 165944; gemini-4: 133 calls (cap 480/day), tokens 172668; gemini-5: 135 calls (cap 480/day), tokens 166241; gemini-6: 132 calls (cap 480/day), tokens 164056; gemini-7: 135 calls (cap 480/day), tokens 163504; gemini-8: 134 calls (cap 480/day), tokens 165116; gemini-9: 132 calls (cap 480/day), tokens 163388)\n"}
+,{"stream_name":"stdout","time":1873.554160996,"data":"STOPPED CLEANLY: the daily free budget is spent (gemini: 136 calls (cap 480/day), tokens 170019)\n"}
 ,{"stream_name":"stdout","time":1873.5541713,"data":"Everything done so far is saved. After the next 1:00 PM PKT reset, re-run the Setup cell, then THIS phase cell - it resumes.\n"}
 ,{"stream_name":"stdout","time":1873.62998195,"data":"\n"}
 ,{"stream_name":"stdout","time":1873.630030925,"data":"=== SIMPLE SCORE ===\n"}
