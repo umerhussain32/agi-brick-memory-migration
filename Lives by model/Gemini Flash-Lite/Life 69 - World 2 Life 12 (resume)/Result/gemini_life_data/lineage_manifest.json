@@ -1,0 +1,28 @@
+{
+ "project": "AGI Brick (Groq life)",
+ "model": "gemini-3.5-flash-lite",
+ "weights_frozen": true,
+ "timestamp": 1796548659.376992,
+ "files": {
+  "api_calls.jsonl": "fed68dae58db873c4e78df2db4363ca50a4aca24772cdc60d42a4d5e91c9ac41",
+  "arm_a.json": "5f0a64efbbf4134a3e92b63c3023dc24691e281f1e66e9284604278496af1e5e",
+  "arms.json": "1e4bbbe4d23ef41b18f83cc3c228de5f3e345197237bb09283bf42b84d3a83b0",
+  "arms_check.json": "b5d9ad61d176e166fb800ddf720c46bbbef6da1f3f5582ee51ed56bae1d42b1f",
+  "checks.json": "66dc422ae80632fa0f72eab839e593642279eab235d051a9a1e3d4e7144d4c59",
+  "checks2.json": "f3e164cd24bd29ae6ac35025625d04acb271cbad47a34da818fd8a368a73e4f5",
+  "learning_logs.json": "8d38d8def8c0a3e94abd8b3c6364f535a3f18d7b3e3315b43c68911f0629ca82",
+  "lineage_manifest.json": "3edc2d5ae5a1e74de3449cf30ffbd320c57f3051a8ce50880820c1d07cbf7cf5",
+  "memory_v1.json": "7828abd8fdb04e446c66c98c9f9ed80b0b13109c9a2fed1f250e24ed0009a629",
+  "memory_v2.json": "9fe75a85616b5c2494bdbd9d490adee782ebb8ab1dbbff8dd3a484ad8586d43c",
+  "memory_visibility.json": "4c1a289f120369665229267456d3b14028daa8a6b399c1295c0f8ba3ee5a109d",
+  "practice2.json": "8a35d69b0b9372b8caeb1a68007ad0b35eb9e85790cf3f194095828f93023b10",
+  "prompts_log.jsonl": "175644f815c3c8f50e547e471257ac410ac79e708bc9e046bebeddfb77f363e3",
+  "reference_shell.py": "7e6d54ab5b3934d5c6e1d453e2eb29c3e29c21e7c1cbfe86d49b9cd2dd7c5d63",
+  "run_summary.json": "4ee567e767b20c780bccbd46c7c5035191f170dd8f17c89814c8a84b85aae74e",
+  "self_advice.txt": "32b6c27a7f453ecf0565c63fc8c1792dd2ad657d398f33eeaa1578d4c347bc72",
+  "shell_r2_best.py": "0ca040debd0815f67f30c151d0681551a87849b5992321648a8e8bae3cde1ec8",
+  "shell_r2_try1.py": "0ca040debd0815f67f30c151d0681551a87849b5992321648a8e8bae3cde1ec8",
+  "shell_v2.py": "0ca040debd0815f67f30c151d0681551a87849b5992321648a8e8bae3cde1ec8",
+  "usage_pool.json": "a04656b6fda6a587a912e8e820af8c3616dd5dc94ac153423ea73581e35e1f13"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "bar": null,
+ "rounds": [],
+ "tries": 0,
+ "best_gen": 0,
+ "best_total": null,
+ "done": true,
+ "decision": "ladder never ran in Life 12 (budget stop in Phase 5b before the V1 bar was saved); resume keeps the probe-winning shell as the exam body so arms C/D/E face the identical shell Arm B faced",
+ "start_tokens": 0,
+ "passed_bar": null
+}

@@ -1,0 +1,49 @@
+{
+ "2026-12-06": {
+  "gemini-1": {
+   "calls": 128,
+   "tokens": 121201,
+   "neurons": 0.0
+  },
+  "gemini-2": {
+   "calls": 124,
+   "tokens": 117654,
+   "neurons": 0.0
+  },
+  "gemini-3": {
+   "calls": 138,
+   "tokens": 129342,
+   "neurons": 0.0
+  },
+  "gemini-4": {
+   "calls": 130,
+   "tokens": 121193,
+   "neurons": 0.0
+  },
+  "gemini-5": {
+   "calls": 129,
+   "tokens": 121935,
+   "neurons": 0.0
+  },
+  "gemini-6": {
+   "calls": 129,
+   "tokens": 119836,
+   "neurons": 0.0
+  },
+  "gemini-7": {
+   "calls": 132,
+   "tokens": 126826,
+   "neurons": 0.0
+  },
+  "gemini-8": {
+   "calls": 129,
+   "tokens": 121655,
+   "neurons": 0.0
+  },
+  "gemini-9": {
+   "calls": 129,
+   "tokens": 121806,
+   "neurons": 0.0
+  }
+ }
+}

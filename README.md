@@ -102,8 +102,8 @@ Every life has two folders:
 - Life 65 — 2026-12-03 — Gemini Flash-Lite — World 2 Life 10 — stopped at the budget wall mid-exam (B had 3 of 9; C never played); the resume (Life 66) finished it
 - Life 66 — 2026-12-04 — Gemini Flash-Lite — World 2 Life 10 (resume) — memory crossed YES; B won 3 of 9, C won 7 of 9 — B did not beat C
 - Life 67 — 2026-12-04 — Gemini Flash-Lite — World 2 Life 11 — memory crossed YES; B won 4 of 9, C won 3 of 9 — B beat C (and B won L3 twice — a first)
-- Life 68 — 2026-12-05 — Gemini Flash-Lite — World 2 Life 12 — the exam was cut at the budget wall (C never finished) — not counted
-- Life 69 — 2026-12-05 — Gemini Flash-Lite — World 2 Life 12 (resume) — not run yet: the book was built on 2026-12-05; the run is planned for 2026-12-06
+- Life 68 — 2026-12-05 — Gemini Flash-Lite — World 2 Life 12 — memory crossed YES; the exam was cut at the budget wall (C never finished) — not counted
+- Life 69 — 2026-12-06 — Gemini Flash-Lite — World 2 Life 12 (resume) — memory crossed YES (7 notes, 66 facts, 73 entries); A 2 of 3, B 2 of 9, C 2 of 9, D 2 of 3, E 2 of 3 — B did not beat C (2–2 tie); ablation valid; Step 3 carry 7 of 7 (resume with the pool-retry fix, kernel v17, 9 doors)
 
 From World 2 Life 8 on (Life 62 here), B and C play each level 3 times,
 so their wins are of 9. A, D and E still play once per level (of 3).
@@ -120,9 +120,9 @@ so their wins are of 9. A, D and E still play once per level (of 3).
   folders hold a note that says this plainly. No numbers were made up
   for them.
 - World 2 Life 12 (Life 68) is **not counted**: its exam was cut at the
-  budget wall. The strict World 2 count stands at B beat C in **3 of
-  the 11** finished World 2 lives. The memory crossed in every World 2
-  life — 12 of 12.
+  budget wall. Its resume (Life 69) finished the exam: a 2–2 tie, so the
+  strict World 2 count stands at B beat C in **3 of the 12** finished
+  World 2 lives. The memory crossed in every World 2 life — 12 of 12.
 - In World 2, arms B and C use the same new body. If the body is bad,
   both score low together (Life 62: both 0 of 9).
 - Some steps of the test were designed by the author, not by the model:
@@ -136,4 +136,5 @@ There are **no API keys** in this repo. Every book has a placeholder
 where the keys go. The full repo — every file, including the inside of
 every zip — was scanned for the real key values and for key patterns
 on 2026-12-04, again on 2026-12-05 after the simple layout, and again
-on 2026-12-05 after this numbering fix. Every scan found **0**.
+on 2026-12-05 after this numbering fix, and again on 2026-12-06 when the
+Life 12 resume result was filed. Every scan found **0**.
